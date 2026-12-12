@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BidLadder — Privacy Policy</title>
+  <style>
+    body { margin: 0; background: #0b0e11; color: #e8ecf1; font: 15px/1.6 "Inter", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+    h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin: 36px 0 10px; font-size: 17px; }
+    a { color: #10b981; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    .stamp { color: #7d8898; font-size: 13px; }
+    code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; color: #b4bdc9; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BidLadder Privacy Policy</h1>
+    <div class="stamp">Effective 2026-12-12 · BidLadder 1.0.0 for Chrome</div>
+
+    <h2>Summary</h2>
+    <ul>
+      <li>BidLadder analyzes the Apple Ads keyword and search-term files you import. That analysis runs entirely inside your browser.</li>
+      <li>Your keyword data, bids, spend, trials and revenue never leave your device. We have no server that receives them.</li>
+      <li>BidLadder does not read any website, does not sign in to Apple Ads, and has no content scripts.</li>
+      <li>We do not use analytics, advertising, tracking pixels or cookies.</li>
+    </ul>
+
+    <h2>Data stored on your device</h2>
+    <ul>
+      <li><strong>Imported dataset</strong> — kept in Chrome session storage so the side panel and the dashboard show the same analysis. Chrome clears it when the browser closes; the trash button clears it at any time.</li>
+      <li><strong>Ladder rules and presets</strong> — saved in Chrome local storage when you apply rules or save a preset.</li>
+      <li><strong>License state</strong> — your license key, activation ID, plan status and last validation time, saved in Chrome local storage.</li>
+      <li>Exports (CSV and Markdown) are generated locally and saved only where you choose.</li>
+    </ul>
+
+    <h2>Data sent over the network</h2>
+    <ul>
+      <li>Only when you activate, validate or deactivate Pro, BidLadder sends your license key, an activation label and an activation ID to Polar (<code>api.polar.sh</code>), our payment and licensing provider. A background re-check runs every 3 days while a key is active.</li>
+      <li>Polar's response may include the purchaser's name and email, which BidLadder shows in the License drawer.</li>
+      <li>Purchases happen on Polar's checkout page and are covered by <a href="https://polar.sh/legal/privacy">Polar's privacy policy</a>.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><code>sidePanel</code> — shows BidLadder in Chrome's side panel.</li>
+      <li><code>storage</code> — keeps the data listed above on your device.</li>
+      <li><code>alarms</code> — schedules the 3-day license re-check.</li>
+      <li><code>api.polar.sh/v1/customer-portal/license-keys/*</code> — the only host BidLadder contacts, for license checks.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Deactivate your license from the License drawer to release the activation and delete the stored license state.</li>
+      <li>Uninstalling BidLadder removes everything it stored.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <ul>
+      <li>Questions or deletion requests: <a href="mailto:berdemyahsi@gmail.com">berdemyahsi@gmail.com</a></li>
+      <li>BidLadder is not affiliated with Apple Inc. Apple Ads is a trademark of Apple Inc.</li>
+    </ul>
+  </main>
+</body>
+</html>

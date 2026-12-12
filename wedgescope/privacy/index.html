@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WedgeScope Privacy Policy</title>
+  <meta name="robots" content="index,follow">
+  <style>
+    :root { color-scheme: light dark; --ink: #0b0e11; --muted: #5b6573; --line: #e3e7ec; --accent: #0e9f72; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #e8ecf1; --muted: #9aa4b2; --line: #252e3a; } body { background: #0b0e11; } }
+    body { margin: 0; color: var(--ink); font: 16px/1.65 "Inter", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    h1 { font-size: 34px; letter-spacing: -0.02em; margin: 0 0 4px; }
+    h2 { font-size: 19px; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 12px 0; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    a { color: var(--accent); }
+    code { font-size: 13px; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>WedgeScope Privacy Policy</h1>
+  <div class="meta">Effective December 11, 2026 · Applies to the WedgeScope Chrome extension (version 1.1 and later)</div>
+
+  <h2>Summary</h2>
+  <p data-copy-approved>WedgeScope has no accounts, analytics, trackers or ads. Capture, scoring, angle analysis and brief writing run locally. Ads you capture, your swipe vault and your reports are stored only in your own browser. The extension sends data to one service only: Polar's license key API, and only when you activate, validate or deactivate a Pro license key.</p>
+
+  <h2>What WedgeScope processes</h2>
+  <table>
+    <thead><tr><th>Data</th><th>Source</th><th>Where it goes</th></tr></thead>
+    <tbody>
+      <tr><td>Public ad content you capture (advertiser name, ad text, headline, call to action, start/stop or first/last shown dates, platforms, media type, network, Ad Library or Ads Transparency Center link, media URL)</td><td>Meta Ad Library and Google Ads Transparency Center pages you open, read only when you click Capture Page or turn on Auto-Watch</td><td>Stored in <code>chrome.storage.local</code> on your device. Never transmitted.</td></tr>
+      <tr><td>Swipe Vault items, stars and tags</td><td>Your actions in the side panel</td><td>Stored in <code>chrome.storage.local</code> on your device. Never transmitted.</td></tr>
+      <tr><td>CSV, JSON and Markdown exports and briefs</td><td>Generated locally</td><td>Saved only where you choose to download or paste them.</td></tr>
+      <tr><td>License key, the seller's Polar organization ID, a random browser activation label and the activation ID</td><td>You paste the key; WedgeScope generates a non-identifying random label on activation and Polar returns the activation ID</td><td>Stored locally. Sent only to <code>https://api.polar.sh/v1/customer-portal/license-keys/*</code> (which receives your IP address as part of standard HTTPS requests) to activate, validate (every 3 days) or deactivate Pro.</td></tr>
+      <tr><td>Purchaser email and name, license status, benefit ID and expiry date</td><td>Returned by Polar when your key is validated</td><td>Stored locally and shown in the License drawer. Never transmitted elsewhere.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ad preview images</h2>
+  <p data-copy-approved>When the side panel or dashboard shows a captured ad, its preview image loads directly from the ad network's own image CDN, the same image the library page already displayed: Meta (<code>fbcdn.net</code>, <code>fbsbx.com</code>) or Google (<code>tpc.googlesyndication.com</code>, <code>s0.2mdn.net</code>, <code>gstatic.com</code>, <code>googleusercontent.com</code>, <code>i.ytimg.com</code>). These requests are sent with no referrer and carry no WedgeScope data. Images from any other host are never loaded.</p>
+
+  <h2>What WedgeScope does not do</h2>
+  <ul>
+    <li>No analytics, telemetry, crash reporting, fingerprinting or advertising SDKs.</li>
+    <li>It does not read Facebook pages outside <code>facebook.com/ads/library</code> or Google pages outside <code>adstransparency.google.com</code>. It does not read your messages, email, profile, friends, search history or login session, and it never modifies, clicks or posts anything.</li>
+    <li>It does not load remote code. All scripts ship inside the extension package.</li>
+    <li>It does not sell, rent or share your data, and it does not use your data for advertising, creditworthiness or any purpose unrelated to its single purpose.</li>
+  </ul>
+
+  <h2>Payments</h2>
+  <p data-copy-approved>Purchases of WedgeScope Pro · one-time and the Duo bundle are processed by Polar (polar.sh), our merchant of record. Polar handles your payment details under its own privacy policy at <a href="https://polar.sh/legal/privacy">polar.sh/legal/privacy</a>. WedgeScope never sees your card details.</p>
+
+  <h2>Retention and your controls</h2>
+  <ul>
+    <li><strong>Clear Session</strong> (Import panel) deletes the current capture.</li>
+    <li><strong>Vault → Clear</strong> deletes all saved ads. The trash icon deletes a single ad.</li>
+    <li><strong>License → Deactivate</strong> removes the key from your browser and frees the activation slot.</li>
+    <li>Uninstalling the extension deletes all of its local data.</li>
+  </ul>
+
+  <h2>Chrome Web Store Limited Use</h2>
+  <p data-copy-approved>WedgeScope's use of information received from Chrome APIs follows the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>Children</h2>
+  <p data-copy-approved>WedgeScope is a professional marketing tool. It is not directed to children under 16, and we do not knowingly collect their data.</p>
+
+  <h2>Changes</h2>
+  <p data-copy-approved>If this policy changes, we will update the effective date above and describe material changes in the extension's release notes.</p>
+
+  <h2>Contact</h2>
+  <p data-copy-approved>Questions or deletion requests: <a href="mailto:berdemyahsi@gmail.com">berdemyahsi@gmail.com</a></p>
+
+  <footer>WedgeScope is an independent product. Not affiliated with Meta Platforms, Inc. or Google LLC. Meta, Facebook and Instagram are trademarks of Meta Platforms, Inc. Google and YouTube are trademarks of Google LLC.</footer>
+</main>
+</body>
+</html>
