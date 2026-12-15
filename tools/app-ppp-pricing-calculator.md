@@ -1,4 +1,4 @@
-# App Subscription PPP Pricing Calculator
+# Purchasing Power Parity (PPP) App Pricing Calculator
 Multiply the US subscription price by the adjusted purchasing power ratio and local exchange rate. The arbitrage floor sets a minimum share of the US price. Deduct included tax before commission to compare proceeds.
 
 ## Sample inputs
@@ -105,4 +105,4 @@ Set adjustment to 100%. At 0% the model simply converts the US price. Changing t
 Can I publish the local prices as shown?
 Check actual store tiers, local tax treatment and exchange rates first. The estimate does not predict how many people will subscribe.
 
-[Open App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+[Open Purchasing Power Parity (PPP) App Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)

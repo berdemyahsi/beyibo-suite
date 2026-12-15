@@ -21,7 +21,8 @@ filter?.addEventListener('input',()=>{
     card.hidden=!filter.value.trim().toLowerCase().split(/\s+/).every(w=>card.dataset.search.includes(w));
     if(!card.hidden)n++;
   }
-  document.querySelector('#matches').textContent=n?String(n)+' tools':'No matches. Try a shorter search.';
+  const unit=filter.dataset.unit||'tools';
+  document.querySelector('#matches').textContent=n?String(n)+' '+unit:'No matches. Try a shorter search.';
 });
 const timers=new WeakMap();
 async function copy(button,value){
@@ -74,7 +75,9 @@ if(form){
   form.addEventListener('input',update);
   form.addEventListener('submit',e=>{e.preventDefault();update();});
   document.querySelector('#sample').addEventListener('click',()=>{
-    for(const [k,v] of Object.entries(sample(id)))form.elements.namedItem(k).value=v;
+    const defaults={...sample(id)};
+    if(form.dataset.defaultMarket)defaults.market=form.dataset.defaultMarket;
+    for(const [k,v] of Object.entries(defaults))form.elements.namedItem(k).value=v;
     update();
   });
   actions.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{

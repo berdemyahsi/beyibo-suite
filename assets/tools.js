@@ -219,6 +219,23 @@ export const calculators={
       const md=['# '+app+' · UGC brief','Audience: '+audience,'Hook: '+hook,'Angle: '+angle,'Proof: '+proof,'CTA: '+cta,'## Shot list',rows.map(r=>r.join('. ')).join('\n')].join('\n\n');
       return table(['Shot','Direction'],rows,app+' · '+rows.length+' shots',{md,json});
     }
+  },
+  country:{
+    fields:{market:field('Country','US',markets.map(([code,name,cur])=>[code,name+' ('+cur+')'])),base:field('US base price ($)',9.99),weight:percent('PPP adjustment',65),floor:percent('Minimum share of US price',35),tax:field('VAT or GST override (%)','','number',100)},
+    run({market,base,weight,floor,tax}){
+      const [,name,cur,fx,index,vat]=markets.find(m=>m[0]===market);
+      const rate=tax===''?vat:tax/100;
+      const share=1+weight/100*(index-1), unit=['JPY','KRW','VND','CLP','IDR','HUF'].includes(cur)?1:100;
+      const rule=share<floor/100?'Floor':'PPP';
+      const tiers=[...new Set([4.99,number(base),19.99,49.99,99.99])].sort((a,b)=>a-b);
+      const rows=tiers.map(usd=>{
+        const gross=Math.max(Math.ceil(usd*fx*floor/100*unit-1e-8),Math.round(usd*fx*share*unit))/unit;
+        const exTax=gross/(1+rate), net15=exTax*0.85, net30=exTax*0.70;
+        return [money(usd),cur+' '+gross,pct(rate),number(net15),number(net30),money(net15/fx)];
+      });
+      const focus=rows.find(r=>r[0]===money(number(base)))||rows[0];
+      return table(['US tier','Local price','Tax','Net 15%','Net 30%','USD net'],rows,name+' ('+cur+'): '+focus[1]+' for '+focus[0]+' US ('+focus[2]+' tax, '+rule+') · '+cur+' '+focus[3]+' ('+focus[5]+') net at 15% vs '+cur+' '+focus[4]+' at 30%.');
+    }
   }
 };
 
@@ -228,7 +245,7 @@ export function calculate(id,input){
   for (const [k,f] of Object.entries(fields)){
     const s=String(input[k]??'');
     if(id==='meta'){values[k]=s;continue;}
-    if(id==='proceeds' && k==='tax' && !s.trim()){values[k]='';continue;}
+    if((id==='proceeds'||id==='country') && k==='tax' && !s.trim()){values[k]='';continue;}
     if(!s.trim()) fail('Enter '+f.label.toLowerCase()+'.');
     if(Array.isArray(f.type)&&!f.type.some(opt=>String(Array.isArray(opt)?opt[0]:opt)===s)) fail('Select '+f.label+'.');
     if(typeof f.value==='number'||f.type==='number'){

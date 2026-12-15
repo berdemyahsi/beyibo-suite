@@ -14,19 +14,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://beyibo.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://beyibo.com/tools/"},{"@type":"ListItem","position":3,"name":"Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator","item":"https://beyibo.com/tools/app-paywall-ltv-cac-calculator/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why can payback be missing?","acceptedAnswer":{"@type":"Answer","text":"If no installs pay, CAC is undefined. Positive acquisition cost at or above the lifetime ceiling may never be recovered."}},{"@type":"Question","name":"Can I use this for annual plans?","acceptedAnswer":{"@type":"Answer","text":"Use a separate annual cohort model. Each cycle here represents one paid month, excluding the trial wait and payment delays."}}]}</script>
 <script type="module" src="/assets/site.js"></script></head>
-<body><header><div class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/tools/" class="">Tools</a><a href="/prompts/" class="">Prompts</a><a href="/mcp/" class="wide">MCP</a><a href="/#pricing" class="">Pricing</a></nav></div></header><main class="wrap ">
+<body><header><div class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/tools/" class="">Tools</a><a href="/pricing/" class="">Pricing</a><a href="/prompts/" class="">Prompts</a><a href="/mcp/" class="wide">MCP</a></nav></div></header><main class="wrap ">
 <nav class="crumb"><a href="/" class="">Home</a> / <a href="/tools/" class="">Tools</a> / Subscription App Paywall Trial-to-Paid &amp; LTV/CAC Calculator</nav>
 <h1>Subscription App Paywall Trial-to-Paid &amp; LTV/CAC Calculator</h1><div class="answer-box">Multiply install-to-trial by trial-to-paid to get the payer rate. Divide CPI by that rate for payer CAC. Net monthly receipts divided by monthly churn give expected payer LTV under constant retention.</div>
 <section class="bench">
 <form data-calculator="pay" autocomplete="off"><div class="row"><h2>Inputs</h2><button type="button" id="sample">Load sample</button></div>
-<div class="fields"><label class="">Cost per install ($)<input type="number" name="cpi" value="2" min="0" step="any" max="1000000000000"></label>
-<label class="">Install to trial (%)<input type="number" name="trial" value="25" min="0" step="any" max="100"></label>
-<label class="">Trial to paid (%)<input type="number" name="paid" value="40" min="0" step="any" max="100"></label>
-<label class="">Monthly price before fee ($)<input type="number" name="price" value="10" min="0" step="any" max="1000000000000"></label>
+<div class="fields"><label class="">Cost per install ($)<input type="text" inputmode="decimal" name="cpi" value="2"></label>
+<label class="">Install to trial (%)<input type="text" inputmode="decimal" name="trial" value="25"></label>
+<label class="">Trial to paid (%)<input type="text" inputmode="decimal" name="paid" value="40"></label>
+<label class="">Monthly price before fee ($)<input type="text" inputmode="decimal" name="price" value="10"></label>
 <label class="">Store fee (%)<select name="fee"><option value="15" selected>15</option><option value="30">30</option></select></label>
-<label class="">Refunds (%)<input type="number" name="refund" value="5" min="0" step="any" max="100"></label>
-<label class="">Monthly retention (%)<input type="number" name="retention" value="80" min="0" step="any" max="99.99"></label>
-<label class="">Tap to install (%)<input type="number" name="cr" value="40" min="0" step="any" max="100"></label></div><button class="primary" type="submit">Update results</button></form>
+<label class="">Refunds (%)<input type="text" inputmode="decimal" name="refund" value="5"></label>
+<label class="">Monthly retention (%)<input type="text" inputmode="decimal" name="retention" value="80"></label>
+<label class="">Tap to install (%)<input type="text" inputmode="decimal" name="cr" value="40"></label></div><button class="primary" type="submit">Update results</button></form>
 <div class="results"><h2>Results</h2><div role="status" id="status">Break-even install cost $4.04 · $8.08 net per paid month.</div><div id="results"><div class="scroll" tabindex="0"><table><thead><tr><th>Install to paid</th><th>Payer CAC</th><th>Net payer LTV</th><th>LTV/CAC</th><th>Payback cycles</th><th>Max CPI</th><th>Max CPT</th></tr></thead><tbody><tr><td>10%</td><td>$20.00</td><td>$40.38</td><td>2.02</td><td>4</td><td>$4.04</td><td>$1.62</td></tr></tbody></table></div></div>
 <div id="exports"><button data-format="csv">Copy CSV</button><button data-download data-format="csv">Download CSV</button></div></div>
 <noscript>Enable JavaScript to edit the sample and download results.</noscript></section>

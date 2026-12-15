@@ -17,6 +17,15 @@
  [Pricing 15% vs 30% store fees](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
  [Creative UGC creative brief](https://beyibo.com/tools/app-creative-brief-generator/)
 
+## App Store & Play Pricing by Country (42 Markets)
+ [All 42 country calculators ↗](https://beyibo.com/pricing/)
+ [INR · 18% tax India App Store & Play Pricing](https://beyibo.com/pricing/india/)
+ [TRY · 20% tax Turkey App Store & Play Pricing](https://beyibo.com/pricing/turkey/)
+ [JPY · 10% tax Japan App Store & Play Pricing](https://beyibo.com/pricing/japan/)
+ [GBP · 20% tax United Kingdom App Store & Play Pricing](https://beyibo.com/pricing/united-kingdom/)
+ [BRL · 0% tax Brazil App Store & Play Pricing](https://beyibo.com/pricing/brazil/)
+ [EUR · 19% tax Germany App Store & Play Pricing](https://beyibo.com/pricing/germany/)
+
 ## Prompt Playbooks
  [All playbooks ↗](https://beyibo.com/prompts/)
  [01 Apple Ads keyword audit](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
@@ -73,6 +82,7 @@ $69.99 one-time
 ---
 
 # Free Online Growth Tools
+Run ten browser-side mobile growth calculators with zero sign-up or server uploads. Every tool calculates in your tab, exports CSV or Markdown, and pairs with Beyibo Growth Studio in Chrome and beyibo-growth-mcp.
  [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
  [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
  [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
@@ -84,18 +94,31 @@ $69.99 one-time
  [Pricing 15% vs 30% store fees](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
  [Creative UGC creative brief](https://beyibo.com/tools/app-creative-brief-generator/)
 
+## More resources
+
+-  [App Store & Google Play Pricing Calculators for 42 Countries](https://beyibo.com/pricing/)
+-  [Six App Growth Prompt Playbooks (30 copyable prompts)](https://beyibo.com/prompts/)
+-  [Beyibo Growth MCP Server (7 offline stdio tools)](https://beyibo.com/mcp/)
+
 [Open Free Online Growth Tools](https://beyibo.com/tools/)
 
 
 ---
 
 # App Growth Prompt Playbooks
+Use six structured prompt playbooks to audit Apple Ads bids, cut Google Ads search waste, mine 1-star app reviews, write ad creative briefs, localize ASO metadata and model subscription pricing. Each playbook includes input templates, worked examples and five sequential prompts.
  [01 Apple Ads keyword audit](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
  [02 App review mining](https://beyibo.com/prompts/app-review-mining-prompts/)
  [03 Meta Ad Library hook analysis](https://beyibo.com/prompts/meta-ad-library-hook-prompts/)
  [04 ASO metadata localization](https://beyibo.com/prompts/aso-metadata-localization-prompts/)
  [05 Subscription paywall pricing](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
  [06 Google Ads negative keywords](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
+
+## Pair with interactive tools
+
+-  [Ten Free Online Mobile Growth Calculators](https://beyibo.com/tools/)
+-  [42-Country App Store & Play PPP Pricing Calculators](https://beyibo.com/pricing/)
+-  [Run all seven engines locally via beyibo-growth-mcp](https://beyibo.com/mcp/)
 
 [Open App Growth Prompt Playbooks](https://beyibo.com/prompts/)
 
@@ -178,7 +201,7 @@ The download is a bulk bid worksheet. Join it to the original campaign and keywo
 
 ---
 
-# App Subscription PPP Pricing Calculator
+# Purchasing Power Parity (PPP) App Pricing Calculator
 Multiply the US subscription price by the adjusted purchasing power ratio and local exchange rate. The arbitrage floor sets a minimum share of the US price. Deduct included tax before commission to compare proceeds.
 
 ## Sample inputs
@@ -285,12 +308,12 @@ Set adjustment to 100%. At 0% the model simply converts the US price. Changing t
 Can I publish the local prices as shown?
 Check actual store tiers, local tax treatment and exchange rates first. The estimate does not predict how many people will subscribe.
 
-[Open App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+[Open Purchasing Power Parity (PPP) App Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
 
 
 ---
 
-# Google Ads Search Terms N-Gram Waste Finder
+# Free Negative Keyword Tool & Google Ads N-Gram Waste Finder
 An n-gram is a sequence of adjacent words. This finder flags phrases above your spend threshold with zero conversions across every matching row. It counts overlapping spend once in the total.
 
 ## Sample inputs
@@ -357,7 +380,7 @@ One query can contain several candidate phrases. The total uses distinct source 
 Will this block a search automatically?
 No. Review the downloaded list for brand terms, conversion delays and useful searches before adding campaign scope.
 
-[Open Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+[Open Free Negative Keyword Tool & Google Ads N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
 
 
 ---
@@ -1195,7 +1218,7 @@ Read [experiment results] by platform and plan. Compare cumulative proceeds per 
 ## Check your result
 Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
 
--  [App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [Purchasing Power Parity (PPP) App Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
 -  [Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
 -  [App Store & Google Play Small Business Net Proceeds & VAT Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
 
@@ -1251,7 +1274,7 @@ Turn [approved candidates] into a review sheet with campaign, ad group, negative
 ## Check your result
 Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
 
--  [Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+-  [Free Negative Keyword Tool & Google Ads N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
 
 ## Frequently asked questions
 Should I block every term with zero sales?
@@ -1261,6 +1284,3596 @@ Why keep campaign scope?
 A word that signals irrelevant intent for a paid plan may describe the exact offer in another campaign. Preserve the original campaign IDs.
 
 [Open Google Ads negative keywords prompts](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
+
+
+---
+
+# App Store & Google Play Pricing by Country
+Compare localized App Store and Google Play subscription prices across 42 markets using purchasing power parity (PPP), embedded VAT or GST, and 15% Small Business vs 30% Standard commissions. Select any country below to model price tiers and download CSV.
+ [US · USD · 0% tax United States (USD 9.99 · $8.49 net)](https://beyibo.com/pricing/united-states/)
+ [GB · GBP · 20% tax United Kingdom (GBP 7.48 · $6.71 net)](https://beyibo.com/pricing/united-kingdom/)
+ [CA · CAD · 0% tax Canada (CAD 13.06 · $8.10 net)](https://beyibo.com/pricing/canada/)
+ [AU · AUD · 10% tax Australia (AUD 14 · $7.12 net)](https://beyibo.com/pricing/australia/)
+ [DE · EUR · 19% tax Germany (EUR 8.89 · $6.90 net)](https://beyibo.com/pricing/germany/)
+ [FR · EUR · 20% tax France (EUR 8.77 · $6.75 net)](https://beyibo.com/pricing/france/)
+ [JP · JPY · 10% tax Japan (JPY 1187 · $6.11 net)](https://beyibo.com/pricing/japan/)
+ [KR · KRW · 10% tax South Korea (KRW 11277 · $6.31 net)](https://beyibo.com/pricing/south-korea/)
+ [CH · CHF · 8.1% tax Switzerland (CHF 9.82 · $8.77 net)](https://beyibo.com/pricing/switzerland/)
+ [NO · NOK · 25% tax Norway (NOK 114.9 · $7.23 net)](https://beyibo.com/pricing/norway/)
+ [SE · SEK · 25% tax Sweden (SEK 103.53 · $6.70 net)](https://beyibo.com/pricing/sweden/)
+ [NL · EUR · 21% tax Netherlands (EUR 8.89 · $6.79 net)](https://beyibo.com/pricing/netherlands/)
+ [IE · EUR · 23% tax Ireland (EUR 9.07 · $6.81 net)](https://beyibo.com/pricing/ireland/)
+ [SG · SGD · 9% tax Singapore (SGD 12.08 · $7.03 net)](https://beyibo.com/pricing/singapore/)
+ [AE · AED · 5% tax United Arab Emirates (AED 30.73 · $6.77 net)](https://beyibo.com/pricing/united-arab-emirates/)
+ [SA · SAR · 15% tax Saudi Arabia (SAR 28.21 · $5.56 net)](https://beyibo.com/pricing/saudi-arabia/)
+ [IT · EUR · 22% tax Italy (EUR 8.47 · $6.41 net)](https://beyibo.com/pricing/italy/)
+ [ES · EUR · 21% tax Spain (EUR 8.12 · $6.20 net)](https://beyibo.com/pricing/spain/)
+ [NZ · NZD · 15% tax New Zealand (NZD 14.98 · $6.71 net)](https://beyibo.com/pricing/new-zealand/)
+ [DK · DKK · 25% tax Denmark (DKK 71.17 · $7.01 net)](https://beyibo.com/pricing/denmark/)
+ [BR · BRL · 0% tax Brazil (BRL 34.66 · $5.46 net)](https://beyibo.com/pricing/brazil/)
+ [MX · MXN · 16% tax Mexico (MXN 124.75 · $4.94 net)](https://beyibo.com/pricing/mexico/)
+ [PL · PLN · 23% tax Poland (PLN 28.27 · $4.88 net)](https://beyibo.com/pricing/poland/)
+ [TR · TRY · 20% tax Turkey (TRY 234.12 · $3.86 net)](https://beyibo.com/pricing/turkey/)
+ [CZ · CZK · 21% tax Czechia (CZK 170.03 · $5.19 net)](https://beyibo.com/pricing/czechia/)
+ [CL · CLP · 19% tax Chile (CLP 6715 · $5.05 net)](https://beyibo.com/pricing/chile/)
+ [CO · COP · 19% tax Colombia (COP 25594.38 · $4.35 net)](https://beyibo.com/pricing/colombia/)
+ [MY · MYR · 8% tax Malaysia (MYR 28.56 · $5.05 net)](https://beyibo.com/pricing/malaysia/)
+ [TH · THB · 7% tax Thailand (THB 224.65 · $5.10 net)](https://beyibo.com/pricing/thailand/)
+ [ZA · ZAR · 15% tax South Africa (ZAR 112.03 · $4.60 net)](https://beyibo.com/pricing/south-africa/)
+ [RO · RON · 19% tax Romania (RON 31.02 · $4.82 net)](https://beyibo.com/pricing/romania/)
+ [HU · HUF · 27% tax Hungary (HUF 2543 · $4.60 net)](https://beyibo.com/pricing/hungary/)
+ [IL · ILS · 18% tax Israel (ILS 32.16 · $6.26 net)](https://beyibo.com/pricing/israel/)
+ [TW · TWD · 5% tax Taiwan (TWD 226.17 · $5.72 net)](https://beyibo.com/pricing/taiwan/)
+ [HK · HKD · 0% tax Hong Kong (HKD 67.79 · $7.39 net)](https://beyibo.com/pricing/hong-kong/)
+ [PT · EUR · 23% tax Portugal (EUR 7.52 · $5.65 net)](https://beyibo.com/pricing/portugal/)
+ [IN · INR · 18% tax India (INR 430.07 · $3.69 net)](https://beyibo.com/pricing/india/)
+ [ID · IDR · 11% tax Indonesia (IDR 87113 · $4.17 net)](https://beyibo.com/pricing/indonesia/)
+ [PH · PHP · 12% tax Philippines (PHP 317.74 · $4.23 net)](https://beyibo.com/pricing/philippines/)
+ [VN · VND · 10% tax Vietnam (VND 132867 · $4.11 net)](https://beyibo.com/pricing/vietnam/)
+ [EG · EGP · 14% tax Egypt (EGP 241.33 · $3.67 net)](https://beyibo.com/pricing/egypt/)
+ [NG · NGN · 7.5% tax Nigeria (NGN 7672.32 · $3.79 net)](https://beyibo.com/pricing/nigeria/)
+
+## $9.99 US Subscription Across 42 Markets (Snapshot, 1 Dec 2026)
+
+| Country | Currency | FX / USD | PPP index | VAT / GST | $9.99 local | USD net (15%) | Rule |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| United States | USD | 1 | 100% | 0% | USD 9.99 | $8.49 | PPP |
+| United Kingdom | GBP | 0.79 | 92% | 20% | GBP 7.48 | $6.71 | PPP |
+| Canada | CAD | 1.37 | 93% | 0% | CAD 13.06 | $8.10 | PPP |
+| Australia | AUD | 1.52 | 88% | 10% | AUD 14 | $7.12 | PPP |
+| Germany | EUR | 0.92 | 95% | 19% | EUR 8.89 | $6.90 | PPP |
+| France | EUR | 0.92 | 93% | 20% | EUR 8.77 | $6.75 | PPP |
+| Japan | JPY | 150 | 68% | 10% | JPY 1187 | $6.11 | PPP |
+| South Korea | KRW | 1380 | 72% | 10% | KRW 11277 | $6.31 | PPP |
+| Switzerland | CHF | 0.88 | 118% | 8.1% | CHF 9.82 | $8.77 | PPP |
+| Norway | NOK | 10.8 | 110% | 25% | NOK 114.9 | $7.23 | PPP |
+| Sweden | SEK | 10.5 | 98% | 25% | SEK 103.53 | $6.70 | PPP |
+| Netherlands | EUR | 0.92 | 95% | 21% | EUR 8.89 | $6.79 | PPP |
+| Ireland | EUR | 0.92 | 98% | 23% | EUR 9.07 | $6.81 | PPP |
+| Singapore | SGD | 1.34 | 85% | 9% | SGD 12.08 | $7.03 | PPP |
+| United Arab Emirates | AED | 3.6725 | 75% | 5% | AED 30.73 | $6.77 | PPP |
+| Saudi Arabia | SAR | 3.75 | 62% | 15% | SAR 28.21 | $5.56 | PPP |
+| Italy | EUR | 0.92 | 88% | 22% | EUR 8.47 | $6.41 | PPP |
+| Spain | EUR | 0.92 | 82% | 21% | EUR 8.12 | $6.20 | PPP |
+| New Zealand | NZD | 1.65 | 86% | 15% | NZD 14.98 | $6.71 | PPP |
+| Denmark | DKK | 6.9 | 105% | 25% | DKK 71.17 | $7.01 | PPP |
+| Brazil | BRL | 5.4 | 45% | 0% | BRL 34.66 | $5.46 | PPP |
+| Mexico | MXN | 18.5 | 50% | 16% | MXN 124.75 | $4.94 | PPP |
+| Poland | PLN | 4 | 55% | 23% | PLN 28.27 | $4.88 | PPP |
+| Turkey | TRY | 43 | 30% | 20% | TRY 234.12 | $3.86 | PPP |
+| Czechia | CZK | 23 | 60% | 21% | CZK 170.03 | $5.19 | PPP |
+| Chile | CLP | 950 | 55% | 19% | CLP 6715 | $5.05 | PPP |
+| Colombia | COP | 4200 | 40% | 19% | COP 25594.38 | $4.35 | PPP |
+| Malaysia | MYR | 4.45 | 45% | 8% | MYR 28.56 | $5.05 | PPP |
+| Thailand | THB | 35 | 45% | 7% | THB 224.65 | $5.10 | PPP |
+| South Africa | ZAR | 18 | 42% | 15% | ZAR 112.03 | $4.60 | PPP |
+| Romania | RON | 4.6 | 50% | 19% | RON 31.02 | $4.82 | PPP |
+| Hungary | HUF | 370 | 52% | 27% | HUF 2543 | $4.60 | PPP |
+| Israel | ILS | 3.7 | 80% | 18% | ILS 32.16 | $6.26 | PPP |
+| Taiwan | TWD | 32 | 55% | 5% | TWD 226.17 | $5.72 | PPP |
+| Hong Kong | HKD | 7.8 | 80% | 0% | HKD 67.79 | $7.39 | PPP |
+| Portugal | EUR | 0.92 | 72% | 23% | EUR 7.52 | $5.65 | PPP |
+| India | INR | 84 | 25% | 18% | INR 430.07 | $3.69 | PPP |
+| Indonesia | IDR | 16000 | 30% | 11% | IDR 87113 | $4.17 | PPP |
+| Philippines | PHP | 57 | 32% | 12% | PHP 317.74 | $4.23 | PPP |
+| Vietnam | VND | 25000 | 28% | 10% | VND 132867 | $4.11 | PPP |
+| Egypt | EGP | 49 | 22% | 14% | EGP 241.33 | $3.67 | PPP |
+| Nigeria | NGN | 1600 | 20% | 7.5% | NGN 7672.32 | $3.79 | PPP |
+
+## Related pricing tools
+
+-  [Purchasing Power Parity (PPP) App Pricing Calculator (all 42 markets at once)](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play 15% vs 30% Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+How is each country PPP price calculated?
+The default model uses Ratio = max(35% floor, 1 + 65% x (PPP index - 1)), then converts to local currency using the 1 December 2026 reference FX snapshot. You can adjust PPP weight, floor and VAT override live on every country page.
+
+Are App Store and Google Play commissions taken before or after VAT?
+Both Apple App Store and Google Play deduct embedded local VAT or GST first, then apply the 15% Small Business / Year-2+ or 30% Standard commission to the tax-exclusive price.
+
+Why does a 35% arbitrage floor matter for global app pricing?
+Pricing far below 35% of the US price encourages cross-region VPN arbitrage and gift-card reselling. Adjusting the floor lets you balance local conversion against USD net proceeds.
+
+[Open App Store & Google Play Pricing by Country (42 Markets)](https://beyibo.com/pricing/)
+
+
+---
+
+# App Store & Play Pricing in United States (USD)
+In United States (USD), a $9.99 US app subscription models to USD 9.99 at 65% PPP adjustment (PPP index 100% of US, 0% modeled VAT/GST). After removing embedded tax, developers keep USD 8.49 ($8.49) at the 15% store fee versus USD 6.99 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## United States Price Tiers & Net Proceeds
+United States (USD): USD 9.99 for $9.99 US (0% tax, PPP) · USD 8.49 ($8.49) net at 15% vs USD 6.99 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | USD 4.99 | 0% | 4.24 | 3.49 | $4.24 |
+| $9.99 | USD 9.99 | 0% | 8.49 | 6.99 | $8.49 |
+| $19.99 | USD 19.99 | 0% | 16.99 | 13.99 | $16.99 |
+| $49.99 | USD 49.99 | 0% | 42.49 | 34.99 | $42.49 |
+| $99.99 | USD 99.99 | 0% | 84.99 | 69.99 | $84.99 |
+
+## Key Facts for United States
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | United States (US) |
+| Local currency & FX | USD (1 USD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 100% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 0% embedded tax deducted before store commission |
+| $9.99 US recommended price | USD 9.99 (PPP rule) -> $8.49 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+-  [App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+-  [App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+-  [App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+-  [App Store & Play Pricing in Australia (AUD)](https://beyibo.com/pricing/australia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in United States?
+This calculator models 0% embedded VAT or GST for United States (USD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in United States?
+At the modeled local price of USD 9.99 (0% tax included), the tax-exclusive base is USD 9.99. Developers keep USD 8.49 ($8.49) under the 15% Small Business or Year-2+ fee, or USD 6.99 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in United States?
+Full 100% PPP sets the local price to 100% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+
+
+---
+
+# App Store & Play Pricing in United Kingdom (GBP)
+In United Kingdom (GBP), a $9.99 US app subscription models to GBP 7.48 at 65% PPP adjustment (PPP index 92% of US, 20% modeled VAT/GST). After removing embedded tax, developers keep GBP 5.3 ($6.71) at the 15% store fee versus GBP 4.36 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## United Kingdom Price Tiers & Net Proceeds
+United Kingdom (GBP): GBP 7.48 for $9.99 US (20% tax, PPP) · GBP 5.3 ($6.71) net at 15% vs GBP 4.36 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | GBP 3.74 | 20% | 2.65 | 2.18 | $3.35 |
+| $9.99 | GBP 7.48 | 20% | 5.3 | 4.36 | $6.71 |
+| $19.99 | GBP 14.97 | 20% | 10.6 | 8.73 | $13.42 |
+| $49.99 | GBP 37.44 | 20% | 26.52 | 21.84 | $33.57 |
+| $99.99 | GBP 74.88 | 20% | 53.04 | 43.68 | $67.14 |
+
+## Key Facts for United Kingdom
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | United Kingdom (GB) |
+| Local currency & FX | GBP (0.79 GBP per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 92% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 20% embedded tax deducted before store commission |
+| $9.99 US recommended price | GBP 7.48 (PPP rule) -> $6.71 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+-  [App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+-  [App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+-  [App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+-  [App Store & Play Pricing in Australia (AUD)](https://beyibo.com/pricing/australia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in United Kingdom?
+This calculator models 20% embedded VAT or GST for United Kingdom (GBP) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in United Kingdom?
+At the modeled local price of GBP 7.48 (20% tax included), the tax-exclusive base is GBP 6.23. Developers keep GBP 5.3 ($6.71) under the 15% Small Business or Year-2+ fee, or GBP 4.36 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in United Kingdom?
+Full 100% PPP sets the local price to 92% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+
+
+---
+
+# App Store & Play Pricing in Canada (CAD)
+In Canada (CAD), a $9.99 US app subscription models to CAD 13.06 at 65% PPP adjustment (PPP index 93% of US, 0% modeled VAT/GST). After removing embedded tax, developers keep CAD 11.1 ($8.10) at the 15% store fee versus CAD 9.14 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Canada Price Tiers & Net Proceeds
+Canada (CAD): CAD 13.06 for $9.99 US (0% tax, PPP) · CAD 11.1 ($8.10) net at 15% vs CAD 9.14 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | CAD 6.53 | 0% | 5.55 | 4.57 | $4.05 |
+| $9.99 | CAD 13.06 | 0% | 11.1 | 9.14 | $8.10 |
+| $19.99 | CAD 26.14 | 0% | 22.22 | 18.3 | $16.22 |
+| $49.99 | CAD 65.37 | 0% | 55.56 | 45.76 | $40.56 |
+| $99.99 | CAD 130.75 | 0% | 111.14 | 91.53 | $81.12 |
+
+## Key Facts for Canada
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Canada (CA) |
+| Local currency & FX | CAD (1.37 CAD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 93% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 0% embedded tax deducted before store commission |
+| $9.99 US recommended price | CAD 13.06 (PPP rule) -> $8.10 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+-  [App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+-  [App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+-  [App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+-  [App Store & Play Pricing in Australia (AUD)](https://beyibo.com/pricing/australia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Canada?
+This calculator models 0% embedded VAT or GST for Canada (CAD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Canada?
+At the modeled local price of CAD 13.06 (0% tax included), the tax-exclusive base is CAD 13.06. Developers keep CAD 11.1 ($8.10) under the 15% Small Business or Year-2+ fee, or CAD 9.14 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Canada?
+Full 100% PPP sets the local price to 93% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+
+
+---
+
+# App Store & Play Pricing in Australia (AUD)
+In Australia (AUD), a $9.99 US app subscription models to AUD 14 at 65% PPP adjustment (PPP index 88% of US, 10% modeled VAT/GST). After removing embedded tax, developers keep AUD 10.82 ($7.12) at the 15% store fee versus AUD 8.91 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Australia Price Tiers & Net Proceeds
+Australia (AUD): AUD 14 for $9.99 US (10% tax, PPP) · AUD 10.82 ($7.12) net at 15% vs AUD 8.91 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | AUD 6.99 | 10% | 5.4 | 4.45 | $3.55 |
+| $9.99 | AUD 14 | 10% | 10.82 | 8.91 | $7.12 |
+| $19.99 | AUD 28.01 | 10% | 21.64 | 17.82 | $14.24 |
+| $49.99 | AUD 70.06 | 10% | 54.14 | 44.58 | $35.62 |
+| $99.99 | AUD 140.13 | 10% | 108.28 | 89.17 | $71.24 |
+
+## Key Facts for Australia
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Australia (AU) |
+| Local currency & FX | AUD (1.52 AUD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 88% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 10% embedded tax deducted before store commission |
+| $9.99 US recommended price | AUD 14 (PPP rule) -> $7.12 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+-  [App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+-  [App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+-  [App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+-  [App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Australia?
+This calculator models 10% embedded VAT or GST for Australia (AUD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Australia?
+At the modeled local price of AUD 14 (10% tax included), the tax-exclusive base is AUD 12.73. Developers keep AUD 10.82 ($7.12) under the 15% Small Business or Year-2+ fee, or AUD 8.91 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Australia?
+Full 100% PPP sets the local price to 88% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Australia (AUD)](https://beyibo.com/pricing/australia/)
+
+
+---
+
+# App Store & Play Pricing in Germany (EUR)
+In Germany (EUR), a $9.99 US app subscription models to EUR 8.89 at 65% PPP adjustment (PPP index 95% of US, 19% modeled VAT/GST). After removing embedded tax, developers keep EUR 6.35 ($6.90) at the 15% store fee versus EUR 5.23 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Germany Price Tiers & Net Proceeds
+Germany (EUR): EUR 8.89 for $9.99 US (19% tax, PPP) · EUR 6.35 ($6.90) net at 15% vs EUR 5.23 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 4.44 | 19% | 3.17 | 2.61 | $3.45 |
+| $9.99 | EUR 8.89 | 19% | 6.35 | 5.23 | $6.90 |
+| $19.99 | EUR 17.79 | 19% | 12.71 | 10.46 | $13.81 |
+| $49.99 | EUR 44.5 | 19% | 31.79 | 26.18 | $34.55 |
+| $99.99 | EUR 89 | 19% | 63.57 | 52.35 | $69.10 |
+
+## Key Facts for Germany
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Germany (DE) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 95% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 19% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 8.89 (PPP rule) -> $6.90 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [App Store & Play Pricing in Portugal (EUR)](https://beyibo.com/pricing/portugal/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Germany?
+This calculator models 19% embedded VAT or GST for Germany (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Germany?
+At the modeled local price of EUR 8.89 (19% tax included), the tax-exclusive base is EUR 7.47. Developers keep EUR 6.35 ($6.90) under the 15% Small Business or Year-2+ fee, or EUR 5.23 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Germany?
+Full 100% PPP sets the local price to 95% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+
+
+---
+
+# App Store & Play Pricing in France (EUR)
+In France (EUR), a $9.99 US app subscription models to EUR 8.77 at 65% PPP adjustment (PPP index 93% of US, 20% modeled VAT/GST). After removing embedded tax, developers keep EUR 6.21 ($6.75) at the 15% store fee versus EUR 5.12 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## France Price Tiers & Net Proceeds
+France (EUR): EUR 8.77 for $9.99 US (20% tax, PPP) · EUR 6.21 ($6.75) net at 15% vs EUR 5.12 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 4.38 | 20% | 3.1 | 2.56 | $3.37 |
+| $9.99 | EUR 8.77 | 20% | 6.21 | 5.12 | $6.75 |
+| $19.99 | EUR 17.55 | 20% | 12.43 | 10.24 | $13.51 |
+| $49.99 | EUR 43.9 | 20% | 31.1 | 25.61 | $33.80 |
+| $99.99 | EUR 87.81 | 20% | 62.2 | 51.22 | $67.61 |
+
+## Key Facts for France
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | France (FR) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 93% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 20% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 8.77 (PPP rule) -> $6.75 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [App Store & Play Pricing in Portugal (EUR)](https://beyibo.com/pricing/portugal/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in France?
+This calculator models 20% embedded VAT or GST for France (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in France?
+At the modeled local price of EUR 8.77 (20% tax included), the tax-exclusive base is EUR 7.31. Developers keep EUR 6.21 ($6.75) under the 15% Small Business or Year-2+ fee, or EUR 5.12 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in France?
+Full 100% PPP sets the local price to 93% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+
+
+---
+
+# App Store & Play Pricing in Japan (JPY)
+In Japan (JPY), a $9.99 US app subscription models to JPY 1187 at 65% PPP adjustment (PPP index 68% of US, 10% modeled VAT/GST). After removing embedded tax, developers keep JPY 917.23 ($6.11) at the 15% store fee versus JPY 755.36 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Japan Price Tiers & Net Proceeds
+Japan (JPY): JPY 1187 for $9.99 US (10% tax, PPP) · JPY 917.23 ($6.11) net at 15% vs JPY 755.36 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | JPY 593 | 10% | 458.23 | 377.36 | $3.05 |
+| $9.99 | JPY 1187 | 10% | 917.23 | 755.36 | $6.11 |
+| $19.99 | JPY 2375 | 10% | 1835.23 | 1511.36 | $12.23 |
+| $49.99 | JPY 5939 | 10% | 4589.23 | 3779.36 | $30.59 |
+| $99.99 | JPY 11879 | 10% | 9179.23 | 7559.36 | $61.19 |
+
+## Key Facts for Japan
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Japan (JP) |
+| Local currency & FX | JPY (150 JPY per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 68% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 10% embedded tax deducted before store commission |
+| $9.99 US recommended price | JPY 1187 (PPP rule) -> $6.11 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [App Store & Play Pricing in India (INR)](https://beyibo.com/pricing/india/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Japan?
+This calculator models 10% embedded VAT or GST for Japan (JPY) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Japan?
+At the modeled local price of JPY 1187 (10% tax included), the tax-exclusive base is JPY 1079.09. Developers keep JPY 917.23 ($6.11) under the 15% Small Business or Year-2+ fee, or JPY 755.36 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Japan?
+Full 100% PPP sets the local price to 68% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+
+
+---
+
+# App Store & Play Pricing in South Korea (KRW)
+In South Korea (KRW), a $9.99 US app subscription models to KRW 11277 at 65% PPP adjustment (PPP index 72% of US, 10% modeled VAT/GST). After removing embedded tax, developers keep KRW 8714.05 ($6.31) at the 15% store fee versus KRW 7176.27 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## South Korea Price Tiers & Net Proceeds
+South Korea (KRW): KRW 11277 for $9.99 US (10% tax, PPP) · KRW 8714.05 ($6.31) net at 15% vs KRW 7176.27 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | KRW 5633 | 10% | 4352.77 | 3584.64 | $3.15 |
+| $9.99 | KRW 11277 | 10% | 8714.05 | 7176.27 | $6.31 |
+| $19.99 | KRW 22566 | 10% | 17437.36 | 14360.18 | $12.64 |
+| $49.99 | KRW 56431 | 10% | 43605.77 | 35910.64 | $31.60 |
+| $99.99 | KRW 112873 | 10% | 87220.05 | 71828.27 | $63.20 |
+
+## Key Facts for South Korea
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | South Korea (KR) |
+| Local currency & FX | KRW (1380 KRW per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 72% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 10% embedded tax deducted before store commission |
+| $9.99 US recommended price | KRW 11277 (PPP rule) -> $6.31 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [App Store & Play Pricing in India (INR)](https://beyibo.com/pricing/india/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in South Korea?
+This calculator models 10% embedded VAT or GST for South Korea (KRW) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in South Korea?
+At the modeled local price of KRW 11277 (10% tax included), the tax-exclusive base is KRW 10251.82. Developers keep KRW 8714.05 ($6.31) under the 15% Small Business or Year-2+ fee, or KRW 7176.27 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in South Korea?
+Full 100% PPP sets the local price to 72% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+
+
+---
+
+# App Store & Play Pricing in Switzerland (CHF)
+In Switzerland (CHF), a $9.99 US app subscription models to CHF 9.82 at 65% PPP adjustment (PPP index 118% of US, 8.1% modeled VAT/GST). After removing embedded tax, developers keep CHF 7.72 ($8.77) at the 15% store fee versus CHF 6.36 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Switzerland Price Tiers & Net Proceeds
+Switzerland (CHF): CHF 9.82 for $9.99 US (8.1% tax, PPP) · CHF 7.72 ($8.77) net at 15% vs CHF 6.36 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | CHF 4.9 | 8.1% | 3.85 | 3.17 | $4.38 |
+| $9.99 | CHF 9.82 | 8.1% | 7.72 | 6.36 | $8.77 |
+| $19.99 | CHF 19.65 | 8.1% | 15.45 | 12.72 | $17.56 |
+| $49.99 | CHF 49.14 | 8.1% | 38.64 | 31.82 | $43.91 |
+| $99.99 | CHF 98.29 | 8.1% | 77.29 | 63.65 | $87.83 |
+
+## Key Facts for Switzerland
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Switzerland (CH) |
+| Local currency & FX | CHF (0.88 CHF per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 118% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 8.1% embedded tax deducted before store commission |
+| $9.99 US recommended price | CHF 9.82 (PPP rule) -> $8.77 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Switzerland?
+This calculator models 8.1% embedded VAT or GST for Switzerland (CHF) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Switzerland?
+At the modeled local price of CHF 9.82 (8.1% tax included), the tax-exclusive base is CHF 9.08. Developers keep CHF 7.72 ($8.77) under the 15% Small Business or Year-2+ fee, or CHF 6.36 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Switzerland?
+Full 100% PPP sets the local price to 118% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Switzerland (CHF)](https://beyibo.com/pricing/switzerland/)
+
+
+---
+
+# App Store & Play Pricing in Norway (NOK)
+In Norway (NOK), a $9.99 US app subscription models to NOK 114.9 at 65% PPP adjustment (PPP index 110% of US, 25% modeled VAT/GST). After removing embedded tax, developers keep NOK 78.13 ($7.23) at the 15% store fee versus NOK 64.34 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Norway Price Tiers & Net Proceeds
+Norway (NOK): NOK 114.9 for $9.99 US (25% tax, PPP) · NOK 78.13 ($7.23) net at 15% vs NOK 64.34 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | NOK 57.39 | 25% | 39.03 | 32.14 | $3.61 |
+| $9.99 | NOK 114.9 | 25% | 78.13 | 64.34 | $7.23 |
+| $19.99 | NOK 229.92 | 25% | 156.35 | 128.76 | $14.48 |
+| $49.99 | NOK 574.98 | 25% | 390.99 | 321.99 | $36.20 |
+| $99.99 | NOK 1150.08 | 25% | 782.05 | 644.04 | $72.41 |
+
+## Key Facts for Norway
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Norway (NO) |
+| Local currency & FX | NOK (10.8 NOK per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 110% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 25% embedded tax deducted before store commission |
+| $9.99 US recommended price | NOK 114.9 (PPP rule) -> $7.23 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Norway?
+This calculator models 25% embedded VAT or GST for Norway (NOK) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Norway?
+At the modeled local price of NOK 114.9 (25% tax included), the tax-exclusive base is NOK 91.92. Developers keep NOK 78.13 ($7.23) under the 15% Small Business or Year-2+ fee, or NOK 64.34 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Norway?
+Full 100% PPP sets the local price to 110% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Norway (NOK)](https://beyibo.com/pricing/norway/)
+
+
+---
+
+# App Store & Play Pricing in Sweden (SEK)
+In Sweden (SEK), a $9.99 US app subscription models to SEK 103.53 at 65% PPP adjustment (PPP index 98% of US, 25% modeled VAT/GST). After removing embedded tax, developers keep SEK 70.4 ($6.70) at the 15% store fee versus SEK 57.98 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Sweden Price Tiers & Net Proceeds
+Sweden (SEK): SEK 103.53 for $9.99 US (25% tax, PPP) · SEK 70.4 ($6.70) net at 15% vs SEK 57.98 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | SEK 51.71 | 25% | 35.16 | 28.96 | $3.35 |
+| $9.99 | SEK 103.53 | 25% | 70.4 | 57.98 | $6.70 |
+| $19.99 | SEK 207.17 | 25% | 140.88 | 116.02 | $13.42 |
+| $49.99 | SEK 518.07 | 25% | 352.29 | 290.12 | $33.55 |
+| $99.99 | SEK 1036.25 | 25% | 704.65 | 580.3 | $67.11 |
+
+## Key Facts for Sweden
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Sweden (SE) |
+| Local currency & FX | SEK (10.5 SEK per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 98% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 25% embedded tax deducted before store commission |
+| $9.99 US recommended price | SEK 103.53 (PPP rule) -> $6.70 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Sweden?
+This calculator models 25% embedded VAT or GST for Sweden (SEK) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Sweden?
+At the modeled local price of SEK 103.53 (25% tax included), the tax-exclusive base is SEK 82.82. Developers keep SEK 70.4 ($6.70) under the 15% Small Business or Year-2+ fee, or SEK 57.98 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Sweden?
+Full 100% PPP sets the local price to 98% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Sweden (SEK)](https://beyibo.com/pricing/sweden/)
+
+
+---
+
+# App Store & Play Pricing in Netherlands (EUR)
+In Netherlands (EUR), a $9.99 US app subscription models to EUR 8.89 at 65% PPP adjustment (PPP index 95% of US, 21% modeled VAT/GST). After removing embedded tax, developers keep EUR 6.25 ($6.79) at the 15% store fee versus EUR 5.14 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Netherlands Price Tiers & Net Proceeds
+Netherlands (EUR): EUR 8.89 for $9.99 US (21% tax, PPP) · EUR 6.25 ($6.79) net at 15% vs EUR 5.14 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 4.44 | 21% | 3.12 | 2.57 | $3.39 |
+| $9.99 | EUR 8.89 | 21% | 6.25 | 5.14 | $6.79 |
+| $19.99 | EUR 17.79 | 21% | 12.5 | 10.29 | $13.58 |
+| $49.99 | EUR 44.5 | 21% | 31.26 | 25.74 | $33.98 |
+| $99.99 | EUR 89 | 21% | 62.52 | 51.49 | $67.96 |
+
+## Key Facts for Netherlands
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Netherlands (NL) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 95% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 21% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 8.89 (PPP rule) -> $6.79 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [App Store & Play Pricing in Portugal (EUR)](https://beyibo.com/pricing/portugal/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Netherlands?
+This calculator models 21% embedded VAT or GST for Netherlands (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Netherlands?
+At the modeled local price of EUR 8.89 (21% tax included), the tax-exclusive base is EUR 7.35. Developers keep EUR 6.25 ($6.79) under the 15% Small Business or Year-2+ fee, or EUR 5.14 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Netherlands?
+Full 100% PPP sets the local price to 95% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+
+
+---
+
+# App Store & Play Pricing in Ireland (EUR)
+In Ireland (EUR), a $9.99 US app subscription models to EUR 9.07 at 65% PPP adjustment (PPP index 98% of US, 23% modeled VAT/GST). After removing embedded tax, developers keep EUR 6.27 ($6.81) at the 15% store fee versus EUR 5.16 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Ireland Price Tiers & Net Proceeds
+Ireland (EUR): EUR 9.07 for $9.99 US (23% tax, PPP) · EUR 6.27 ($6.81) net at 15% vs EUR 5.16 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 4.53 | 23% | 3.13 | 2.58 | $3.40 |
+| $9.99 | EUR 9.07 | 23% | 6.27 | 5.16 | $6.81 |
+| $19.99 | EUR 18.15 | 23% | 12.54 | 10.33 | $13.63 |
+| $49.99 | EUR 45.39 | 23% | 31.37 | 25.83 | $34.09 |
+| $99.99 | EUR 90.79 | 23% | 62.74 | 51.67 | $68.20 |
+
+## Key Facts for Ireland
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Ireland (IE) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 98% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 23% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 9.07 (PPP rule) -> $6.81 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+-  [App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+-  [App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+-  [App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+-  [App Store & Play Pricing in Australia (AUD)](https://beyibo.com/pricing/australia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Ireland?
+This calculator models 23% embedded VAT or GST for Ireland (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Ireland?
+At the modeled local price of EUR 9.07 (23% tax included), the tax-exclusive base is EUR 7.37. Developers keep EUR 6.27 ($6.81) under the 15% Small Business or Year-2+ fee, or EUR 5.16 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Ireland?
+Full 100% PPP sets the local price to 98% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+
+
+---
+
+# App Store & Play Pricing in Singapore (SGD)
+In Singapore (SGD), a $9.99 US app subscription models to SGD 12.08 at 65% PPP adjustment (PPP index 85% of US, 9% modeled VAT/GST). After removing embedded tax, developers keep SGD 9.42 ($7.03) at the 15% store fee versus SGD 7.76 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Singapore Price Tiers & Net Proceeds
+Singapore (SGD): SGD 12.08 for $9.99 US (9% tax, PPP) · SGD 9.42 ($7.03) net at 15% vs SGD 7.76 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | SGD 6.03 | 9% | 4.7 | 3.87 | $3.51 |
+| $9.99 | SGD 12.08 | 9% | 9.42 | 7.76 | $7.03 |
+| $19.99 | SGD 24.17 | 9% | 18.85 | 15.52 | $14.07 |
+| $49.99 | SGD 60.46 | 9% | 47.15 | 38.83 | $35.18 |
+| $99.99 | SGD 120.92 | 9% | 94.3 | 77.66 | $70.37 |
+
+## Key Facts for Singapore
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Singapore (SG) |
+| Local currency & FX | SGD (1.34 SGD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 85% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 9% embedded tax deducted before store commission |
+| $9.99 US recommended price | SGD 12.08 (PPP rule) -> $7.03 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [App Store & Play Pricing in India (INR)](https://beyibo.com/pricing/india/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Singapore?
+This calculator models 9% embedded VAT or GST for Singapore (SGD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Singapore?
+At the modeled local price of SGD 12.08 (9% tax included), the tax-exclusive base is SGD 11.08. Developers keep SGD 9.42 ($7.03) under the 15% Small Business or Year-2+ fee, or SGD 7.76 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Singapore?
+Full 100% PPP sets the local price to 85% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+
+
+---
+
+# App Store & Play Pricing in United Arab Emirates (AED)
+In United Arab Emirates (AED), a $9.99 US app subscription models to AED 30.73 at 65% PPP adjustment (PPP index 75% of US, 5% modeled VAT/GST). After removing embedded tax, developers keep AED 24.88 ($6.77) at the 15% store fee versus AED 20.49 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## United Arab Emirates Price Tiers & Net Proceeds
+United Arab Emirates (AED): AED 30.73 for $9.99 US (5% tax, PPP) · AED 24.88 ($6.77) net at 15% vs AED 20.49 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | AED 15.35 | 5% | 12.43 | 10.23 | $3.38 |
+| $9.99 | AED 30.73 | 5% | 24.88 | 20.49 | $6.77 |
+| $19.99 | AED 61.48 | 5% | 49.77 | 40.99 | $13.55 |
+| $49.99 | AED 153.76 | 5% | 124.47 | 102.51 | $33.89 |
+| $99.99 | AED 307.54 | 5% | 248.96 | 205.03 | $67.79 |
+
+## Key Facts for United Arab Emirates
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | United Arab Emirates (AE) |
+| Local currency & FX | AED (3.6725 AED per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 75% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 5% embedded tax deducted before store commission |
+| $9.99 US recommended price | AED 30.73 (PPP rule) -> $6.77 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in United Arab Emirates?
+This calculator models 5% embedded VAT or GST for United Arab Emirates (AED) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in United Arab Emirates?
+At the modeled local price of AED 30.73 (5% tax included), the tax-exclusive base is AED 29.27. Developers keep AED 24.88 ($6.77) under the 15% Small Business or Year-2+ fee, or AED 20.49 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in United Arab Emirates?
+Full 100% PPP sets the local price to 75% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in United Arab Emirates (AED)](https://beyibo.com/pricing/united-arab-emirates/)
+
+
+---
+
+# App Store & Play Pricing in Saudi Arabia (SAR)
+In Saudi Arabia (SAR), a $9.99 US app subscription models to SAR 28.21 at 65% PPP adjustment (PPP index 62% of US, 15% modeled VAT/GST). After removing embedded tax, developers keep SAR 20.85 ($5.56) at the 15% store fee versus SAR 17.17 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Saudi Arabia Price Tiers & Net Proceeds
+Saudi Arabia (SAR): SAR 28.21 for $9.99 US (15% tax, PPP) · SAR 20.85 ($5.56) net at 15% vs SAR 17.17 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | SAR 14.09 | 15% | 10.41 | 8.58 | $2.78 |
+| $9.99 | SAR 28.21 | 15% | 20.85 | 17.17 | $5.56 |
+| $19.99 | SAR 56.45 | 15% | 41.72 | 34.36 | $11.13 |
+| $49.99 | SAR 141.16 | 15% | 104.34 | 85.92 | $27.82 |
+| $99.99 | SAR 282.35 | 15% | 208.69 | 171.87 | $55.65 |
+
+## Key Facts for Saudi Arabia
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Saudi Arabia (SA) |
+| Local currency & FX | SAR (3.75 SAR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 62% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 15% embedded tax deducted before store commission |
+| $9.99 US recommended price | SAR 28.21 (PPP rule) -> $5.56 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Saudi Arabia?
+This calculator models 15% embedded VAT or GST for Saudi Arabia (SAR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Saudi Arabia?
+At the modeled local price of SAR 28.21 (15% tax included), the tax-exclusive base is SAR 24.53. Developers keep SAR 20.85 ($5.56) under the 15% Small Business or Year-2+ fee, or SAR 17.17 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Saudi Arabia?
+Full 100% PPP sets the local price to 62% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Saudi Arabia (SAR)](https://beyibo.com/pricing/saudi-arabia/)
+
+
+---
+
+# App Store & Play Pricing in Italy (EUR)
+In Italy (EUR), a $9.99 US app subscription models to EUR 8.47 at 65% PPP adjustment (PPP index 88% of US, 22% modeled VAT/GST). After removing embedded tax, developers keep EUR 5.9 ($6.41) at the 15% store fee versus EUR 4.86 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Italy Price Tiers & Net Proceeds
+Italy (EUR): EUR 8.47 for $9.99 US (22% tax, PPP) · EUR 5.9 ($6.41) net at 15% vs EUR 4.86 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 4.23 | 22% | 2.95 | 2.43 | $3.20 |
+| $9.99 | EUR 8.47 | 22% | 5.9 | 4.86 | $6.41 |
+| $19.99 | EUR 16.96 | 22% | 11.82 | 9.73 | $12.84 |
+| $49.99 | EUR 42.4 | 22% | 29.54 | 24.33 | $32.11 |
+| $99.99 | EUR 84.82 | 22% | 59.1 | 48.67 | $64.23 |
+
+## Key Facts for Italy
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Italy (IT) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 88% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 22% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 8.47 (PPP rule) -> $6.41 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [App Store & Play Pricing in Portugal (EUR)](https://beyibo.com/pricing/portugal/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Italy?
+This calculator models 22% embedded VAT or GST for Italy (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Italy?
+At the modeled local price of EUR 8.47 (22% tax included), the tax-exclusive base is EUR 6.94. Developers keep EUR 5.9 ($6.41) under the 15% Small Business or Year-2+ fee, or EUR 4.86 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Italy?
+Full 100% PPP sets the local price to 88% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+
+
+---
+
+# App Store & Play Pricing in Spain (EUR)
+In Spain (EUR), a $9.99 US app subscription models to EUR 8.12 at 65% PPP adjustment (PPP index 82% of US, 21% modeled VAT/GST). After removing embedded tax, developers keep EUR 5.7 ($6.20) at the 15% store fee versus EUR 4.7 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Spain Price Tiers & Net Proceeds
+Spain (EUR): EUR 8.12 for $9.99 US (21% tax, PPP) · EUR 5.7 ($6.20) net at 15% vs EUR 4.7 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 4.05 | 21% | 2.85 | 2.34 | $3.09 |
+| $9.99 | EUR 8.12 | 21% | 5.7 | 4.7 | $6.20 |
+| $19.99 | EUR 16.24 | 21% | 11.41 | 9.4 | $12.40 |
+| $49.99 | EUR 40.61 | 21% | 28.53 | 23.49 | $31.01 |
+| $99.99 | EUR 81.23 | 21% | 57.06 | 46.99 | $62.02 |
+
+## Key Facts for Spain
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Spain (ES) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 82% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 21% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 8.12 (PPP rule) -> $6.20 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Portugal (EUR)](https://beyibo.com/pricing/portugal/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Spain?
+This calculator models 21% embedded VAT or GST for Spain (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Spain?
+At the modeled local price of EUR 8.12 (21% tax included), the tax-exclusive base is EUR 6.71. Developers keep EUR 5.7 ($6.20) under the 15% Small Business or Year-2+ fee, or EUR 4.7 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Spain?
+Full 100% PPP sets the local price to 82% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+
+
+---
+
+# App Store & Play Pricing in New Zealand (NZD)
+In New Zealand (NZD), a $9.99 US app subscription models to NZD 14.98 at 65% PPP adjustment (PPP index 86% of US, 15% modeled VAT/GST). After removing embedded tax, developers keep NZD 11.07 ($6.71) at the 15% store fee versus NZD 9.12 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## New Zealand Price Tiers & Net Proceeds
+New Zealand (NZD): NZD 14.98 for $9.99 US (15% tax, PPP) · NZD 11.07 ($6.71) net at 15% vs NZD 9.12 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | NZD 7.48 | 15% | 5.53 | 4.55 | $3.35 |
+| $9.99 | NZD 14.98 | 15% | 11.07 | 9.12 | $6.71 |
+| $19.99 | NZD 29.98 | 15% | 22.16 | 18.25 | $13.43 |
+| $49.99 | NZD 74.98 | 15% | 55.42 | 45.64 | $33.59 |
+| $99.99 | NZD 149.97 | 15% | 110.85 | 91.29 | $67.18 |
+
+## Key Facts for New Zealand
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | New Zealand (NZ) |
+| Local currency & FX | NZD (1.65 NZD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 86% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 15% embedded tax deducted before store commission |
+| $9.99 US recommended price | NZD 14.98 (PPP rule) -> $6.71 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+-  [App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+-  [App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+-  [App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+-  [App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in New Zealand?
+This calculator models 15% embedded VAT or GST for New Zealand (NZD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in New Zealand?
+At the modeled local price of NZD 14.98 (15% tax included), the tax-exclusive base is NZD 13.03. Developers keep NZD 11.07 ($6.71) under the 15% Small Business or Year-2+ fee, or NZD 9.12 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in New Zealand?
+Full 100% PPP sets the local price to 86% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in New Zealand (NZD)](https://beyibo.com/pricing/new-zealand/)
+
+
+---
+
+# App Store & Play Pricing in Denmark (DKK)
+In Denmark (DKK), a $9.99 US app subscription models to DKK 71.17 at 65% PPP adjustment (PPP index 105% of US, 25% modeled VAT/GST). After removing embedded tax, developers keep DKK 48.4 ($7.01) at the 15% store fee versus DKK 39.86 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Denmark Price Tiers & Net Proceeds
+Denmark (DKK): DKK 71.17 for $9.99 US (25% tax, PPP) · DKK 48.4 ($7.01) net at 15% vs DKK 39.86 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | DKK 35.55 | 25% | 24.17 | 19.91 | $3.50 |
+| $9.99 | DKK 71.17 | 25% | 48.4 | 39.86 | $7.01 |
+| $19.99 | DKK 142.41 | 25% | 96.84 | 79.75 | $14.03 |
+| $49.99 | DKK 356.14 | 25% | 242.18 | 199.44 | $35.10 |
+| $99.99 | DKK 712.35 | 25% | 484.4 | 398.92 | $70.20 |
+
+## Key Facts for Denmark
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Denmark (DK) |
+| Local currency & FX | DKK (6.9 DKK per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 105% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 25% embedded tax deducted before store commission |
+| $9.99 US recommended price | DKK 71.17 (PPP rule) -> $7.01 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Denmark?
+This calculator models 25% embedded VAT or GST for Denmark (DKK) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Denmark?
+At the modeled local price of DKK 71.17 (25% tax included), the tax-exclusive base is DKK 56.94. Developers keep DKK 48.4 ($7.01) under the 15% Small Business or Year-2+ fee, or DKK 39.86 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Denmark?
+Full 100% PPP sets the local price to 105% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Denmark (DKK)](https://beyibo.com/pricing/denmark/)
+
+
+---
+
+# App Store & Play Pricing in Brazil (BRL)
+In Brazil (BRL), a $9.99 US app subscription models to BRL 34.66 at 65% PPP adjustment (PPP index 45% of US, 0% modeled VAT/GST). After removing embedded tax, developers keep BRL 29.46 ($5.46) at the 15% store fee versus BRL 24.26 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Brazil Price Tiers & Net Proceeds
+Brazil (BRL): BRL 34.66 for $9.99 US (0% tax, PPP) · BRL 29.46 ($5.46) net at 15% vs BRL 24.26 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | BRL 17.31 | 0% | 14.71 | 12.12 | $2.72 |
+| $9.99 | BRL 34.66 | 0% | 29.46 | 24.26 | $5.46 |
+| $19.99 | BRL 69.36 | 0% | 58.96 | 48.55 | $10.92 |
+| $49.99 | BRL 173.44 | 0% | 147.42 | 121.41 | $27.30 |
+| $99.99 | BRL 346.92 | 0% | 294.88 | 242.84 | $54.61 |
+
+## Key Facts for Brazil
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Brazil (BR) |
+| Local currency & FX | BRL (5.4 BRL per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 45% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 0% embedded tax deducted before store commission |
+| $9.99 US recommended price | BRL 34.66 (PPP rule) -> $5.46 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Chile (CLP)](https://beyibo.com/pricing/chile/)
+-  [App Store & Play Pricing in Colombia (COP)](https://beyibo.com/pricing/colombia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Brazil?
+This calculator models 0% embedded VAT or GST for Brazil (BRL) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Brazil?
+At the modeled local price of BRL 34.66 (0% tax included), the tax-exclusive base is BRL 34.66. Developers keep BRL 29.46 ($5.46) under the 15% Small Business or Year-2+ fee, or BRL 24.26 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Brazil?
+Full 100% PPP sets the local price to 45% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Brazil (BRL)](https://beyibo.com/pricing/brazil/)
+
+
+---
+
+# App Store & Play Pricing in Mexico (MXN)
+In Mexico (MXN), a $9.99 US app subscription models to MXN 124.75 at 65% PPP adjustment (PPP index 50% of US, 16% modeled VAT/GST). After removing embedded tax, developers keep MXN 91.41 ($4.94) at the 15% store fee versus MXN 75.28 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Mexico Price Tiers & Net Proceeds
+Mexico (MXN): MXN 124.75 for $9.99 US (16% tax, PPP) · MXN 91.41 ($4.94) net at 15% vs MXN 75.28 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | MXN 62.31 | 16% | 45.66 | 37.6 | $2.47 |
+| $9.99 | MXN 124.75 | 16% | 91.41 | 75.28 | $4.94 |
+| $19.99 | MXN 249.63 | 16% | 182.92 | 150.64 | $9.89 |
+| $49.99 | MXN 624.25 | 16% | 457.42 | 376.7 | $24.73 |
+| $99.99 | MXN 1248.63 | 16% | 914.94 | 753.48 | $49.46 |
+
+## Key Facts for Mexico
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Mexico (MX) |
+| Local currency & FX | MXN (18.5 MXN per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 50% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 16% embedded tax deducted before store commission |
+| $9.99 US recommended price | MXN 124.75 (PPP rule) -> $4.94 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in United States (USD)](https://beyibo.com/pricing/united-states/)
+-  [App Store & Play Pricing in Canada (CAD)](https://beyibo.com/pricing/canada/)
+-  [App Store & Play Pricing in United Kingdom (GBP)](https://beyibo.com/pricing/united-kingdom/)
+-  [App Store & Play Pricing in Ireland (EUR)](https://beyibo.com/pricing/ireland/)
+-  [App Store & Play Pricing in Australia (AUD)](https://beyibo.com/pricing/australia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Mexico?
+This calculator models 16% embedded VAT or GST for Mexico (MXN) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Mexico?
+At the modeled local price of MXN 124.75 (16% tax included), the tax-exclusive base is MXN 107.54. Developers keep MXN 91.41 ($4.94) under the 15% Small Business or Year-2+ fee, or MXN 75.28 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Mexico?
+Full 100% PPP sets the local price to 50% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Mexico (MXN)](https://beyibo.com/pricing/mexico/)
+
+
+---
+
+# App Store & Play Pricing in Poland (PLN)
+In Poland (PLN), a $9.99 US app subscription models to PLN 28.27 at 65% PPP adjustment (PPP index 55% of US, 23% modeled VAT/GST). After removing embedded tax, developers keep PLN 19.54 ($4.88) at the 15% store fee versus PLN 16.09 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Poland Price Tiers & Net Proceeds
+Poland (PLN): PLN 28.27 for $9.99 US (23% tax, PPP) · PLN 19.54 ($4.88) net at 15% vs PLN 16.09 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | PLN 14.12 | 23% | 9.76 | 8.04 | $2.44 |
+| $9.99 | PLN 28.27 | 23% | 19.54 | 16.09 | $4.88 |
+| $19.99 | PLN 56.57 | 23% | 39.09 | 32.19 | $9.77 |
+| $49.99 | PLN 141.47 | 23% | 97.76 | 80.51 | $24.44 |
+| $99.99 | PLN 282.97 | 23% | 195.55 | 161.04 | $48.89 |
+
+## Key Facts for Poland
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Poland (PL) |
+| Local currency & FX | PLN (4 PLN per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 55% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 23% embedded tax deducted before store commission |
+| $9.99 US recommended price | PLN 28.27 (PPP rule) -> $4.88 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [App Store & Play Pricing in Israel (ILS)](https://beyibo.com/pricing/israel/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Poland?
+This calculator models 23% embedded VAT or GST for Poland (PLN) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Poland?
+At the modeled local price of PLN 28.27 (23% tax included), the tax-exclusive base is PLN 22.98. Developers keep PLN 19.54 ($4.88) under the 15% Small Business or Year-2+ fee, or PLN 16.09 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Poland?
+Full 100% PPP sets the local price to 55% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+
+
+---
+
+# App Store & Play Pricing in Turkey (TRY)
+In Turkey (TRY), a $9.99 US app subscription models to TRY 234.12 at 65% PPP adjustment (PPP index 30% of US, 20% modeled VAT/GST). After removing embedded tax, developers keep TRY 165.84 ($3.86) at the 15% store fee versus TRY 136.57 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Turkey Price Tiers & Net Proceeds
+Turkey (TRY): TRY 234.12 for $9.99 US (20% tax, PPP) · TRY 165.84 ($3.86) net at 15% vs TRY 136.57 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | TRY 116.94 | 20% | 82.83 | 68.22 | $1.93 |
+| $9.99 | TRY 234.12 | 20% | 165.84 | 136.57 | $3.86 |
+| $19.99 | TRY 468.47 | 20% | 331.83 | 273.27 | $7.72 |
+| $49.99 | TRY 1171.52 | 20% | 829.83 | 683.39 | $19.30 |
+| $99.99 | TRY 2343.27 | 20% | 1659.82 | 1366.91 | $38.60 |
+
+## Key Facts for Turkey
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Turkey (TR) |
+| Local currency & FX | TRY (43 TRY per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 30% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 20% embedded tax deducted before store commission |
+| $9.99 US recommended price | TRY 234.12 (PPP rule) -> $3.86 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Israel (ILS)](https://beyibo.com/pricing/israel/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Turkey?
+This calculator models 20% embedded VAT or GST for Turkey (TRY) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Turkey?
+At the modeled local price of TRY 234.12 (20% tax included), the tax-exclusive base is TRY 195.1. Developers keep TRY 165.84 ($3.86) under the 15% Small Business or Year-2+ fee, or TRY 136.57 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Turkey?
+Full 100% PPP sets the local price to 30% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+
+
+---
+
+# App Store & Play Pricing in Czechia (CZK)
+In Czechia (CZK), a $9.99 US app subscription models to CZK 170.03 at 65% PPP adjustment (PPP index 60% of US, 21% modeled VAT/GST). After removing embedded tax, developers keep CZK 119.44 ($5.19) at the 15% store fee versus CZK 98.36 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Czechia Price Tiers & Net Proceeds
+Czechia (CZK): CZK 170.03 for $9.99 US (21% tax, PPP) · CZK 119.44 ($5.19) net at 15% vs CZK 98.36 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | CZK 84.93 | 21% | 59.66 | 49.13 | $2.59 |
+| $9.99 | CZK 170.03 | 21% | 119.44 | 98.36 | $5.19 |
+| $19.99 | CZK 340.23 | 21% | 239 | 196.83 | $10.39 |
+| $49.99 | CZK 850.83 | 21% | 597.69 | 492.22 | $25.99 |
+| $99.99 | CZK 1701.83 | 21% | 1195.5 | 984.53 | $51.98 |
+
+## Key Facts for Czechia
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Czechia (CZ) |
+| Local currency & FX | CZK (23 CZK per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 60% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 21% embedded tax deducted before store commission |
+| $9.99 US recommended price | CZK 170.03 (PPP rule) -> $5.19 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [App Store & Play Pricing in Israel (ILS)](https://beyibo.com/pricing/israel/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Czechia?
+This calculator models 21% embedded VAT or GST for Czechia (CZK) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Czechia?
+At the modeled local price of CZK 170.03 (21% tax included), the tax-exclusive base is CZK 140.52. Developers keep CZK 119.44 ($5.19) under the 15% Small Business or Year-2+ fee, or CZK 98.36 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Czechia?
+Full 100% PPP sets the local price to 60% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+
+
+---
+
+# App Store & Play Pricing in Chile (CLP)
+In Chile (CLP), a $9.99 US app subscription models to CLP 6715 at 65% PPP adjustment (PPP index 55% of US, 19% modeled VAT/GST). After removing embedded tax, developers keep CLP 4796.43 ($5.05) at the 15% store fee versus CLP 3950 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Chile Price Tiers & Net Proceeds
+Chile (CLP): CLP 6715 for $9.99 US (19% tax, PPP) · CLP 4796.43 ($5.05) net at 15% vs CLP 3950 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | CLP 3354 | 19% | 2395.71 | 1972.94 | $2.52 |
+| $9.99 | CLP 6715 | 19% | 4796.43 | 3950 | $5.05 |
+| $19.99 | CLP 13436 | 19% | 9597.14 | 7903.53 | $10.10 |
+| $49.99 | CLP 33600 | 19% | 24000 | 19764.71 | $25.26 |
+| $99.99 | CLP 67206 | 19% | 48004.29 | 39532.94 | $50.53 |
+
+## Key Facts for Chile
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Chile (CL) |
+| Local currency & FX | CLP (950 CLP per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 55% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 19% embedded tax deducted before store commission |
+| $9.99 US recommended price | CLP 6715 (PPP rule) -> $5.05 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Brazil (BRL)](https://beyibo.com/pricing/brazil/)
+-  [App Store & Play Pricing in Colombia (COP)](https://beyibo.com/pricing/colombia/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Chile?
+This calculator models 19% embedded VAT or GST for Chile (CLP) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Chile?
+At the modeled local price of CLP 6715 (19% tax included), the tax-exclusive base is CLP 5642.86. Developers keep CLP 4796.43 ($5.05) under the 15% Small Business or Year-2+ fee, or CLP 3950 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Chile?
+Full 100% PPP sets the local price to 55% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Chile (CLP)](https://beyibo.com/pricing/chile/)
+
+
+---
+
+# App Store & Play Pricing in Colombia (COP)
+In Colombia (COP), a $9.99 US app subscription models to COP 25594.38 at 65% PPP adjustment (PPP index 40% of US, 19% modeled VAT/GST). After removing embedded tax, developers keep COP 18281.7 ($4.35) at the 15% store fee versus COP 15055.52 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Colombia Price Tiers & Net Proceeds
+Colombia (COP): COP 25594.38 for $9.99 US (19% tax, PPP) · COP 18281.7 ($4.35) net at 15% vs COP 15055.52 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | COP 12784.38 | 19% | 9131.7 | 7520.22 | $2.17 |
+| $9.99 | COP 25594.38 | 19% | 18281.7 | 15055.52 | $4.35 |
+| $19.99 | COP 51214.38 | 19% | 36581.7 | 30126.11 | $8.71 |
+| $49.99 | COP 128074.38 | 19% | 91481.7 | 75337.87 | $21.78 |
+| $99.99 | COP 256174.38 | 19% | 182981.7 | 150690.81 | $43.57 |
+
+## Key Facts for Colombia
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Colombia (CO) |
+| Local currency & FX | COP (4200 COP per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 40% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 19% embedded tax deducted before store commission |
+| $9.99 US recommended price | COP 25594.38 (PPP rule) -> $4.35 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Brazil (BRL)](https://beyibo.com/pricing/brazil/)
+-  [App Store & Play Pricing in Chile (CLP)](https://beyibo.com/pricing/chile/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Colombia?
+This calculator models 19% embedded VAT or GST for Colombia (COP) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Colombia?
+At the modeled local price of COP 25594.38 (19% tax included), the tax-exclusive base is COP 21507.88. Developers keep COP 18281.7 ($4.35) under the 15% Small Business or Year-2+ fee, or COP 15055.52 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Colombia?
+Full 100% PPP sets the local price to 40% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Colombia (COP)](https://beyibo.com/pricing/colombia/)
+
+
+---
+
+# App Store & Play Pricing in Malaysia (MYR)
+In Malaysia (MYR), a $9.99 US app subscription models to MYR 28.56 at 65% PPP adjustment (PPP index 45% of US, 8% modeled VAT/GST). After removing embedded tax, developers keep MYR 22.48 ($5.05) at the 15% store fee versus MYR 18.51 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Malaysia Price Tiers & Net Proceeds
+Malaysia (MYR): MYR 28.56 for $9.99 US (8% tax, PPP) · MYR 22.48 ($5.05) net at 15% vs MYR 18.51 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | MYR 14.27 | 8% | 11.23 | 9.25 | $2.52 |
+| $9.99 | MYR 28.56 | 8% | 22.48 | 18.51 | $5.05 |
+| $19.99 | MYR 57.15 | 8% | 44.98 | 37.04 | $10.11 |
+| $49.99 | MYR 142.93 | 8% | 112.49 | 92.64 | $25.28 |
+| $99.99 | MYR 285.88 | 8% | 225 | 185.29 | $50.56 |
+
+## Key Facts for Malaysia
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Malaysia (MY) |
+| Local currency & FX | MYR (4.45 MYR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 45% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 8% embedded tax deducted before store commission |
+| $9.99 US recommended price | MYR 28.56 (PPP rule) -> $5.05 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Malaysia?
+This calculator models 8% embedded VAT or GST for Malaysia (MYR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Malaysia?
+At the modeled local price of MYR 28.56 (8% tax included), the tax-exclusive base is MYR 26.44. Developers keep MYR 22.48 ($5.05) under the 15% Small Business or Year-2+ fee, or MYR 18.51 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Malaysia?
+Full 100% PPP sets the local price to 45% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Malaysia (MYR)](https://beyibo.com/pricing/malaysia/)
+
+
+---
+
+# App Store & Play Pricing in Thailand (THB)
+In Thailand (THB), a $9.99 US app subscription models to THB 224.65 at 65% PPP adjustment (PPP index 45% of US, 7% modeled VAT/GST). After removing embedded tax, developers keep THB 178.46 ($5.10) at the 15% store fee versus THB 146.97 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Thailand Price Tiers & Net Proceeds
+Thailand (THB): THB 224.65 for $9.99 US (7% tax, PPP) · THB 178.46 ($5.10) net at 15% vs THB 146.97 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | THB 112.21 | 7% | 89.14 | 73.41 | $2.55 |
+| $9.99 | THB 224.65 | 7% | 178.46 | 146.97 | $5.10 |
+| $19.99 | THB 449.53 | 7% | 357.1 | 294.09 | $10.20 |
+| $49.99 | THB 1124.15 | 7% | 893.02 | 735.43 | $25.51 |
+| $99.99 | THB 2248.53 | 7% | 1786.22 | 1471 | $51.03 |
+
+## Key Facts for Thailand
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Thailand (TH) |
+| Local currency & FX | THB (35 THB per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 45% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 7% embedded tax deducted before store commission |
+| $9.99 US recommended price | THB 224.65 (PPP rule) -> $5.10 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Thailand?
+This calculator models 7% embedded VAT or GST for Thailand (THB) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Thailand?
+At the modeled local price of THB 224.65 (7% tax included), the tax-exclusive base is THB 209.95. Developers keep THB 178.46 ($5.10) under the 15% Small Business or Year-2+ fee, or THB 146.97 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Thailand?
+Full 100% PPP sets the local price to 45% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Thailand (THB)](https://beyibo.com/pricing/thailand/)
+
+
+---
+
+# App Store & Play Pricing in South Africa (ZAR)
+In South Africa (ZAR), a $9.99 US app subscription models to ZAR 112.03 at 65% PPP adjustment (PPP index 42% of US, 15% modeled VAT/GST). After removing embedded tax, developers keep ZAR 82.8 ($4.60) at the 15% store fee versus ZAR 68.19 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## South Africa Price Tiers & Net Proceeds
+South Africa (ZAR): ZAR 112.03 for $9.99 US (15% tax, PPP) · ZAR 82.8 ($4.60) net at 15% vs ZAR 68.19 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | ZAR 55.96 | 15% | 41.36 | 34.06 | $2.30 |
+| $9.99 | ZAR 112.03 | 15% | 82.8 | 68.19 | $4.60 |
+| $19.99 | ZAR 224.17 | 15% | 165.69 | 136.45 | $9.21 |
+| $49.99 | ZAR 560.59 | 15% | 414.35 | 341.23 | $23.02 |
+| $99.99 | ZAR 1121.29 | 15% | 828.78 | 682.52 | $46.04 |
+
+## Key Facts for South Africa
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | South Africa (ZA) |
+| Local currency & FX | ZAR (18 ZAR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 42% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 15% embedded tax deducted before store commission |
+| $9.99 US recommended price | ZAR 112.03 (PPP rule) -> $4.60 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in South Africa?
+This calculator models 15% embedded VAT or GST for South Africa (ZAR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in South Africa?
+At the modeled local price of ZAR 112.03 (15% tax included), the tax-exclusive base is ZAR 97.42. Developers keep ZAR 82.8 ($4.60) under the 15% Small Business or Year-2+ fee, or ZAR 68.19 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in South Africa?
+Full 100% PPP sets the local price to 42% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in South Africa (ZAR)](https://beyibo.com/pricing/south-africa/)
+
+
+---
+
+# App Store & Play Pricing in Romania (RON)
+In Romania (RON), a $9.99 US app subscription models to RON 31.02 at 65% PPP adjustment (PPP index 50% of US, 19% modeled VAT/GST). After removing embedded tax, developers keep RON 22.16 ($4.82) at the 15% store fee versus RON 18.25 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Romania Price Tiers & Net Proceeds
+Romania (RON): RON 31.02 for $9.99 US (19% tax, PPP) · RON 22.16 ($4.82) net at 15% vs RON 18.25 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | RON 15.49 | 19% | 11.06 | 9.11 | $2.41 |
+| $9.99 | RON 31.02 | 19% | 22.16 | 18.25 | $4.82 |
+| $19.99 | RON 62.07 | 19% | 44.34 | 36.51 | $9.64 |
+| $49.99 | RON 155.22 | 19% | 110.87 | 91.31 | $24.10 |
+| $99.99 | RON 310.47 | 19% | 221.76 | 182.63 | $48.21 |
+
+## Key Facts for Romania
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Romania (RO) |
+| Local currency & FX | RON (4.6 RON per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 50% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 19% embedded tax deducted before store commission |
+| $9.99 US recommended price | RON 31.02 (PPP rule) -> $4.82 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [App Store & Play Pricing in Israel (ILS)](https://beyibo.com/pricing/israel/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Romania?
+This calculator models 19% embedded VAT or GST for Romania (RON) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Romania?
+At the modeled local price of RON 31.02 (19% tax included), the tax-exclusive base is RON 26.07. Developers keep RON 22.16 ($4.82) under the 15% Small Business or Year-2+ fee, or RON 18.25 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Romania?
+Full 100% PPP sets the local price to 50% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+
+
+---
+
+# App Store & Play Pricing in Hungary (HUF)
+In Hungary (HUF), a $9.99 US app subscription models to HUF 2543 at 65% PPP adjustment (PPP index 52% of US, 27% modeled VAT/GST). After removing embedded tax, developers keep HUF 1702.01 ($4.60) at the 15% store fee versus HUF 1401.65 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Hungary Price Tiers & Net Proceeds
+Hungary (HUF): HUF 2543 for $9.99 US (27% tax, PPP) · HUF 1702.01 ($4.60) net at 15% vs HUF 1401.65 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | HUF 1270 | 27% | 850 | 700 | $2.30 |
+| $9.99 | HUF 2543 | 27% | 1702.01 | 1401.65 | $4.60 |
+| $19.99 | HUF 5089 | 27% | 3406.02 | 2804.96 | $9.21 |
+| $49.99 | HUF 12725 | 27% | 8516.73 | 7013.78 | $23.02 |
+| $99.99 | HUF 25453 | 27% | 17035.47 | 14029.21 | $46.04 |
+
+## Key Facts for Hungary
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Hungary (HU) |
+| Local currency & FX | HUF (370 HUF per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 52% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 27% embedded tax deducted before store commission |
+| $9.99 US recommended price | HUF 2543 (PPP rule) -> $4.60 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [App Store & Play Pricing in Israel (ILS)](https://beyibo.com/pricing/israel/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Hungary?
+This calculator models 27% embedded VAT or GST for Hungary (HUF) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Hungary?
+At the modeled local price of HUF 2543 (27% tax included), the tax-exclusive base is HUF 2002.36. Developers keep HUF 1702.01 ($4.60) under the 15% Small Business or Year-2+ fee, or HUF 1401.65 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Hungary?
+Full 100% PPP sets the local price to 52% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+
+
+---
+
+# App Store & Play Pricing in Israel (ILS)
+In Israel (ILS), a $9.99 US app subscription models to ILS 32.16 at 65% PPP adjustment (PPP index 80% of US, 18% modeled VAT/GST). After removing embedded tax, developers keep ILS 23.17 ($6.26) at the 15% store fee versus ILS 19.08 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Israel Price Tiers & Net Proceeds
+Israel (ILS): ILS 32.16 for $9.99 US (18% tax, PPP) · ILS 23.17 ($6.26) net at 15% vs ILS 19.08 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | ILS 16.06 | 18% | 11.57 | 9.53 | $3.13 |
+| $9.99 | ILS 32.16 | 18% | 23.17 | 19.08 | $6.26 |
+| $19.99 | ILS 64.35 | 18% | 46.35 | 38.17 | $12.53 |
+| $49.99 | ILS 160.92 | 18% | 115.92 | 95.46 | $31.33 |
+| $99.99 | ILS 321.87 | 18% | 231.86 | 190.94 | $62.66 |
+
+## Key Facts for Israel
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Israel (IL) |
+| Local currency & FX | ILS (3.7 ILS per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 80% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 18% embedded tax deducted before store commission |
+| $9.99 US recommended price | ILS 32.16 (PPP rule) -> $6.26 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Israel?
+This calculator models 18% embedded VAT or GST for Israel (ILS) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Israel?
+At the modeled local price of ILS 32.16 (18% tax included), the tax-exclusive base is ILS 27.25. Developers keep ILS 23.17 ($6.26) under the 15% Small Business or Year-2+ fee, or ILS 19.08 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Israel?
+Full 100% PPP sets the local price to 80% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Israel (ILS)](https://beyibo.com/pricing/israel/)
+
+
+---
+
+# App Store & Play Pricing in Taiwan (TWD)
+In Taiwan (TWD), a $9.99 US app subscription models to TWD 226.17 at 65% PPP adjustment (PPP index 55% of US, 5% modeled VAT/GST). After removing embedded tax, developers keep TWD 183.09 ($5.72) at the 15% store fee versus TWD 150.78 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Taiwan Price Tiers & Net Proceeds
+Taiwan (TWD): TWD 226.17 for $9.99 US (5% tax, PPP) · TWD 183.09 ($5.72) net at 15% vs TWD 150.78 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | TWD 112.97 | 5% | 91.45 | 75.31 | $2.86 |
+| $9.99 | TWD 226.17 | 5% | 183.09 | 150.78 | $5.72 |
+| $19.99 | TWD 452.57 | 5% | 366.37 | 301.71 | $11.45 |
+| $49.99 | TWD 1131.77 | 5% | 916.19 | 754.51 | $28.63 |
+| $99.99 | TWD 2263.77 | 5% | 1832.58 | 1509.18 | $57.27 |
+
+## Key Facts for Taiwan
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Taiwan (TW) |
+| Local currency & FX | TWD (32 TWD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 55% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 5% embedded tax deducted before store commission |
+| $9.99 US recommended price | TWD 226.17 (PPP rule) -> $5.72 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [App Store & Play Pricing in India (INR)](https://beyibo.com/pricing/india/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Taiwan?
+This calculator models 5% embedded VAT or GST for Taiwan (TWD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Taiwan?
+At the modeled local price of TWD 226.17 (5% tax included), the tax-exclusive base is TWD 215.4. Developers keep TWD 183.09 ($5.72) under the 15% Small Business or Year-2+ fee, or TWD 150.78 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Taiwan?
+Full 100% PPP sets the local price to 55% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+
+
+---
+
+# App Store & Play Pricing in Hong Kong (HKD)
+In Hong Kong (HKD), a $9.99 US app subscription models to HKD 67.79 at 65% PPP adjustment (PPP index 80% of US, 0% modeled VAT/GST). After removing embedded tax, developers keep HKD 57.62 ($7.39) at the 15% store fee versus HKD 47.45 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Hong Kong Price Tiers & Net Proceeds
+Hong Kong (HKD): HKD 67.79 for $9.99 US (0% tax, PPP) · HKD 57.62 ($7.39) net at 15% vs HKD 47.45 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | HKD 33.86 | 0% | 28.78 | 23.7 | $3.69 |
+| $9.99 | HKD 67.79 | 0% | 57.62 | 47.45 | $7.39 |
+| $19.99 | HKD 135.65 | 0% | 115.3 | 94.96 | $14.78 |
+| $49.99 | HKD 339.23 | 0% | 288.35 | 237.46 | $36.97 |
+| $99.99 | HKD 678.53 | 0% | 576.75 | 474.97 | $73.94 |
+
+## Key Facts for Hong Kong
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Hong Kong (HK) |
+| Local currency & FX | HKD (7.8 HKD per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 80% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 0% embedded tax deducted before store commission |
+| $9.99 US recommended price | HKD 67.79 (PPP rule) -> $7.39 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in India (INR)](https://beyibo.com/pricing/india/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Hong Kong?
+This calculator models 0% embedded VAT or GST for Hong Kong (HKD) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Hong Kong?
+At the modeled local price of HKD 67.79 (0% tax included), the tax-exclusive base is HKD 67.79. Developers keep HKD 57.62 ($7.39) under the 15% Small Business or Year-2+ fee, or HKD 47.45 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Hong Kong?
+Full 100% PPP sets the local price to 80% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+
+
+---
+
+# App Store & Play Pricing in Portugal (EUR)
+In Portugal (EUR), a $9.99 US app subscription models to EUR 7.52 at 65% PPP adjustment (PPP index 72% of US, 23% modeled VAT/GST). After removing embedded tax, developers keep EUR 5.2 ($5.65) at the 15% store fee versus EUR 4.28 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Portugal Price Tiers & Net Proceeds
+Portugal (EUR): EUR 7.52 for $9.99 US (23% tax, PPP) · EUR 5.2 ($5.65) net at 15% vs EUR 4.28 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EUR 3.76 | 23% | 2.6 | 2.14 | $2.82 |
+| $9.99 | EUR 7.52 | 23% | 5.2 | 4.28 | $5.65 |
+| $19.99 | EUR 15.04 | 23% | 10.39 | 8.56 | $11.30 |
+| $49.99 | EUR 37.62 | 23% | 26 | 21.41 | $28.26 |
+| $99.99 | EUR 75.25 | 23% | 52 | 42.83 | $56.52 |
+
+## Key Facts for Portugal
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Portugal (PT) |
+| Local currency & FX | EUR (0.92 EUR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 72% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 23% embedded tax deducted before store commission |
+| $9.99 US recommended price | EUR 7.52 (PPP rule) -> $5.65 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Germany (EUR)](https://beyibo.com/pricing/germany/)
+-  [App Store & Play Pricing in France (EUR)](https://beyibo.com/pricing/france/)
+-  [App Store & Play Pricing in Netherlands (EUR)](https://beyibo.com/pricing/netherlands/)
+-  [App Store & Play Pricing in Italy (EUR)](https://beyibo.com/pricing/italy/)
+-  [App Store & Play Pricing in Spain (EUR)](https://beyibo.com/pricing/spain/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Portugal?
+This calculator models 23% embedded VAT or GST for Portugal (EUR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Portugal?
+At the modeled local price of EUR 7.52 (23% tax included), the tax-exclusive base is EUR 6.11. Developers keep EUR 5.2 ($5.65) under the 15% Small Business or Year-2+ fee, or EUR 4.28 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Portugal?
+Full 100% PPP sets the local price to 72% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Portugal (EUR)](https://beyibo.com/pricing/portugal/)
+
+
+---
+
+# App Store & Play Pricing in India (INR)
+In India (INR), a $9.99 US app subscription models to INR 430.07 at 65% PPP adjustment (PPP index 25% of US, 18% modeled VAT/GST). After removing embedded tax, developers keep INR 309.8 ($3.69) at the 15% store fee versus INR 255.13 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## India Price Tiers & Net Proceeds
+India (INR): INR 430.07 for $9.99 US (18% tax, PPP) · INR 309.8 ($3.69) net at 15% vs INR 255.13 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | INR 214.82 | 18% | 154.74 | 127.44 | $1.84 |
+| $9.99 | INR 430.07 | 18% | 309.8 | 255.13 | $3.69 |
+| $19.99 | INR 860.57 | 18% | 619.9 | 510.51 | $7.38 |
+| $49.99 | INR 2152.07 | 18% | 1550.22 | 1276.65 | $18.45 |
+| $99.99 | INR 4304.57 | 18% | 3100.75 | 2553.56 | $36.91 |
+
+## Key Facts for India
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | India (IN) |
+| Local currency & FX | INR (84 INR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 25% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 18% embedded tax deducted before store commission |
+| $9.99 US recommended price | INR 430.07 (PPP rule) -> $3.69 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in India?
+This calculator models 18% embedded VAT or GST for India (INR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in India?
+At the modeled local price of INR 430.07 (18% tax included), the tax-exclusive base is INR 364.47. Developers keep INR 309.8 ($3.69) under the 15% Small Business or Year-2+ fee, or INR 255.13 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in India?
+Full 100% PPP sets the local price to 25% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in India (INR)](https://beyibo.com/pricing/india/)
+
+
+---
+
+# App Store & Play Pricing in Indonesia (IDR)
+In Indonesia (IDR), a $9.99 US app subscription models to IDR 87113 at 65% PPP adjustment (PPP index 30% of US, 11% modeled VAT/GST). After removing embedded tax, developers keep IDR 66708.15 ($4.17) at the 15% store fee versus IDR 54936.13 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Indonesia Price Tiers & Net Proceeds
+Indonesia (IDR): IDR 87113 for $9.99 US (11% tax, PPP) · IDR 66708.15 ($4.17) net at 15% vs IDR 54936.13 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | IDR 43513 | 11% | 33320.77 | 27440.63 | $2.08 |
+| $9.99 | IDR 87113 | 11% | 66708.15 | 54936.13 | $4.17 |
+| $19.99 | IDR 174313 | 11% | 133482.93 | 109927.12 | $8.34 |
+| $49.99 | IDR 435913 | 11% | 333807.25 | 274900.09 | $20.86 |
+| $99.99 | IDR 871913 | 11% | 667681.13 | 549855.05 | $41.73 |
+
+## Key Facts for Indonesia
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Indonesia (ID) |
+| Local currency & FX | IDR (16000 IDR per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 30% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 11% embedded tax deducted before store commission |
+| $9.99 US recommended price | IDR 87113 (PPP rule) -> $4.17 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Indonesia?
+This calculator models 11% embedded VAT or GST for Indonesia (IDR) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Indonesia?
+At the modeled local price of IDR 87113 (11% tax included), the tax-exclusive base is IDR 78480.18. Developers keep IDR 66708.15 ($4.17) under the 15% Small Business or Year-2+ fee, or IDR 54936.13 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Indonesia?
+Full 100% PPP sets the local price to 30% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Indonesia (IDR)](https://beyibo.com/pricing/indonesia/)
+
+
+---
+
+# App Store & Play Pricing in Philippines (PHP)
+In Philippines (PHP), a $9.99 US app subscription models to PHP 317.74 at 65% PPP adjustment (PPP index 32% of US, 12% modeled VAT/GST). After removing embedded tax, developers keep PHP 241.14 ($4.23) at the 15% store fee versus PHP 198.59 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Philippines Price Tiers & Net Proceeds
+Philippines (PHP): PHP 317.74 for $9.99 US (12% tax, PPP) · PHP 241.14 ($4.23) net at 15% vs PHP 198.59 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | PHP 158.71 | 12% | 120.45 | 99.19 | $2.11 |
+| $9.99 | PHP 317.74 | 12% | 241.14 | 198.59 | $4.23 |
+| $19.99 | PHP 635.8 | 12% | 482.53 | 397.38 | $8.47 |
+| $49.99 | PHP 1589.98 | 12% | 1206.68 | 993.74 | $21.17 |
+| $99.99 | PHP 3180.28 | 12% | 2413.61 | 1987.68 | $42.34 |
+
+## Key Facts for Philippines
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Philippines (PH) |
+| Local currency & FX | PHP (57 PHP per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 32% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 12% embedded tax deducted before store commission |
+| $9.99 US recommended price | PHP 317.74 (PPP rule) -> $4.23 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Philippines?
+This calculator models 12% embedded VAT or GST for Philippines (PHP) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Philippines?
+At the modeled local price of PHP 317.74 (12% tax included), the tax-exclusive base is PHP 283.7. Developers keep PHP 241.14 ($4.23) under the 15% Small Business or Year-2+ fee, or PHP 198.59 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Philippines?
+Full 100% PPP sets the local price to 32% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Philippines (PHP)](https://beyibo.com/pricing/philippines/)
+
+
+---
+
+# App Store & Play Pricing in Vietnam (VND)
+In Vietnam (VND), a $9.99 US app subscription models to VND 132867 at 65% PPP adjustment (PPP index 28% of US, 10% modeled VAT/GST). After removing embedded tax, developers keep VND 102669.95 ($4.11) at the 15% store fee versus VND 84551.73 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Vietnam Price Tiers & Net Proceeds
+Vietnam (VND): VND 132867 for $9.99 US (10% tax, PPP) · VND 102669.95 ($4.11) net at 15% vs VND 84551.73 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | VND 66367 | 10% | 51283.59 | 42233.55 | $2.05 |
+| $9.99 | VND 132867 | 10% | 102669.95 | 84551.73 | $4.11 |
+| $19.99 | VND 265867 | 10% | 205442.68 | 169188.09 | $8.22 |
+| $49.99 | VND 664867 | 10% | 513760.86 | 423097.18 | $20.55 |
+| $99.99 | VND 1329867 | 10% | 1027624.5 | 846279 | $41.10 |
+
+## Key Facts for Vietnam
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Vietnam (VN) |
+| Local currency & FX | VND (25000 VND per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 28% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 10% embedded tax deducted before store commission |
+| $9.99 US recommended price | VND 132867 (PPP rule) -> $4.11 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Japan (JPY)](https://beyibo.com/pricing/japan/)
+-  [App Store & Play Pricing in South Korea (KRW)](https://beyibo.com/pricing/south-korea/)
+-  [App Store & Play Pricing in Singapore (SGD)](https://beyibo.com/pricing/singapore/)
+-  [App Store & Play Pricing in Taiwan (TWD)](https://beyibo.com/pricing/taiwan/)
+-  [App Store & Play Pricing in Hong Kong (HKD)](https://beyibo.com/pricing/hong-kong/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Vietnam?
+This calculator models 10% embedded VAT or GST for Vietnam (VND) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Vietnam?
+At the modeled local price of VND 132867 (10% tax included), the tax-exclusive base is VND 120788.18. Developers keep VND 102669.95 ($4.11) under the 15% Small Business or Year-2+ fee, or VND 84551.73 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Vietnam?
+Full 100% PPP sets the local price to 28% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Vietnam (VND)](https://beyibo.com/pricing/vietnam/)
+
+
+---
+
+# App Store & Play Pricing in Egypt (EGP)
+In Egypt (EGP), a $9.99 US app subscription models to EGP 241.33 at 65% PPP adjustment (PPP index 22% of US, 14% modeled VAT/GST). After removing embedded tax, developers keep EGP 179.94 ($3.67) at the 15% store fee versus EGP 148.19 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Egypt Price Tiers & Net Proceeds
+Egypt (EGP): EGP 241.33 for $9.99 US (14% tax, PPP) · EGP 179.94 ($3.67) net at 15% vs EGP 148.19 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | EGP 120.54 | 14% | 89.88 | 74.02 | $1.83 |
+| $9.99 | EGP 241.33 | 14% | 179.94 | 148.19 | $3.67 |
+| $19.99 | EGP 482.9 | 14% | 360.06 | 296.52 | $7.35 |
+| $49.99 | EGP 1207.61 | 14% | 900.41 | 741.51 | $18.38 |
+| $99.99 | EGP 2415.46 | 14% | 1801 | 1483.18 | $36.76 |
+
+## Key Facts for Egypt
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Egypt (EG) |
+| Local currency & FX | EGP (49 EGP per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 22% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 14% embedded tax deducted before store commission |
+| $9.99 US recommended price | EGP 241.33 (PPP rule) -> $3.67 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Egypt?
+This calculator models 14% embedded VAT or GST for Egypt (EGP) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Egypt?
+At the modeled local price of EGP 241.33 (14% tax included), the tax-exclusive base is EGP 211.69. Developers keep EGP 179.94 ($3.67) under the 15% Small Business or Year-2+ fee, or EGP 148.19 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Egypt?
+Full 100% PPP sets the local price to 22% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Egypt (EGP)](https://beyibo.com/pricing/egypt/)
+
+
+---
+
+# App Store & Play Pricing in Nigeria (NGN)
+In Nigeria (NGN), a $9.99 US app subscription models to NGN 7672.32 at 65% PPP adjustment (PPP index 20% of US, 7.5% modeled VAT/GST). After removing embedded tax, developers keep NGN 6066.49 ($3.79) at the 15% store fee versus NGN 4995.93 at the 30% standard fee.
+
+## Sample inputs
+Country
+
+~~~
+US
+~~~
+
+US base price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Nigeria Price Tiers & Net Proceeds
+Nigeria (NGN): NGN 7672.32 for $9.99 US (7.5% tax, PPP) · NGN 6066.49 ($3.79) net at 15% vs NGN 4995.93 at 30%.
+
+| US tier | Local price | Tax | Net 15% | Net 30% | USD net |
+| --- | --- | --- | --- | --- | --- |
+| $4.99 | NGN 3832.32 | 7.5% | 3030.21 | 2495.46 | $1.89 |
+| $9.99 | NGN 7672.32 | 7.5% | 6066.49 | 4995.93 | $3.79 |
+| $19.99 | NGN 15352.32 | 7.5% | 12139.04 | 9996.86 | $7.59 |
+| $49.99 | NGN 38392.32 | 7.5% | 30356.72 | 24999.65 | $18.97 |
+| $99.99 | NGN 76792.32 | 7.5% | 60719.51 | 50004.3 | $37.95 |
+
+## Key Facts for Nigeria
+
+| Metric | Value |
+| --- | --- |
+| Country & ISO | Nigeria (NG) |
+| Local currency & FX | NGN (1600 NGN per 1 USD, 1 Dec 2026 snapshot) |
+| PPP index vs US | 20% (default 65% PPP weight, 35% arbitrage floor) |
+| Modeled VAT / GST | 7.5% embedded tax deducted before store commission |
+| $9.99 US recommended price | NGN 7672.32 (PPP rule) -> $3.79 net USD at 15% fee |
+| Processing | Runs locally in this browser tab. Verify live App Store Connect and Play Console price points before publishing. |
+
+## Compare nearby markets & pricing tools
+
+-  [App Store & Play Pricing in Poland (PLN)](https://beyibo.com/pricing/poland/)
+-  [App Store & Play Pricing in Czechia (CZK)](https://beyibo.com/pricing/czechia/)
+-  [App Store & Play Pricing in Romania (RON)](https://beyibo.com/pricing/romania/)
+-  [App Store & Play Pricing in Hungary (HUF)](https://beyibo.com/pricing/hungary/)
+-  [App Store & Play Pricing in Turkey (TRY)](https://beyibo.com/pricing/turkey/)
+-  [All 42 Country App Store & Play Pricing Calculators](https://beyibo.com/pricing/)
+-  [Full 42-Market PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [Subscription & Paywall Pricing Prompt Playbook](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+What is the modeled App Store and Google Play VAT or GST in Nigeria?
+This calculator models 7.5% embedded VAT or GST for Nigeria (NGN) based on the 1 December 2026 PriceParity snapshot. Enter any updated rate in the VAT or GST override field (including 0 for tax-exclusive pricing) to recalculate immediately.
+
+How much does a developer keep from a $9.99 equivalent subscription in Nigeria?
+At the modeled local price of NGN 7672.32 (7.5% tax included), the tax-exclusive base is NGN 7137.04. Developers keep NGN 6066.49 ($3.79) under the 15% Small Business or Year-2+ fee, or NGN 4995.93 under the 30% standard fee.
+
+Should I use full 100% PPP pricing in Nigeria?
+Full 100% PPP sets the local price to 20% of the US price (subject to the 35% floor). Most consumer subscription apps test a blended 50% to 70% PPP adjustment first so higher local conversion outweighs lower per-subscriber USD revenue.
+
+[Open App Store & Play Pricing in Nigeria (NGN)](https://beyibo.com/pricing/nigeria/)
 
 
 ---

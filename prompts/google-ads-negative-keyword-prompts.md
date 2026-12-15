@@ -38,7 +38,7 @@ Turn [approved candidates] into a review sheet with campaign, ad group, negative
 ## Check your result
 Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
 
--  [Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+-  [Free Negative Keyword Tool & Google Ads N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
 
 ## Frequently asked questions
 Should I block every term with zero sales?

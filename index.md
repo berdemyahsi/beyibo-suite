@@ -17,6 +17,15 @@
  [Pricing 15% vs 30% store fees](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
  [Creative UGC creative brief](https://beyibo.com/tools/app-creative-brief-generator/)
 
+## App Store & Play Pricing by Country (42 Markets)
+ [All 42 country calculators ↗](https://beyibo.com/pricing/)
+ [INR · 18% tax India App Store & Play Pricing](https://beyibo.com/pricing/india/)
+ [TRY · 20% tax Turkey App Store & Play Pricing](https://beyibo.com/pricing/turkey/)
+ [JPY · 10% tax Japan App Store & Play Pricing](https://beyibo.com/pricing/japan/)
+ [GBP · 20% tax United Kingdom App Store & Play Pricing](https://beyibo.com/pricing/united-kingdom/)
+ [BRL · 0% tax Brazil App Store & Play Pricing](https://beyibo.com/pricing/brazil/)
+ [EUR · 19% tax Germany App Store & Play Pricing](https://beyibo.com/pricing/germany/)
+
 ## Prompt Playbooks
  [All playbooks ↗](https://beyibo.com/prompts/)
  [01 Apple Ads keyword audit](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)

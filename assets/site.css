@@ -80,8 +80,8 @@ output{padding:10px 0}
 table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
 td,th{padding:13px 16px;vertical-align:top}
 th{background:#1b242b;font-weight:700}
-.results th{position:sticky;top:0;white-space:nowrap}
-.results td{min-width:90px}
+.results th{position:sticky;top:0;white-space:nowrap;padding:11px 12px}
+.results td{white-space:nowrap;padding:11px 12px}
 td{color:#d5dee3;border-top:1px solid var(--line)}
 tr:nth-child(even){background:#ffffff03}
 .copy{margin:16px 0;color:#dbe4e8}

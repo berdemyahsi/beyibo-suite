@@ -1,4 +1,4 @@
-# Google Ads Search Terms N-Gram Waste Finder
+# Free Negative Keyword Tool & Google Ads N-Gram Waste Finder
 An n-gram is a sequence of adjacent words. This finder flags phrases above your spend threshold with zero conversions across every matching row. It counts overlapping spend once in the total.
 
 ## Sample inputs
@@ -65,4 +65,4 @@ One query can contain several candidate phrases. The total uses distinct source 
 Will this block a search automatically?
 No. Review the downloaded list for brand terms, conversion delays and useful searches before adding campaign scope.
 
-[Open Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+[Open Free Negative Keyword Tool & Google Ads N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)

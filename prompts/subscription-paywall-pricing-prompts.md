@@ -38,7 +38,7 @@ Read [experiment results] by platform and plan. Compare cumulative proceeds per 
 ## Check your result
 Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
 
--  [App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [Purchasing Power Parity (PPP) App Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
 -  [Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
 -  [App Store & Google Play Small Business Net Proceeds & VAT Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
 
