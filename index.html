@@ -4,203 +4,714 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0B0E11">
-  <title>5-Tool Mobile Growth Suite · $69.99 one-time | beyibo</title>
-  <meta name="description" content="Five Chrome extensions for ad research, app reviews, keyword bids, search terms and regional pricing. $250 separately or $69.99 for the suite.">
-  <link rel="canonical" href="https://berdemyahsi.github.io/beyibo-suite/">
+  <title>Beyibo Growth Studio | Five app-growth tools in one Chrome side panel</title>
+  <meta name="description" content="Analyze ad angles, app reviews, Apple Ads bids, search waste, and regional prices locally in Chrome. Free to start, or unlock all five Pro tools for $69.99 one-time.">
+  <meta property="og:title" content="Beyibo Growth Studio">
+  <meta property="og:description" content="Five local app-growth tools in one Chrome side panel. Free to start, or unlock all five Pro tools for $69.99 one-time.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://beyibo.com/">
+  <meta property="og:image" content="https://beyibo.com/assets/shot-bidladder.png">
+  <link rel="icon" type="image/png" href="assets/studio-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: dark;
       --bg: #0B0E11;
-      --ink: #f4f7f8;
-      --muted: #acb7bf;
-      --line: #293137;
-      --mint: #65edbb;
-      --gold: #ffbd55;
-      font: 100%/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --surface: #11161C;
+      --surface-raised: #161D24;
+      --ink: #F2F5F8;
+      --muted: #9BA7B4;
+      --line: #212A33;
+      --line-strong: #313E4B;
+      --accent: #4BE3A6;
+      --accent-hover: #7BF0BF;
+      --accent-ink: #072017;
+      --gold: #F5B547;
+      --text-h2: clamp(1.75rem, 3vw, 2.35rem);
+      --text-body: 1rem;
+      --text-sm: 0.875rem;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     }
-    * { box-sizing: border-box }
-    body { margin: 0; background: var(--bg); color: var(--ink) }
-    body > * { width: min(1112px, 90%); margin-inline: auto }
-    h1, h2, h3, ul { margin: 0; padding: 0 }
-    a { color: inherit; text-decoration: none }
-    a:hover { color: var(--mint) }
-    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px }
-    header, nav, .brand, .facts, .price, .button, .closing, footer {
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+    body {
+      margin: 0;
+      max-width: 100%;
+      background:
+        radial-gradient(62% 520px at 50% 0%, rgba(75, 227, 166, 0.11), transparent 72%),
+        var(--bg);
+      background-repeat: no-repeat;
+      color: var(--ink);
+      font-size: var(--text-body);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
+      overflow-x: clip;
+    }
+    h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: min(1160px, 90vw);
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: transparent;
+      border-bottom: 1px solid transparent;
+      transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+    }
+    .site-header.scrolled {
+      background: rgba(11, 14, 17, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom-color: var(--line);
+    }
+    .header-inner {
       display: flex;
       align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 74px;
     }
-    header, .closing, footer { justify-content: space-between; gap: 20px }
-    header { min-height: 78px; border-bottom: 1px solid var(--line) }
-    .brand { gap: 10px; font-size: 1.35rem; font-weight: 750; letter-spacing: -.045em }
-    nav { gap: clamp(18px, 3vw, 36px); font-size: .925rem; font-weight: 550; color: #d4dadf }
-    nav a, .privacy { padding-block: 10px }
-    .hero { display: grid; grid-template-columns: 1.45fr 1fr; gap: 40px; align-items: center; padding-block: clamp(44px, 6vw, 84px) }
-    h1 { font-size: clamp(3rem, 5.6vw, 4.65rem); letter-spacing: -.062em; line-height: 1.02; text-wrap: balance }
-    h1 em { font-style: normal; color: var(--mint) }
-    .facts { margin-top: 24px; flex-wrap: wrap; gap: 6px 14px; color: #d4dadf; font-size: .96rem; list-style: none }
-    .facts li + li::before { content: "·"; margin-right: 14px; color: var(--mint) }
-    .offer {
-      border: 1px solid #34554d;
-      border-radius: 20px;
-      padding: clamp(20px, 2.6vw, 32px);
-      background: linear-gradient(120deg, #142822, #101619 80%);
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      white-space: nowrap;
     }
-    .price { gap: 12px; flex-wrap: wrap; line-height: 1.1 }
-    .price s { color: var(--muted); font-size: 1.55rem; text-decoration-thickness: 2px }
-    .price b { font-size: clamp(2.3rem, 4vw, 3.25rem); letter-spacing: -.055em }
-    .price span { color: #d5dfda; font-size: .97rem }
-    .saving { color: var(--gold); margin: 12px 0 22px; font-weight: 600 }
-    .button {
-      justify-content: center;
+    .brand img {
+      display: block;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(18px, 3vw, 34px);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav a {
+      padding-block: 8px;
+      transition: color 160ms var(--ease);
+      white-space: nowrap;
+    }
+    .nav a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero-band {
+      position: relative;
+      padding-top: clamp(44px, 6.5vw, 84px);
+      padding-bottom: clamp(56px, 7vw, 96px);
+    }
+    .hero-copy {
+      max-width: 920px;
+      margin-inline: auto;
+      text-align: center;
+    }
+    h1 {
+      font-size: clamp(2.85rem, 6.2vw, 5.05rem);
+      font-weight: 800;
+      letter-spacing: -0.032em;
+      line-height: 1.02;
+      text-wrap: balance;
+    }
+    .hero-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       gap: 14px;
-      min-height: 48px;
-      padding: 11px 19px;
-      border: 1px solid #3a454d;
-      border-radius: 10px;
-      font-weight: 650;
-      background: #151b20;
     }
-    .button:hover { border-color: var(--mint); background: #12251f }
-    .primary { border-color: transparent; background: var(--mint); color: #082218; min-height: 54px }
-    .primary:hover { background: #93ffda; color: #08130e }
-    .primary::after { content: "↗"; font-size: 1.15em }
-    h2 { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.045em; line-height: 1.2 }
-    #tools { scroll-margin-top: 20px }
-    #tools h2 { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; margin-bottom: 22px }
-    #tools h2 span { color: var(--muted); font-size: 1rem; font-weight: 500; letter-spacing: 0 }
-    article {
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 26px;
+      border-radius: 11px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: var(--text-body);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      transition: background-color 160ms var(--ease), transform 160ms var(--ease);
+    }
+    .cta-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+    .cta-secondary-link {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: underline;
+      text-decoration-color: var(--line-strong);
+      text-underline-offset: 4px;
+      transition: color 160ms var(--ease), text-decoration-color 160ms var(--ease);
+    }
+    .cta-secondary-link:hover {
+      color: var(--ink);
+      text-decoration-color: var(--accent);
+    }
+
+    /* Interactive product stage */
+    .stage-shell {
+      margin-top: clamp(36px, 5vw, 56px);
+    }
+    .stage-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .segmented {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      gap: 4px;
+    }
+    .segmented button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease), color 160ms var(--ease);
+    }
+    .segmented button:hover { color: var(--ink); }
+    .segmented button[aria-selected="true"] {
+      background: var(--surface-raised);
+      color: var(--ink);
+      box-shadow: inset 0 0 0 1px var(--line-strong);
+    }
+    .stage-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      background: #0B0E11;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
+      aspect-ratio: 16 / 10;
+    }
+    .stage-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease);
+    }
+    .stage-frame img.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Section base */
+    .section {
+      padding-block: clamp(64px, 8vw, 108px);
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 74px;
+    }
+    h2 {
+      font-size: var(--text-h2);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      text-wrap: balance;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+    .section-note {
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-weight: 500;
+    }
+
+    /* Tools ledger */
+    .tool-list {
+      border-bottom: 1px solid var(--line);
+    }
+    .tool-row {
       display: grid;
-      grid-template-columns: 72px minmax(148px, .9fr) 2.6fr 155px;
+      grid-template-columns: 60px minmax(150px, 0.85fr) minmax(0, 2.2fr) auto;
       align-items: center;
       gap: 24px;
       padding-block: 26px;
       border-top: 1px solid var(--line);
     }
-    img { display: block; width: 72px; height: 72px; border: 1px solid #2b343a; border-radius: 17px }
-    h3 { font-size: 1.375rem; line-height: 1.35; letter-spacing: -.035em }
-    .privacy { color: var(--muted); font-size: .875rem; text-decoration: underline; text-underline-offset: 4px }
-    article ul { padding-left: 1.1em; color: #cbd4db; line-height: 1.6 }
-    article li::marker { color: var(--mint) }
-    .closing { margin-top: 16px; padding: 26px 30px; background: #111e1b; border-radius: 16px }
-    .closing h2 { font-size: 1.4rem }
-    footer { color: var(--muted); font-size: .84rem; padding-block: 32px }
-    @media (max-width: 940px) {
-      .hero { grid-template-columns: 1fr 1fr; gap: 24px }
-      .facts { font-size: .875rem; column-gap: 8px }
-      .facts li + li::before { margin-right: 8px }
-      article { grid-template-columns: 58px 144px 1fr 128px; gap: 14px; font-size: .94rem }
-      img { width: 58px; height: 58px; border-radius: 13px }
-      .button { padding-inline: 12px }
+    .tool-icon {
+      display: block;
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
     }
-    @media (max-width: 760px) {
-      body > * { width: min(92%, 535px) }
-      header { min-height: 64px }
-      .hero { grid-template-columns: 1fr; padding-block: 40px }
-      h1 { font-size: clamp(2.55rem, 11.6vw, 3.75rem) }
-      .facts { margin-top: 18px }
-      .price { gap: 9px }
-      .price s { font-size: 1.25rem }
-      .price b { font-size: 2.45rem }
-      .price span { font-size: .875rem }
-      article { grid-template-columns: 54px 1fr auto; gap: 16px 12px; padding-block: 22px }
-      article ul { grid-column: 1 / -1 }
-      article .button { grid-column: 3; grid-row: 1; min-height: 44px }
-      img { width: 54px; height: 54px }
-      h3 { font-size: 1.18rem }
-      .closing, footer { flex-direction: column; align-items: stretch; text-align: center }
-      .closing { padding: 22px 16px }
+    .tool-meta h3 {
+      font-size: var(--text-body);
+      font-weight: 700;
+      letter-spacing: -0.015em;
     }
-    @media (max-width: 370px) {
-      article { grid-template-columns: 54px 1fr }
-      article .button { grid-column: 1 / -1; grid-row: auto }
-      .facts li + li::before { display: none }
-      .facts { column-gap: 14px }
+    .tool-meta a {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: var(--text-sm);
+      color: var(--muted);
+      text-decoration: underline;
+      text-decoration-color: var(--line-strong);
+      text-underline-offset: 3px;
+      transition: color 160ms var(--ease);
+    }
+    .tool-meta a:hover { color: var(--ink); }
+    .tool-desc {
+      max-width: 58ch;
+      color: var(--muted);
+    }
+    .tool-desc strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .tool-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      white-space: nowrap;
+      transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
+    }
+    .tool-action:hover {
+      border-color: var(--accent);
+      background: var(--surface-raised);
+    }
+
+    /* Architecture split */
+    .arch-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: start;
+    }
+    .arch-points {
+      list-style: none;
+    }
+    .arch-points li {
+      padding-block: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      max-width: 58ch;
+    }
+    .arch-points li:first-child { padding-top: 0; border-top: 0; }
+    .arch-points strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .tier {
+      padding: clamp(26px, 3vw, 38px);
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 26px;
+    }
+    .tier-suite {
+      border-color: rgba(75, 227, 166, 0.42);
+      background: linear-gradient(155deg, rgba(75, 227, 166, 0.08), var(--surface) 64%);
+    }
+    .tier h3 {
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .tier-price {
+      margin-top: 12px;
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tier-price strong {
+      font-size: var(--text-h2);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .tier-price s {
+      color: var(--muted);
+      font-size: var(--text-body);
+      font-weight: 500;
+    }
+    .tier-price span {
+      color: var(--muted);
+      font-size: var(--text-sm);
+    }
+    .tier-savings {
+      margin-top: 8px;
+      color: var(--gold);
+      font-size: var(--text-sm);
+      font-weight: 600;
+    }
+    .tier-list {
+      margin-top: 22px;
+      padding-left: 1.15em;
+      color: var(--muted);
+      display: grid;
+      gap: 10px;
+    }
+    .tier-list li::marker { color: var(--accent); }
+    .tier-cta-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 24px;
+      border-radius: 11px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface-raised);
+      color: var(--ink);
+      font-weight: 700;
+      transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
+    }
+    .tier-cta-outline:hover {
+      border-color: var(--accent);
+      background: #1B252E;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding-block: 36px 48px;
+      color: var(--muted);
+      font-size: var(--text-sm);
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px 28px;
+    }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-links a {
+      transition: color 160ms var(--ease);
+    }
+    .footer-links a:hover { color: var(--ink); }
+
+    @media (max-width: 920px) {
+      .section-head,
+      .arch-grid,
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .tool-row {
+        grid-template-columns: 52px 1fr auto;
+        gap: 16px;
+      }
+      .tool-icon { width: 52px; height: 52px; }
+      .tool-desc { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 600px) {
+      .wrap { width: min(1160px, 90vw); }
+      .header-inner { min-height: 60px; gap: 10px; }
+      .brand { font-size: 0.95rem; gap: 8px; min-width: 0; }
+      .brand img { width: 24px; height: 24px; flex-shrink: 0; }
+      .nav { gap: 14px; font-size: 0.875rem; flex-shrink: 0; }
+      .nav .nav-desktop-only { display: none; }
+      h1 { font-size: clamp(2rem, 8.6vw, 2.75rem); line-height: 1.04; }
+      .cta-secondary-link { font-size: 0.8125rem; text-align: center; }
+      .segmented { width: 100%; max-width: 100%; }
+      .segmented button { flex: 1; padding: 8px 6px; font-size: 0.8125rem; min-width: 0; white-space: nowrap; }
+      .tool-row { grid-template-columns: 48px 1fr; gap: 12px 14px; }
+      .tool-icon { width: 48px; height: 48px; }
+      .tool-action { grid-column: 1 / -1; width: 100%; }
+      .cta-primary, .tier-cta-outline { width: 100%; padding: 0 16px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .site-header, .nav a, .cta-primary, .cta-secondary-link,
+      .segmented button, .stage-frame img, .tool-meta a,
+      .tool-action, .tier-cta-outline, .footer-links a {
+        transition: none;
+      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <a class="brand" href="./" aria-label="beyibo home">
-      <svg width="30" height="28" viewBox="0 0 30 28" fill="none" aria-hidden="true">
-        <path d="M2 24V15M8 24V9M14 24V3M20 24V13" stroke="#65edbb" stroke-width="4" stroke-linecap="round"/>
-        <path d="M26 24V7" stroke="#ffbd55" stroke-width="4" stroke-linecap="round"/>
-      </svg>
-      beyibo
-    </a>
-    <nav aria-label="Main"><a href="#tools">The tools</a><a href="mailto:berdemyahsi@gmail.com">Support</a></nav>
+  <header class="site-header" id="top-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <img src="assets/studio-icon.png" alt="" width="28" height="28">
+        <span>Beyibo Growth Studio</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#tools">Tools</a>
+        <a href="#pricing">Pricing</a>
+        <a class="nav-desktop-only" href="privacy/">Privacy</a>
+        <a class="nav-desktop-only" href="mailto:berdemyahsi@gmail.com">Support</a>
+      </nav>
+    </div>
   </header>
+
   <main>
-    <section class="hero" aria-labelledby="suite">
-      <div>
-        <h1 id="suite"><em>5-Tool</em> Mobile Growth Suite</h1>
-        <ul class="facts">
-          <li>5 Chrome extensions</li>
-          <li>100% local analysis</li>
-          <li>$0 subscriptions</li>
-        </ul>
-      </div>
-      <div class="offer">
-        <div class="price"><s aria-label="$250 combined standalone value">$250</s> → <b>$69.99</b> <span>one-time</span></div>
-        <div class="saving">Save $180.01 / 72%</div>
-        <a class="button primary" data-checkout="suite" href="https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5">Get all five with Polar</a>
+    <section class="hero-band" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-copy">
+          <h1 id="hero-title">Five growth tools in one Chrome side panel</h1>
+          <div class="hero-actions">
+            <a class="cta-primary" href="https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp" target="_blank" rel="noopener noreferrer">Install free on Chrome Web Store</a>
+            <a class="cta-secondary-link" href="#pricing">Unlock all five Pro tools for $69.99 one-time</a>
+          </div>
+        </div>
+
+        <div class="stage-shell">
+          <div class="stage-bar">
+            <div class="segmented" role="tablist" aria-label="Workspace previews">
+              <button type="button" role="tab" id="tab-bidladder" aria-selected="true" aria-controls="panel-bidladder" data-shot="bidladder">BidLadder</button>
+              <button type="button" role="tab" id="tab-wedgescope" aria-selected="false" aria-controls="panel-wedgescope" data-shot="wedgescope">WedgeScope</button>
+              <button type="button" role="tab" id="tab-tiers" aria-selected="false" aria-controls="panel-tiers" data-shot="tiers">Tier &amp; Keys</button>
+            </div>
+          </div>
+          <figure class="stage-frame">
+            <img id="panel-bidladder" class="active" src="assets/shot-bidladder.png" alt="BidLadder Apple Ads keyword bid ladder inside Beyibo Growth Studio" width="1280" height="800">
+            <img id="panel-wedgescope" src="assets/shot-wedgescope.png" alt="WedgeScope creative angle table and mix charts inside Beyibo Growth Studio" width="1280" height="800" loading="lazy">
+            <img id="panel-tiers" src="assets/shot-tiers.png" alt="PriceParity regional pricing with the Tier and Keys license drawer open" width="1280" height="800" loading="lazy">
+          </figure>
+        </div>
       </div>
     </section>
-    <section id="tools" aria-labelledby="included">
-      <h2 id="included">Pro · one-time <span>$250 combined value</span></h2>
-      <article>
-        <img src="assets/wedgescope.png" alt="" width="72" height="72">
-        <div><h3>WedgeScope</h3><a class="privacy" href="wedgescope/privacy/" aria-label="WedgeScope privacy policy">Privacy</a></div>
-        <ul>
-          <li>Compare visible Meta and Google ads by creative angle.</li>
-          <li>Export ad examples and draft a creative brief.</li>
-        </ul>
-        <a class="button" data-checkout="wedgescope" href="https://buy.polar.sh/polar_cl_uHOYjd9FNjq0ioyUTArTLMMfGbiS7ynoGVOkh2F2E8y" aria-label="Buy WedgeScope Pro for $49">Buy solo · $49</a>
-      </article>
-      <article>
-        <img src="assets/onestar.png" alt="" width="72" height="72">
-        <div><h3>OneStar</h3><a class="privacy" href="onestar/privacy/" aria-label="OneStar privacy policy">Privacy</a></div>
-        <ul>
-          <li>Group low-star App Store and visible Google Play reviews.</li>
-          <li>Turn recurring complaints into fixes with supporting quotes.</li>
-        </ul>
-        <a class="button" data-checkout="onestar" href="https://buy.polar.sh/polar_cl_cgWGXwhD7I16i2cE6XHeI3d5Qnq8m8Go5NvSc3haMbk" aria-label="Buy OneStar Pro for $39">Buy solo · $39</a>
-      </article>
-      <article>
-        <img src="assets/bidladder.png" alt="" width="72" height="72">
-        <div><h3>BidLadder</h3><a class="privacy" href="bidladder/privacy/" aria-label="BidLadder privacy policy">Privacy</a></div>
-        <ul>
-          <li>Review Apple Ads keyword bids against your cost per trial.</li>
-          <li>Export bid changes and negative keywords as CSVs.</li>
-        </ul>
-        <a class="button" data-checkout="bidladder" href="https://buy.polar.sh/polar_cl_8eZ5Y1v3KsZX7l0e0DCSopJkfYLbvwpdr37sv2dT6Fi" aria-label="Buy BidLadder Pro for $79">Buy solo · $79</a>
-      </article>
-      <article>
-        <img src="assets/termleak.png" alt="" width="72" height="72">
-        <div><h3>TermLeak</h3><a class="privacy" href="termleak/privacy/" aria-label="TermLeak privacy policy">Privacy</a></div>
-        <ul>
-          <li>Find repeated phrases in Google Ads terms with no conversions.</li>
-          <li>Protect brand terms and export negatives for review.</li>
-        </ul>
-        <a class="button" data-checkout="termleak" href="https://buy.polar.sh/polar_cl_bIkAJ9WxRdjqLb2mpwEejuo2cJYTQmdImcdQG3sss6N" aria-label="Buy TermLeak Pro for $49">Buy solo · $49</a>
-      </article>
-      <article>
-        <img src="assets/priceparity.png" alt="" width="72" height="72">
-        <div><h3>PriceParity</h3><a class="privacy" href="priceparity/privacy/" aria-label="PriceParity privacy policy">Privacy</a></div>
-        <ul>
-          <li>Model app prices across 42 countries by purchasing power.</li>
-          <li>Compare estimated proceeds and export regional price tables.</li>
-        </ul>
-        <a class="button" data-checkout="priceparity" href="https://buy.polar.sh/polar_cl_gkNOu4uHS5azMt3Yj7BfJ6Jc46oM97JVjmq2J2pyLH4" aria-label="Buy PriceParity Pro for $34">Buy solo · $34</a>
-      </article>
+
+    <section class="section" id="tools" aria-labelledby="tools-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="tools-heading">Five tools in one top bar</h2>
+        </div>
+
+        <div class="tool-list">
+          <article class="tool-row">
+            <img class="tool-icon" src="assets/wedgescope.png" alt="" width="60" height="60" loading="lazy">
+            <div class="tool-meta">
+              <h3>WedgeScope</h3>
+              <a href="wedgescope/privacy/" aria-label="WedgeScope privacy policy">Privacy</a>
+            </div>
+            <p class="tool-desc"><strong>Capture public ad angles.</strong> Read visible Meta Ad Library and Google Ads Transparency Center cards, rank creative wedges, draft briefs, and export CSV or JSON.</p>
+            <a class="tool-action" data-checkout="wedgescope" href="https://buy.polar.sh/polar_cl_uHOYjd9FNjq0ioyUTArTLMMfGbiS7ynoGVOkh2F2E8y">Buy solo $49</a>
+          </article>
+
+          <article class="tool-row">
+            <img class="tool-icon" src="assets/onestar.png" alt="" width="60" height="60" loading="lazy">
+            <div class="tool-meta">
+              <h3>OneStar</h3>
+              <a href="onestar/privacy/" aria-label="OneStar privacy policy">Privacy</a>
+            </div>
+            <p class="tool-desc"><strong>Cluster low-star reviews.</strong> Pull App Store public feeds or visible Google Play reviews, rank 1 to 2 star complaint themes, and draft product fixes with quotes.</p>
+            <a class="tool-action" data-checkout="onestar" href="https://buy.polar.sh/polar_cl_cgWGXwhD7I16i2cE6XHeI3d5Qnq8m8Go5NvSc3haMbk">Buy solo $39</a>
+          </article>
+
+          <article class="tool-row">
+            <img class="tool-icon" src="assets/bidladder.png" alt="" width="60" height="60" loading="lazy">
+            <div class="tool-meta">
+              <h3>BidLadder</h3>
+              <a href="bidladder/privacy/" aria-label="BidLadder privacy policy">Privacy</a>
+            </div>
+            <p class="tool-desc"><strong>Rebalance Apple Ads CPT bids.</strong> Import keyword CSV or TSV reports, flag zero-trial bleeders, protect brand terms, and export ready-to-upload bid and negative CSVs.</p>
+            <a class="tool-action" data-checkout="bidladder" href="https://buy.polar.sh/polar_cl_8eZ5Y1v3KsZX7l0e0DCSopJkfYLbvwpdr37sv2dT6Fi">Buy solo $79</a>
+          </article>
+
+          <article class="tool-row">
+            <img class="tool-icon" src="assets/termleak.png" alt="" width="60" height="60" loading="lazy">
+            <div class="tool-meta">
+              <h3>TermLeak</h3>
+              <a href="termleak/privacy/" aria-label="TermLeak privacy policy">Privacy</a>
+            </div>
+            <p class="tool-desc"><strong>Cut wasted Google Ads search spend.</strong> Run local n-gram analysis on search-term exports, spot zero-conversion phrases, and export bulk negative-keyword CSVs.</p>
+            <a class="tool-action" data-checkout="termleak" href="https://buy.polar.sh/polar_cl_bIkAJ9WxRdjqLb2mpwEejuo2cJYTQmdImcdQG3sss6N">Buy solo $49</a>
+          </article>
+
+          <article class="tool-row">
+            <img class="tool-icon" src="assets/priceparity.png" alt="" width="60" height="60" loading="lazy">
+            <div class="tool-meta">
+              <h3>PriceParity</h3>
+              <a href="priceparity/privacy/" aria-label="PriceParity privacy policy">Privacy</a>
+            </div>
+            <p class="tool-desc"><strong>Price subscriptions by local purchasing power.</strong> Model 42 countries with store fees and net proceeds, keep arbitrage floors intact, and export store-ready tables.</p>
+            <a class="tool-action" data-checkout="priceparity" href="https://buy.polar.sh/polar_cl_gkNOu4uHS5azMt3Yj7BfJ6Jc46oM97JVjmq2J2pyLH4">Buy solo $34</a>
+          </article>
+        </div>
+      </div>
     </section>
-    <section class="closing" aria-label="Suite checkout">
-      <h2>One purchase. Five Pro keys.</h2>
-      <a class="button primary" data-checkout="suite" href="https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5">Get the suite · $69.99</a>
+
+    <section class="section" aria-labelledby="local-heading">
+      <div class="wrap arch-grid">
+        <div>
+          <h2 id="local-heading">Everything runs locally on your machine</h2>
+        </div>
+        <ul class="arch-points">
+          <li>
+            <strong>Zero accounts, zero cloud uploads</strong>
+            CSV reports, ad captures, review vaults, and pricing tables stay inside Chrome on your device. Network calls go only to Apple's public review feed and Polar's license endpoint.
+          </li>
+          <li>
+            <strong>Opens the right tool for your tab</strong>
+            Launch the side panel on Meta Ad Library or Google Ads Transparency Center to land in WedgeScope. Open it on an App Store or Google Play page to land in OneStar.
+          </li>
+          <li>
+            <strong>Portable license activations</strong>
+            Every Polar key includes three browser activations with seven-day offline grace. Deactivate from Tier &amp; Keys anytime to free a slot for another machine.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="pricing-heading">Pay once, keep every Pro limit</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="tier">
+            <div>
+              <h3>Free tier</h3>
+              <div class="tier-price">
+                <strong>$0</strong>
+                <span>forever in Chrome</span>
+              </div>
+              <ul class="tier-list">
+                <li>All five tools ready in one side panel and full-tab dashboard</li>
+                <li>Built-in sample datasets to test workflows immediately</li>
+                <li>Free limits: 3 wedges, 50 reviews, 20 bid rows, 5 n-grams, 8 countries</li>
+              </ul>
+            </div>
+            <a class="tier-cta-outline" href="https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp" target="_blank" rel="noopener noreferrer">Install from Chrome Web Store</a>
+          </div>
+
+          <div class="tier tier-suite">
+            <div>
+              <h3>5-Tool Suite Pro</h3>
+              <div class="tier-price">
+                <strong>$69.99</strong>
+                <s aria-label="$250 combined standalone value">$250</s>
+                <span>one-time</span>
+              </div>
+              <div class="tier-savings">Save $180.01 (72%) compared to buying solo</div>
+              <ul class="tier-list">
+                <li>Paste any single Suite key in Tier &amp; Keys to unlock all five tools</li>
+                <li>Full CSV and JSON exports, unlimited wedges, briefs, vaults, and 42 countries</li>
+                <li>Three browser activations per key, zero monthly subscriptions</li>
+              </ul>
+            </div>
+            <a class="cta-primary" data-checkout="suite" href="https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5">Unlock 5-Tool Suite ($69.99)</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer>
-    <div>© beyibo</div>
-    <div>Not affiliated with Meta Platforms, Inc., Google LLC, or Apple Inc.</div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>&copy; Beyibo. Not affiliated with Meta Platforms, Inc., Google LLC, or Apple Inc.</div>
+      <div class="footer-links">
+        <a href="https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        <a href="privacy/">Privacy policy</a>
+        <a href="mailto:berdemyahsi@gmail.com">berdemyahsi@gmail.com</a>
+      </div>
+    </div>
   </footer>
+
+  <script>
+    (function () {
+      var bar = document.getElementById("top-bar");
+      var onScroll = function () {
+        if (window.scrollY > 12) bar.classList.add("scrolled");
+        else bar.classList.remove("scrolled");
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      var tabs = document.querySelectorAll('.segmented [role="tab"]');
+      var imgs = {
+        bidladder: document.getElementById("panel-bidladder"),
+        wedgescope: document.getElementById("panel-wedgescope"),
+        tiers: document.getElementById("panel-tiers")
+      };
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          var key = tab.getAttribute("data-shot");
+          tabs.forEach(function (t) {
+            t.setAttribute("aria-selected", t === tab ? "true" : "false");
+          });
+          Object.keys(imgs).forEach(function (k) {
+            imgs[k].classList.toggle("active", k === key);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
