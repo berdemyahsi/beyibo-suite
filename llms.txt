@@ -1,0 +1,53 @@
+# Beyibo Growth Studio
+
+> Five Chrome tools, ten free web tools, six prompt playbooks and a local MCP server for mobile app growth.
+
+[Full Markdown collection](https://beyibo.com/llms-full.txt)
+
+## Studio
+
+- [Beyibo Growth Studio | Five app growth tools for Chrome](https://beyibo.com/) · [Markdown](https://beyibo.com/index.md)
+
+## Free web tools
+
+- [Free Online Growth Tools](https://beyibo.com/tools/) · [Markdown](https://beyibo.com/tools/index.md)
+- [Apple Ads Max CPT Bid & Break-Even CPA Calculator](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/) · [Markdown](https://beyibo.com/tools/apple-ads-cpt-bid-calculator.md)
+- [App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/) · [Markdown](https://beyibo.com/tools/app-ppp-pricing-calculator.md)
+- [Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/) · [Markdown](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder.md)
+- [1-Star App Review Complaint Theme Extractor](https://beyibo.com/tools/app-review-complaint-extractor/) · [Markdown](https://beyibo.com/tools/app-review-complaint-extractor.md)
+- [Meta & Google Ad Hook & Creative Wedge Scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/) · [Markdown](https://beyibo.com/tools/meta-ad-hook-wedge-scorer.md)
+- [App Store & Google Play Metadata Character Counter](https://beyibo.com/tools/app-store-metadata-character-counter/) · [Markdown](https://beyibo.com/tools/app-store-metadata-character-counter.md)
+- [Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/) · [Markdown](https://beyibo.com/tools/app-paywall-ltv-cac-calculator.md)
+- [Apple Ads TTR, CR, CPA & ROAS Funnel Calculator](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/) · [Markdown](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator.md)
+- [App Store & Google Play Small Business Net Proceeds & VAT Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/) · [Markdown](https://beyibo.com/tools/app-store-proceeds-fee-calculator.md)
+- [Mobile App UGC & Paid Ad Creative Brief Generator](https://beyibo.com/tools/app-creative-brief-generator/) · [Markdown](https://beyibo.com/tools/app-creative-brief-generator.md)
+
+## Prompt playbooks
+
+- [App Growth Prompt Playbooks](https://beyibo.com/prompts/) · [Markdown](https://beyibo.com/prompts/index.md)
+- [Apple Ads keyword audit prompts](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/) · [Markdown](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts.md)
+- [App review mining prompts](https://beyibo.com/prompts/app-review-mining-prompts/) · [Markdown](https://beyibo.com/prompts/app-review-mining-prompts.md)
+- [Meta Ad Library hook analysis prompts](https://beyibo.com/prompts/meta-ad-library-hook-prompts/) · [Markdown](https://beyibo.com/prompts/meta-ad-library-hook-prompts.md)
+- [ASO metadata localization prompts](https://beyibo.com/prompts/aso-metadata-localization-prompts/) · [Markdown](https://beyibo.com/prompts/aso-metadata-localization-prompts.md)
+- [Subscription paywall pricing prompts](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/) · [Markdown](https://beyibo.com/prompts/subscription-paywall-pricing-prompts.md)
+- [Google Ads negative keywords prompts](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/) · [Markdown](https://beyibo.com/prompts/google-ads-negative-keyword-prompts.md)
+
+## MCP
+
+- [Beyibo Growth MCP Server](https://beyibo.com/mcp/) · [Markdown](https://beyibo.com/mcp/index.md)
+
+## Privacy
+
+- [Beyibo Growth Studio - Privacy Policy](https://beyibo.com/privacy/) · [Markdown](https://beyibo.com/privacy/index.md)
+- [WedgeScope Privacy Policy](https://beyibo.com/wedgescope/privacy/) · [Markdown](https://beyibo.com/wedgescope/privacy/index.md)
+- [OneStar Privacy Policy](https://beyibo.com/onestar/privacy/) · [Markdown](https://beyibo.com/onestar/privacy/index.md)
+- [BidLadder - Privacy Policy](https://beyibo.com/bidladder/privacy/) · [Markdown](https://beyibo.com/bidladder/privacy/index.md)
+- [TermLeak Privacy Policy](https://beyibo.com/termleak/privacy/) · [Markdown](https://beyibo.com/termleak/privacy/index.md)
+- [PriceParity Privacy Policy](https://beyibo.com/priceparity/privacy/) · [Markdown](https://beyibo.com/priceparity/privacy/index.md)
+
+## Product links
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+- [5-Tool Suite Pro, $69.99 one-time](https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5)
+- [MCP repository](https://github.com/berdemyahsi/beyibo-growth-mcp)
+- [Support](mailto:berdemyahsi@gmail.com)

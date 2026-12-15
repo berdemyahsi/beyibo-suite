@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1-Star App Review Complaint Theme Extractor | Beyibo</title>
+<meta name="description" content="Paste one low-star review per line to group complaints and draft a product fix brief. Each line goes to its first matching English theme. Severity equals the number of reports times the impact weight.">
+<link rel="canonical" href="https://beyibo.com/tools/app-review-complaint-extractor/">
+<link rel="alternate" type="text/markdown" href="/tools/app-review-complaint-extractor.md">
+<meta property="og:title" content="1-Star App Review Complaint Theme Extractor | Beyibo"><meta property="og:type" content="website">
+<meta property="og:description" content="Paste one low-star review per line to group complaints and draft a product fix brief. Each line goes to its first matching English theme. Severity equals the number of reports times the impact weight."><meta property="og:url" content="https://beyibo.com/tools/app-review-complaint-extractor/">
+<meta property="og:image" content="https://beyibo.com/assets/shot-bidladder.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/studio-icon.png"><link rel="preload" as="font" href="/assets/plus-jakarta.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"1-Star App Review Complaint Theme Extractor","url":"https://beyibo.com/tools/app-review-complaint-extractor/","description":"Paste one low-star review per line to group complaints and draft a product fix brief. Each line goes to its first matching English theme. Severity equals the number of reports times the impact weight.","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://beyibo.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://beyibo.com/tools/"},{"@type":"ListItem","position":3,"name":"1-Star App Review Complaint Theme Extractor","item":"https://beyibo.com/tools/app-review-complaint-extractor/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does severity measure actual incident frequency?","acceptedAnswer":{"@type":"Answer","text":"No. It ranks issues in the supplied sample. Check product events and reproduction steps before estimating customer impact."}},{"@type":"Question","name":"How should I handle several problems in one review?","acceptedAnswer":{"@type":"Answer","text":"Separate the issues into lines and keep a source ID so you can distinguish complaint counts from distinct authors."}}]}</script>
+<script type="module" src="/assets/site.js"></script></head>
+<body><header><div class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/tools/" class="">Tools</a><a href="/prompts/" class="">Prompts</a><a href="/mcp/" class="wide">MCP</a><a href="/#pricing" class="">Pricing</a></nav></div></header><main class="wrap ">
+<nav class="crumb"><a href="/" class="">Home</a> / <a href="/tools/" class="">Tools</a> / 1-Star App Review Complaint Theme Extractor</nav>
+<h1>1-Star App Review Complaint Theme Extractor</h1><div class="answer-box">Paste one low-star review per line to group complaints and draft a product fix brief. Each line goes to its first matching English theme. Severity equals the number of reports times the impact weight.</div>
+<section class="bench">
+<form data-calculator="reviews" autocomplete="off"><div class="row"><h2>Inputs</h2><button type="button" id="sample">Load sample</button></div>
+<div class="fields"><label class="full">One low-star review per line<textarea rows="5" name="input">Paid twice and no access
+Crashes when I export
+Charged after cancelling my trial
+Too many popups and ads</textarea></label></div><button class="primary" type="submit">Update results</button></form>
+<div class="results"><h2>Results</h2><div role="status" id="status">Product fix brief · Investigate billing first.</div><div id="results"><pre>## Billing (2 reports, score 10)
+&gt; Paid twice and no access
+
+Reconcile receipts with access and test restoration after reinstall.
+
+## Reliability (1 reports, score 5)
+&gt; Crashes when I export
+
+Replay the reported action after a cold launch and check saved state.
+
+## Interruptions (1 reports, score 2)
+&gt; Too many popups and ads
+
+Test delaying the interruption until after a completed task.</pre></div>
+<div id="exports"><button data-format="md">Copy Markdown</button><button data-format="csv">Copy CSV</button><button data-download data-format="csv">Download CSV</button></div></div>
+<noscript>Enable JavaScript to edit the sample and download results.</noscript></section>
+<section><h2>Key Facts</h2><div class="scroll" tabindex="0"><table><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody><tr><td>Input</td><td>Access scores 4, reliability and billing 5, performance 3, interruptions and usability 2, and other reports 1.</td></tr><tr><td>Calculation</td><td>Rules check access first, then reliability, billing, performance, interruptions and usability. Preserve line breaks only between reviews.</td></tr><tr><td>Processing</td><td>Runs in this tab. Inputs stay on your device unless you share the output.</td></tr></tbody></table></div></section>
+<section><h2>Prompts for Review complaint extractor</h2><article class="copy"><div class="row"><h3>Build a source ledger</h3><button type="button" data-copy="prompt-0">Copy</button></div><div id="prompt-0">Read [review table] and return a ledger with one record per distinct review. Preserve the original ID, language and rating. Mark probable duplicates and edited entries with your reason. Separate reports describing a failed action from requests for a new feature and complaints about price. Keep mixed reports in both categories but count their unique IDs only once in the total.</div></article><article class="copy"><div class="row"><h3>Extract the failed step</h3><button type="button" data-copy="prompt-1">Copy</button></div><div id="prompt-1">For each review in [ledger], identify the attempted task, last successful step, observed result and expected result. Quote a short phrase that supports each observation. Preserve the original language beside a literal translation. Mark inferred expectations clearly. If a reviewer simply says the app is broken, list the smallest follow-up question needed to identify the screen or action.</div></article><article class="copy"><div class="row"><h3>Rank the themes</h3><button type="button" data-copy="prompt-2">Copy</button></div><div id="prompt-2">Cluster [failed steps] by user-visible symptom. For each theme show unique review IDs, severity rationale, earliest and latest dates, platform split and one representative quote. Separate confirmed loss of access from slow recovery. Flag themes that appear only on one release. Describe the sampling limits and avoid extrapolating from this low-star subset to the whole user base.</div></article><a href="/prompts/app-review-mining-prompts/" class="">App review mining playbook ↗</a></section><section><h2>Frequently asked questions</h2><details><summary>Does severity measure actual incident frequency?</summary><div>No. It ranks issues in the supplied sample. Check product events and reproduction steps before estimating customer impact.</div></details><details><summary>How should I handle several problems in one review?</summary><div>Separate the issues into lines and keep a source ID so you can distinguish complaint counts from distinct authors.</div></details></section>
+</main><footer class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/mcp/" class="">MCP</a><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="">GitHub</a><a href="/tools/app-review-complaint-extractor.md" class="">Markdown</a><a href="/llms.txt" class="">llms.txt</a><a href="/privacy/" class="">Privacy</a><a href="mailto:berdemyahsi@gmail.com" class="">Support</a></nav></footer></body></html>

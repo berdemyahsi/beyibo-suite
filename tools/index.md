@@ -1,0 +1,13 @@
+# Free Online Growth Tools
+ [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+ [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+ [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+ [Product Review complaint extractor](https://beyibo.com/tools/app-review-complaint-extractor/)
+ [Creative Ad hook & wedge scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/)
+ [ASO Store metadata counter](https://beyibo.com/tools/app-store-metadata-character-counter/)
+ [Subscriptions Paywall LTV & CAC](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
+ [Apple Ads TTR, CR & ROAS funnel](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/)
+ [Pricing 15% vs 30% store fees](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+ [Creative UGC creative brief](https://beyibo.com/tools/app-creative-brief-generator/)
+
+[Open Free Online Growth Tools](https://beyibo.com/tools/)

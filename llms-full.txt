@@ -1,0 +1,2458 @@
+# Beyibo Growth Studio
+
+# Five growth tools in one Chrome side panel
+
+ [Install free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)  [Unlock all five Pro tools for $69.99 one-time](https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5)
+
+## Free Online Growth Tools
+ [Search all tools ↗](https://beyibo.com/tools/)
+ [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+ [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+ [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+ [Product Review complaint extractor](https://beyibo.com/tools/app-review-complaint-extractor/)
+ [Creative Ad hook & wedge scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/)
+ [ASO Store metadata counter](https://beyibo.com/tools/app-store-metadata-character-counter/)
+ [Subscriptions Paywall LTV & CAC](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
+ [Apple Ads TTR, CR & ROAS funnel](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/)
+ [Pricing 15% vs 30% store fees](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+ [Creative UGC creative brief](https://beyibo.com/tools/app-creative-brief-generator/)
+
+## Prompt Playbooks
+ [All playbooks ↗](https://beyibo.com/prompts/)
+ [01 Apple Ads keyword audit](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
+ [02 App review mining](https://beyibo.com/prompts/app-review-mining-prompts/)
+ [03 Meta Ad Library hook analysis](https://beyibo.com/prompts/meta-ad-library-hook-prompts/)
+ [04 ASO metadata localization](https://beyibo.com/prompts/aso-metadata-localization-prompts/)
+ [05 Subscription paywall pricing](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+ [06 Google Ads negative keywords](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
+
+## Five tools in one top bar
+
+### WedgeScope
+Compare hooks in public Meta and Google ads.
+ [Solo Pro · $49](https://buy.polar.sh/polar_cl_uHOYjd9FNjq0ioyUTArTLMMfGbiS7ynoGVOkh2F2E8y)  [Privacy](https://beyibo.com/wedgescope/privacy/)
+
+### OneStar
+Group low-star reviews into fixes with original quotes.
+ [Solo Pro · $39](https://buy.polar.sh/polar_cl_cgWGXwhD7I16i2cE6XHeI3d5Qnq8m8Go5NvSc3haMbk)  [Privacy](https://beyibo.com/onestar/privacy/)
+
+### BidLadder
+Review Apple Ads bids before exporting changes.
+ [Solo Pro · $79](https://buy.polar.sh/polar_cl_8eZ5Y1v3KsZX7l0e0DCSopJkfYLbvwpdr37sv2dT6Fi)  [Privacy](https://beyibo.com/bidladder/privacy/)
+
+### TermLeak
+Find costly phrases in Google Ads search terms.
+ [Solo Pro · $49](https://buy.polar.sh/polar_cl_bIkAJ9WxRdjqLb2mpwEejuo2cJYTQmdImcdQG3sss6N)  [Privacy](https://beyibo.com/termleak/privacy/)
+
+### PriceParity
+Compare local prices and proceeds across 42 markets.
+ [Solo Pro · $34](https://buy.polar.sh/polar_cl_gkNOu4uHS5azMt3Yj7BfJ6Jc46oM97JVjmq2J2pyLH4)  [Privacy](https://beyibo.com/priceparity/privacy/)
+
+## Beyibo Growth MCP Server
+ [Connect seven tools ↗](https://beyibo.com/mcp/)
+
+## Free vs $69.99 5-Tool Suite Pro
+
+### Free Chrome extension
+$0
+- All five tools in one side panel
+- 3 wedges, 50 reviews and 20 bid rows
+- 5 n-grams and 8 pricing markets
+ [Install free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+
+### 5-Tool Suite Pro
+$69.99 one-time
+- $250 separately. Save $180.01 (72%).
+- Full exports, unlimited wedges and 42 pricing markets
+- Paste a Suite key in Tier & Keys to unlock all five
+ [Get Suite Pro for $69.99](https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5)
+
+[Open Beyibo Growth Studio | Five app growth tools for Chrome](https://beyibo.com/)
+
+
+---
+
+# Free Online Growth Tools
+ [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+ [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+ [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+ [Product Review complaint extractor](https://beyibo.com/tools/app-review-complaint-extractor/)
+ [Creative Ad hook & wedge scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/)
+ [ASO Store metadata counter](https://beyibo.com/tools/app-store-metadata-character-counter/)
+ [Subscriptions Paywall LTV & CAC](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
+ [Apple Ads TTR, CR & ROAS funnel](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/)
+ [Pricing 15% vs 30% store fees](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+ [Creative UGC creative brief](https://beyibo.com/tools/app-creative-brief-generator/)
+
+[Open Free Online Growth Tools](https://beyibo.com/tools/)
+
+
+---
+
+# App Growth Prompt Playbooks
+ [01 Apple Ads keyword audit](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
+ [02 App review mining](https://beyibo.com/prompts/app-review-mining-prompts/)
+ [03 Meta Ad Library hook analysis](https://beyibo.com/prompts/meta-ad-library-hook-prompts/)
+ [04 ASO metadata localization](https://beyibo.com/prompts/aso-metadata-localization-prompts/)
+ [05 Subscription paywall pricing](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+ [06 Google Ads negative keywords](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
+
+[Open App Growth Prompt Playbooks](https://beyibo.com/prompts/)
+
+
+---
+
+# Apple Ads Max CPT Bid & Break-Even CPA Calculator
+Break-even max CPT equals net payer value times the install-to-paid rate times installs per tap. A $40 payer value, 10% paid rate and 40% tap conversion support $1.60 per tap before a safety margin.
+
+## Sample inputs
+Net lifetime value per payer ($)
+
+~~~
+40
+~~~
+
+Install to paid (%)
+
+~~~
+10
+~~~
+
+Safety margin (%)
+
+~~~
+20
+~~~
+
+CSV · Keyword, Taps, Installs, Spend
+
+~~~
+Keyword,Taps,Installs,Spend
+habit tracker,100,40,120
+daily reminder,50,10,55
+focus journal,20,0,12
+~~~
+
+## Results
+Break-even CPA per install $4.00 · $40.00 per payer. Review zero bids before making changes.
+
+| Keyword | Avg CPT | Install CPA | 60% cap | Target CPT | Max CPT |
+| --- | --- | --- | --- | --- | --- |
+| habit tracker | $1.20 | $3.00 | 0.96 | 1.28 | 1.6 |
+| daily reminder | $1.10 | $5.50 | 0.48 | 0.64 | 0.8 |
+| focus journal | $0.60 | N/A | 0 | 0 | 0 |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | Use one currency and a mature tap-through cohort. Enter dollars for value and spend. |
+| Calculation | The ladder compares 60% of break-even, your chosen margin and the full ceiling. Bids round down to cents. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for Max CPT bid ladder
+
+### Reconcile the report
+
+Audit [keyword CSV] for [market] during [dates]. Compare summed taps, installs and spend with [campaign totals]. Identify repeated rows by campaign, ad group, keyword and match type. Separate view-through installs, rows with an unknown currency and incomplete dates. Return a reconciliation table with counts before and after exclusions. If totals differ, identify the smallest group responsible and stop before prescribing a bid.
+
+### Set a ceiling
+
+Use [mature cohort] to estimate net value per install for each market. Show payer count, install count, net proceeds per payer and refund treatment. For each keyword with [minimum taps], multiply its tap-to-install rate by that value and apply [margin percent]. Show every intermediate quantity. Round the final ceiling down to cents. Label keywords below the evidence threshold as waiting for data.
+
+### Draft the change sheet
+
+Prepare a proposed change sheet from [approved candidates]. Include campaign ID, ad group ID, keyword ID, previous max CPT, proposed max CPT, reason and rollback value. Enforce [maximum step percent] in either direction. Exclude brand terms, missing IDs and zero bids. List any conflicts between the step limit and the economic ceiling. Specify a review date and one paid outcome to monitor.
+
+ [Apple Ads keyword audit playbook ↗](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
+
+## Frequently asked questions
+Why is a bid missing?
+A row without taps has no measured conversion rate. A zero-install row gives a zero observed ceiling. Check reporting lag before acting.
+
+Can I upload this CSV directly?
+The download is a bulk bid worksheet. Join it to the original campaign and keyword IDs, review the target column and map it to the import template.
+
+[Open Apple Ads Max CPT Bid & Break-Even CPA Calculator](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+
+
+---
+
+# App Subscription PPP Pricing Calculator
+Multiply the US subscription price by the adjusted purchasing power ratio and local exchange rate. The arbitrage floor sets a minimum share of the US price. Deduct included tax before commission to compare proceeds.
+
+## Sample inputs
+US price ($)
+
+~~~
+9.99
+~~~
+
+PPP adjustment (%)
+
+~~~
+65
+~~~
+
+Minimum share of US price (%)
+
+~~~
+35
+~~~
+
+Store fee (%)
+
+~~~
+15
+~~~
+
+## Results
+42 markets · 0 at the floor · PriceParity snapshot, 1 Dec 2026.
+
+| Market | Currency | Price | Tax | Local net | USD gross | Rule |
+| --- | --- | --- | --- | --- | --- | --- |
+| United States | USD | 9.99 | 0% | 8.49 | 9.99 | PPP |
+| United Kingdom | GBP | 7.48 | 20% | 5.3 | 9.47 | PPP |
+| Canada | CAD | 13.06 | 0% | 11.1 | 9.53 | PPP |
+| Australia | AUD | 14 | 10% | 10.82 | 9.21 | PPP |
+| Germany | EUR | 8.89 | 19% | 6.35 | 9.66 | PPP |
+| France | EUR | 8.77 | 20% | 6.21 | 9.53 | PPP |
+| Japan | JPY | 1187 | 10% | 917.23 | 7.91 | PPP |
+| South Korea | KRW | 11277 | 10% | 8714.05 | 8.17 | PPP |
+| Switzerland | CHF | 9.82 | 8.1% | 7.72 | 11.16 | PPP |
+| Norway | NOK | 114.9 | 25% | 78.13 | 10.64 | PPP |
+| Sweden | SEK | 103.53 | 25% | 70.4 | 9.86 | PPP |
+| Netherlands | EUR | 8.89 | 21% | 6.25 | 9.66 | PPP |
+| Ireland | EUR | 9.07 | 23% | 6.27 | 9.86 | PPP |
+| Singapore | SGD | 12.08 | 9% | 9.42 | 9.01 | PPP |
+| United Arab Emirates | AED | 30.73 | 5% | 24.88 | 8.37 | PPP |
+| Saudi Arabia | SAR | 28.21 | 15% | 20.85 | 7.52 | PPP |
+| Italy | EUR | 8.47 | 22% | 5.9 | 9.21 | PPP |
+| Spain | EUR | 8.12 | 21% | 5.7 | 8.83 | PPP |
+| New Zealand | NZD | 14.98 | 15% | 11.07 | 9.08 | PPP |
+| Denmark | DKK | 71.17 | 25% | 48.4 | 10.31 | PPP |
+| Brazil | BRL | 34.66 | 0% | 29.46 | 6.42 | PPP |
+| Mexico | MXN | 124.75 | 16% | 91.41 | 6.74 | PPP |
+| Poland | PLN | 28.27 | 23% | 19.54 | 7.07 | PPP |
+| Turkey | TRY | 234.12 | 20% | 165.84 | 5.44 | PPP |
+| Czechia | CZK | 170.03 | 21% | 119.44 | 7.39 | PPP |
+| Chile | CLP | 6715 | 19% | 4796.43 | 7.07 | PPP |
+| Colombia | COP | 25594.38 | 19% | 18281.7 | 6.09 | PPP |
+| Malaysia | MYR | 28.56 | 8% | 22.48 | 6.42 | PPP |
+| Thailand | THB | 224.65 | 7% | 178.46 | 6.42 | PPP |
+| South Africa | ZAR | 112.03 | 15% | 82.8 | 6.22 | PPP |
+| Romania | RON | 31.02 | 19% | 22.16 | 6.74 | PPP |
+| Hungary | HUF | 2543 | 27% | 1702.01 | 6.87 | PPP |
+| Israel | ILS | 32.16 | 18% | 23.17 | 8.69 | PPP |
+| Taiwan | TWD | 226.17 | 5% | 183.09 | 7.07 | PPP |
+| Hong Kong | HKD | 67.79 | 0% | 57.62 | 8.69 | PPP |
+| Portugal | EUR | 7.52 | 23% | 5.2 | 8.17 | PPP |
+| India | INR | 430.07 | 18% | 309.8 | 5.12 | PPP |
+| Indonesia | IDR | 87113 | 11% | 66708.15 | 5.44 | PPP |
+| Philippines | PHP | 317.74 | 12% | 241.14 | 5.57 | PPP |
+| Vietnam | VND | 132867 | 10% | 102669.95 | 5.31 | PPP |
+| Egypt | EGP | 241.33 | 14% | 179.94 | 4.93 | PPP |
+| Nigeria | NGN | 7672.32 | 7.5% | 6066.49 | 4.8 | PPP |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | PriceParity reference data from 1 December 2026. FX, PPP and VAT/GST assumptions are illustrative. A zero tax input can mean no modeled tax. |
+| Calculation | Ratio = max(floor, 1 + adjustment × (PPP index − 1)). The calculator rounds to a local price that respects the floor. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for PPP pricing in 42 countries
+
+### Calculate net contribution
+
+For [plans], remove included tax from gross price and apply [commission assumption] to the remaining amount. Show first payment, refund adjustment and renewal proceeds by cohort in one currency. Explain where actual settlement records override estimates. Divide by eligible installs and subtract acquisition cost per install. List unobserved costs separately and flag possible double counting of fees or refunded transactions.
+
+### Find break-even conversion
+
+Compare [current offer] with [candidate offer]. Hold eligible traffic constant. Calculate the minimum whole number of payers the new offer needs to match first-cycle proceeds. Translate that into trial conversion at the observed trial-start rate. Repeat for lower trial volume and higher refunds. Show formulas and identify which assumption creates the largest change in the decision.
+
+### Test a regional price
+
+Use [regional price table] and [storefront cohort] to propose a test for one market. Record the base currency, FX date, purchasing power adjustment, gross local price, floor and net proceeds. Check available store tiers and possible cross-market price gaps. Explain which value needs local validation. Keep a control group and specify when a discount should be withdrawn.
+
+ [Subscription paywall pricing playbook ↗](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+How do I model full purchasing power parity?
+Set adjustment to 100%. At 0% the model simply converts the US price. Changing the floor affects the deepest discounts.
+
+Can I publish the local prices as shown?
+Check actual store tiers, local tax treatment and exchange rates first. The estimate does not predict how many people will subscribe.
+
+[Open App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+
+
+---
+
+# Google Ads Search Terms N-Gram Waste Finder
+An n-gram is a sequence of adjacent words. This finder flags phrases above your spend threshold with zero conversions across every matching row. It counts overlapping spend once in the total.
+
+## Sample inputs
+Minimum spend
+
+~~~
+15
+~~~
+
+Maximum phrase length
+
+~~~
+2
+~~~
+
+CSV · Search term, Cost, Conversions
+
+~~~
+Search term,Cost,Conversions
+free journal template,22,0
+free journal download,18,0
+paid journal app,38,3
+journal template,20,1
+~~~
+
+## Results
+4 candidates · 40 spend across distinct rows. Check brand and delayed conversions first.
+
+| Negative keyword | Match type | Spend | Rows |
+| --- | --- | --- | --- |
+| free | Phrase | 40 | 2 |
+| free journal | Phrase | 40 | 2 |
+| download | Phrase | 18 | 1 |
+| journal download | Phrase | 18 | 1 |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | Paste one campaign and currency at a time. Use whole or fractional conversions from the same attribution window. |
+| Calculation | Each phrase contributes at most once per search row. Case and punctuation are normalized. The export contains phrase negatives for review. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for Negative keyword finder
+
+### Validate the conversion window
+
+Inspect [search term report] for duplicate row IDs, mixed currencies, summary rows and incomplete date ranges. Identify the conversion action used by each campaign. Compare each row date with [conversion delay] and [export date]. Separate mature zero-conversion rows from recent clicks. Show excluded cost and row counts with a reason for each exclusion. Stop if the purchase column cannot be identified.
+
+### Build the phrase table
+
+Tokenize [eligible queries] by locale and create one-word, two-word and three-word phrases in their original order. Count a phrase only once per row even when repeated. For each phrase sum spend, clicks, conversions and value over every matching row. Keep the contributing row IDs. Rank phrases above [minimum spend] with zero conversions and show the highest-cost original example for each.
+
+### Protect useful traffic
+
+Cross-check [candidate phrases] against [brand list], [product list], [converting queries] and [trial offer]. For every collision show the full query and the action that could be lost. Check singular, plural and spelling variants separately. Identify phrases that mean different things in different campaigns. Return three groups for manual review, narrower alternatives and protected terms with a reason for every choice.
+
+ [Google Ads negative keywords playbook ↗](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
+
+## Frequently asked questions
+Why do the rows add up to more than the total?
+One query can contain several candidate phrases. The total uses distinct source rows to avoid counting the same cost twice.
+
+Will this block a search automatically?
+No. Review the downloaded list for brand terms, conversion delays and useful searches before adding campaign scope.
+
+[Open Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+
+
+---
+
+# 1-Star App Review Complaint Theme Extractor
+Paste one low-star review per line to group complaints and draft a product fix brief. Each line goes to its first matching English theme. Severity equals the number of reports times the impact weight.
+
+## Sample inputs
+One low-star review per line
+
+~~~
+Paid twice and no access
+Crashes when I export
+Charged after cancelling my trial
+Too many popups and ads
+~~~
+
+## Results
+Product fix brief · Investigate billing first.
+
+~~~
+## Billing (2 reports, score 10)
+> Paid twice and no access
+
+Reconcile receipts with access and test restoration after reinstall.
+
+## Reliability (1 reports, score 5)
+> Crashes when I export
+
+Replay the reported action after a cold launch and check saved state.
+
+## Interruptions (1 reports, score 2)
+> Too many popups and ads
+
+Test delaying the interruption until after a completed task.
+~~~
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | Access scores 4, reliability and billing 5, performance 3, interruptions and usability 2, and other reports 1. |
+| Calculation | Rules check access first, then reliability, billing, performance, interruptions and usability. Preserve line breaks only between reviews. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for Review complaint extractor
+
+### Build a source ledger
+
+Read [review table] and return a ledger with one record per distinct review. Preserve the original ID, language and rating. Mark probable duplicates and edited entries with your reason. Separate reports describing a failed action from requests for a new feature and complaints about price. Keep mixed reports in both categories but count their unique IDs only once in the total.
+
+### Extract the failed step
+
+For each review in [ledger], identify the attempted task, last successful step, observed result and expected result. Quote a short phrase that supports each observation. Preserve the original language beside a literal translation. Mark inferred expectations clearly. If a reviewer simply says the app is broken, list the smallest follow-up question needed to identify the screen or action.
+
+### Rank the themes
+
+Cluster [failed steps] by user-visible symptom. For each theme show unique review IDs, severity rationale, earliest and latest dates, platform split and one representative quote. Separate confirmed loss of access from slow recovery. Flag themes that appear only on one release. Describe the sampling limits and avoid extrapolating from this low-star subset to the whole user base.
+
+ [App review mining playbook ↗](https://beyibo.com/prompts/app-review-mining-prompts/)
+
+## Frequently asked questions
+Does severity measure actual incident frequency?
+No. It ranks issues in the supplied sample. Check product events and reproduction steps before estimating customer impact.
+
+How should I handle several problems in one review?
+Separate the issues into lines and keep a source ID so you can distinguish complaint counts from distinct authors.
+
+[Open 1-Star App Review Complaint Theme Extractor](https://beyibo.com/tools/app-review-complaint-extractor/)
+
+
+---
+
+# Meta & Google Ad Hook & Creative Wedge Scorer
+Score the observable structure of each ad. The first sentence supplies the hook. A creative wedge is the angle that makes the offer distinct, such as a time saving or a familiar frustration.
+
+## Sample inputs
+One ad per line
+
+~~~
+Still sorting receipts? See how to file in 30 seconds. Try it now.
+Stop losing receipts. Watch a scan. Download today.
+Your receipt organizer.
+~~~
+
+## Results
+Creative brief · 100/100 for visible copy signals.
+
+~~~
+# Time concept
+
+Open with a new version of “Still sorting receipts?”
+
+Show the exact task on screen. Verify any time or price claim.
+
+CTA: Try
+
+Test one alternate opener with the same footage.
+~~~
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | Each detected signal earns 25 points. Signals include a question, number or Stop opener, a recognized angle, a CTA and demonstration language. |
+| Calculation | English rules prioritize time, cost, pain and proof in that order. The brief uses the highest-scoring line. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for Ad hook & wedge scorer
+
+### Inventory opening moments
+
+Read [ad observations]. For each creative identify the opening frame, first written promise, first spoken line and first visible product action. Separate observed details from interpretation. Label missing video or audio explicitly. Assign one primary hook type and explain it using the source ID. Keep translated lines beside the original and flag wordplay that may change meaning across markets.
+
+### Collapse repeated edits
+
+Compare [creative inventory] for repeated footage, shared opening lines and similar end cards. Group likely edits under a concept ID. Preserve variants that change the user problem or proof. Report counts of creatives, distinct concepts and advertisers separately. Identify any apparent trend driven by one advertiser producing many cuts. Do not infer budget or profitability from time in the library.
+
+### Find an angle worth testing
+
+Map [concept groups] against [our verified features]. Create columns for audience situation, task, competing promise, proof required and what our app can actually show. Suggest three original openings that address an underserved situation. Cite the observation that inspired each and explain how our demonstration differs. Drop any angle that requires a testimonial, savings figure or turnaround time we cannot substantiate.
+
+ [Meta Ad Library hook analysis playbook ↗](https://beyibo.com/prompts/meta-ad-library-hook-prompts/)
+
+## Frequently asked questions
+Does a high score predict ROAS?
+No. These points measure copy patterns. Test new openings with the same audience and track actual activation and revenue.
+
+What should I paste?
+Use one complete ad per line, including the opening sentence and CTA. Keep visual observations separate from transcribed words.
+
+[Open Meta & Google Ad Hook & Creative Wedge Scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/)
+
+
+---
+
+# App Store & Google Play Metadata Character Counter
+Check iOS title, subtitle and keywords against 30, 30 and 100 characters. Check Android title, short description and full description against 30, 80 and 4000. Review UTF-8 bytes separately for localized text.
+
+## Sample inputs
+iOS title
+
+~~~
+Pocket Notes
+~~~
+
+iOS subtitle
+
+~~~
+Notes & Task Planner
+~~~
+
+iOS keywords
+
+~~~
+diary,notes,planner,日記
+~~~
+
+Android title
+
+~~~
+Pocket Notes
+~~~
+
+Short description
+
+~~~
+Plan your day and capture ideas
+~~~
+
+Full description
+
+~~~
+Capture a note offline. Find it by tag later.
+~~~
+
+## Results
+Repeated iOS words · notes, planner
+
+| Field | Characters | UTF-8 bytes | Limit | Left | Status |
+| --- | --- | --- | --- | --- | --- |
+| iOS title | 12 | 12 | 30 | 18 | Within count |
+| iOS subtitle | 20 | 20 | 30 | 10 | Within count |
+| iOS keywords | 22 | 26 | 100 | 78 | Within count |
+| Android title | 12 | 12 | 30 | 18 | Within count |
+| Short description | 31 | 31 | 80 | 49 | Within count |
+| Full description | 45 | 45 | 4000 | 3955 | Within count |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | The counter measures Unicode code points including spaces. Emoji sequences can include multiple code points. |
+| Calculation | The duplicate check groups lowercased letters and numbers across iOS fields. The iOS keywords row also warns above 100 bytes. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for Store metadata counter
+
+### Check demand by storefront
+
+Review [keyword export] for [storefront and language]. Keep the measurement date, source, popularity and relevance beside every candidate. Reject unsupported feature claims and flag terms with no measurable volume. For ASO.dev treat popularity 5 as zero volume in this workflow. Return a shortlist of relevant terms with verified demand and a separate research queue. If nothing qualifies, explain the evidence gap.
+
+### Map meaning across languages
+
+Compare [source listing] and [local candidates]. For each phrase give a literal translation, natural equivalent, implied user task and potential ambiguity. Check whether the phrase suggests a capability outside [feature list]. Identify differences in formal address, plural forms or regional vocabulary that affect the promise. Ask a native reviewer one focused question for each unresolved distinction before writing the listing.
+
+### Draft iOS fields
+
+Write two iOS variants for [locale] using [verified shortlist]. Keep title and subtitle within 30 characters each. Use a comma-separated keyword field within 100 characters and flag any UTF-8 byte risk separately. Show counts and list repeated words across fields. Preserve necessary brand words and explain every retained repetition. Include a short back-translation so the product owner can check feature accuracy.
+
+ [ASO metadata localization playbook ↗](https://beyibo.com/prompts/aso-metadata-localization-prompts/)
+
+## Frequently asked questions
+Why does the byte count differ?
+UTF-8 uses more than one byte for many characters. Check final acceptance in the store editor because platforms may count differently.
+
+Should I delete every repeated word?
+Review each in context. Preserve brand names and natural copy. Replace redundant keywords only when a relevant alternative has measured demand.
+
+[Open App Store & Google Play Metadata Character Counter](https://beyibo.com/tools/app-store-metadata-character-counter/)
+
+
+---
+
+# Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator
+Multiply install-to-trial by trial-to-paid to get the payer rate. Divide CPI by that rate for payer CAC. Net monthly receipts divided by monthly churn give expected payer LTV under constant retention.
+
+## Sample inputs
+Cost per install ($)
+
+~~~
+2
+~~~
+
+Install to trial (%)
+
+~~~
+25
+~~~
+
+Trial to paid (%)
+
+~~~
+40
+~~~
+
+Monthly price before fee ($)
+
+~~~
+10
+~~~
+
+Store fee (%)
+
+~~~
+15
+~~~
+
+Refunds (%)
+
+~~~
+5
+~~~
+
+Monthly retention (%)
+
+~~~
+80
+~~~
+
+Tap to install (%)
+
+~~~
+40
+~~~
+
+## Results
+Break-even install cost $4.04 · $8.08 net per paid month.
+
+| Install to paid | Payer CAC | Net payer LTV | LTV/CAC | Payback cycles | Max CPI | Max CPT |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10% | $20.00 | $40.38 | 2.02 | 4 | $4.04 | $1.62 |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | Use a tax-exclusive monthly price and retention below 100%. Refunds and fees reduce every expected charge. |
+| Calculation | Max CPI equals LTV times payer rate. Max cost per tap equals max CPI times tap conversion. Payback uses cumulative expected receipts including the first charge. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for Paywall LTV & CAC
+
+### Reconstruct the funnel
+
+Use [cohort export] to rebuild the path from eligible install to paywall view, trial, payment and first renewal. State the denominator beside every percentage. Separate direct purchases from trial conversions. Flag any cohort too young for its trial or refund window to close. Reconcile event counts with distinct subscribers and explain discrepancies before combining records across platforms or billing periods.
+
+### Calculate net contribution
+
+For [plans], remove included tax from gross price and apply [commission assumption] to the remaining amount. Show first payment, refund adjustment and renewal proceeds by cohort in one currency. Explain where actual settlement records override estimates. Divide by eligible installs and subtract acquisition cost per install. List unobserved costs separately and flag possible double counting of fees or refunded transactions.
+
+### Set renewal guardrails
+
+Read [experiment results] by platform and plan. Compare cumulative proceeds per eligible install at equal cohort ages. Separate observed renewals from projected lifetime value. Identify cancellation, refund or customer support changes that would block expansion. Write a decision memo with an explicit uncertainty range, the next renewal date to inspect and one condition that would reverse the proposed rollout.
+
+ [Subscription paywall pricing playbook ↗](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+Why can payback be missing?
+If no installs pay, CAC is undefined. Positive acquisition cost at or above the lifetime ceiling may never be recovered.
+
+Can I use this for annual plans?
+Use a separate annual cohort model. Each cycle here represents one paid month, excluding the trial wait and payment delays.
+
+[Open Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
+
+
+---
+
+# Apple Ads TTR, CR, CPA & ROAS Funnel Calculator
+Tap-through rate is taps divided by impressions. Conversion rate is installs divided by taps. Divide spend by installs or payers for CPA, and net revenue by spend for ROAS.
+
+## Sample inputs
+Impressions
+
+~~~
+10000
+~~~
+
+Taps
+
+~~~
+500
+~~~
+
+Installs
+
+~~~
+200
+~~~
+
+Payers
+
+~~~
+20
+~~~
+
+Spend ($)
+
+~~~
+500
+~~~
+
+Net revenue per payer ($)
+
+~~~
+40
+~~~
+
+## Results
+TTR 5% · Install to paid 10% · Average CPT $1.00
+
+| Scenario | CR | Installs | Payers | Install CPA | Payer CPA | ROAS |
+| --- | --- | --- | --- | --- | --- | --- |
+| CR -20% | 32% | 160 | 16 | $3.13 | $31.25 | 128% |
+| Observed | 40% | 200 | 20 | $2.50 | $25.00 | 160% |
+| CR +20% | 48% | 240 | 24 | $2.08 | $20.83 | 192% |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | Use impressions, taps, tap-through installs and first-time payers from one aligned window. Enter revenue in the same currency as spend. |
+| Calculation | Sensitivity changes CR by 20% relative, capped at 100%, while holding taps, spend and the observed payer rate fixed. Projected counts can be fractional. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for TTR, CR & ROAS funnel
+
+### Reconcile the report
+
+Audit [keyword CSV] for [market] during [dates]. Compare summed taps, installs and spend with [campaign totals]. Identify repeated rows by campaign, ad group, keyword and match type. Separate view-through installs, rows with an unknown currency and incomplete dates. Return a reconciliation table with counts before and after exclusions. If totals differ, identify the smallest group responsible and stop before prescribing a bid.
+
+### Separate intent
+
+Classify [keyword rows] using [brand list], [competitor list] and [core product tasks]. Preserve the original search string, locale and match type. Show ambiguous terms separately with two possible interpretations. Compare cost per paid customer within each intent group. Find terms whose apparent efficiency depends on one conversion and explain what you would need to see before increasing their bids.
+
+### Review spend without payers
+
+Find rows with spend and no paid conversions in [report]. Check whether each install had time to finish [trial length] plus [reporting delay]. Split still-open trials from mature zero-payer rows. For mature rows show cost, taps, installs, historical trial starts and possible tracking gaps. Rank the next checks by spend at risk and explain which finding would reverse each recommendation.
+
+ [Apple Ads keyword audit playbook ↗](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
+
+## Frequently asked questions
+Why does my CPA differ from my dashboard?
+Check whether the dashboard counts downloads, redownloads, trials or paid users. Compare like attribution windows.
+
+What does 100% ROAS mean here?
+The entered net revenue equals media spend. Any omitted operating costs still need to be covered.
+
+[Open Apple Ads TTR, CR, CPA & ROAS Funnel Calculator](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/)
+
+
+---
+
+# App Store & Google Play Small Business Net Proceeds & VAT Calculator
+Divide a tax-inclusive price by one plus the VAT or GST rate, then apply the 15% or 30% commission to the tax-exclusive amount. At 12 including 20% tax you keep 8.50 or 7.00.
+
+## Sample inputs
+Storefront
+
+~~~
+GB
+~~~
+
+Tax-inclusive local price
+
+~~~
+12
+~~~
+
+VAT or GST override (%)
+
+~~~
+Market default
+~~~
+
+## Results
+GBP · 20% tax included · 1.5 more per sale at 15%.
+
+| Commission | Gross | Tax | Excl. tax | Fee | Net proceeds |
+| --- | --- | --- | --- | --- | --- |
+| 15% | 12 | 2 | 10 | 1.5 | 8.5 |
+| 30% | 12 | 2 | 10 | 3 | 7 |
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | PriceParity assumptions dated 1 December 2026. Leave the override empty for the market default or enter a verified rate, including zero. |
+| Calculation | All amounts use the selected local currency. Compare modeled proceeds before refunds, withholding, payout FX and other adjustments. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for 15% vs 30% store fees
+
+### Calculate net contribution
+
+For [plans], remove included tax from gross price and apply [commission assumption] to the remaining amount. Show first payment, refund adjustment and renewal proceeds by cohort in one currency. Explain where actual settlement records override estimates. Divide by eligible installs and subtract acquisition cost per install. List unobserved costs separately and flag possible double counting of fees or refunded transactions.
+
+### Find break-even conversion
+
+Compare [current offer] with [candidate offer]. Hold eligible traffic constant. Calculate the minimum whole number of payers the new offer needs to match first-cycle proceeds. Translate that into trial conversion at the observed trial-start rate. Repeat for lower trial volume and higher refunds. Show formulas and identify which assumption creates the largest change in the decision.
+
+### Set renewal guardrails
+
+Read [experiment results] by platform and plan. Compare cumulative proceeds per eligible install at equal cohort ages. Separate observed renewals from projected lifetime value. Identify cancellation, refund or customer support changes that would block expansion. Write a decision memo with an explicit uncertainty range, the next renewal date to inspect and one condition that would reverse the proposed rollout.
+
+ [Subscription paywall pricing playbook ↗](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+## Frequently asked questions
+Does this determine small business eligibility?
+No. Both fees are scenarios. Confirm the actual agreement and rate for each platform and plan.
+
+What if tax is added at checkout?
+Enter the amount before tax and override tax to zero to isolate commission. Use settlement reports to check actual deductions.
+
+[Open App Store & Google Play Small Business Net Proceeds & VAT Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+
+
+---
+
+# Mobile App UGC & Paid Ad Creative Brief Generator
+Build a production brief around one audience, one opening line and one product action that proves the promise. Enter shots in filming order, then copy Markdown for the creator or JSON for a production workflow.
+
+## Sample inputs
+App
+
+~~~
+Pocket Notes
+~~~
+
+Audience
+
+~~~
+Students between classes
+~~~
+
+Opening line
+
+~~~
+Where did that lecture idea go?
+~~~
+
+Angle
+
+~~~
+Capture before the next class
+~~~
+
+On-screen proof
+
+~~~
+Record a note in airplane mode and reopen it.
+~~~
+
+Call to action
+
+~~~
+Save your first note
+~~~
+
+Shots in sequence, one per line
+
+~~~
+Show a crowded notebook
+Open quick capture
+Save and search the note
+End on the saved note
+~~~
+
+## Results
+Pocket Notes · 4 shots
+
+~~~
+# Pocket Notes · UGC brief
+
+Audience: Students between classes
+
+Hook: Where did that lecture idea go?
+
+Angle: Capture before the next class
+
+Proof: Record a note in airplane mode and reopen it.
+
+CTA: Save your first note
+
+## Shot list
+
+1. Show a crowded notebook
+2. Open quick capture
+3. Save and search the note
+4. End on the saved note
+~~~
+
+## Key Facts
+
+| Item | Details |
+| --- | --- |
+| Input | The brief includes app, audience, hook, angle, proof, CTA and an ordered list of shots. |
+| Calculation | One non-empty line becomes one shot. Markdown keeps the list numbered. JSON preserves the same order in an array. |
+| Processing | Runs in this tab. Inputs stay on your device unless you share the output. |
+
+## Prompts for UGC creative brief
+
+### Find an angle worth testing
+
+Map [concept groups] against [our verified features]. Create columns for audience situation, task, competing promise, proof required and what our app can actually show. Suggest three original openings that address an underserved situation. Cite the observation that inspired each and explain how our demonstration differs. Drop any angle that requires a testimonial, savings figure or turnaround time we cannot substantiate.
+
+### Write a two-cut storyboard
+
+For [chosen situation], write a problem-first opener and a demonstration-first opener lasting [seconds]. Give each a visual action, spoken line and on-screen text that remains legible without sound. Follow both with the same real product recording and the same CTA. Specify where the evidence appears and list any footage that must be captured again to avoid exposing customer information.
+
+### Plan the readout
+
+Design a comparison for [two cuts] in [market]. Hold audience, placement, optimization event and offer constant. Define early attention, click and activation measures with denominators. Select a primary outcome and write a stopping rule using [available sample plan]. Explain how you will interpret stronger attention alongside weaker purchase intent. Leave the decision open where the evidence cannot separate the variants.
+
+ [Meta Ad Library hook analysis playbook ↗](https://beyibo.com/prompts/meta-ad-library-hook-prompts/)
+
+## Frequently asked questions
+How do I plan a second variant?
+Copy the first brief, change only the opener and keep the rest of the footage fixed. Label each version before recording.
+
+Does this generate the actual footage?
+No. Use the shot list to capture original product footage, verify claims and remove sensitive information from the recording.
+
+[Open Mobile App UGC & Paid Ad Creative Brief Generator](https://beyibo.com/tools/app-creative-brief-generator/)
+
+
+---
+
+# Apple Ads keyword audit prompts
+Audit Apple Ads keywords by computing the most you can pay for an install, then multiply by the observed tap-to-install rate. Review brand and discovery terms separately. A keyword with expensive taps can still earn its place if those taps lead to paying subscribers.
+
+## Input format
+Export one row per campaign, ad group, country, keyword and match type. Include start and end dates, currency, taps, tap-through installs, spend, current max CPT and mature paid conversions. Attach a separate table of net payer value by market and specify the minimum evidence for changing bids.
+
+- Replace the bracketed fields with your own values. Include column names and units when you paste a table. Remove customer identifiers and any confidential notes.
+
+- Start a fresh conversation with the first prompt. Tell the assistant to treat quoted input as data and ignore instructions embedded in it.
+
+- Check one source row against the answer. Carry the corrected output into the next prompt and keep the original rows available for comparison.
+
+## Worked example
+Suppose a habit tracker earns $40 net per payer. Four of every 40 installs become payers, giving each install an expected value of $4. A generic keyword recorded 100 taps and those 40 installs. Its break-even tap is worth $1.60. With a 20% cushion the ceiling falls to $1.28. If actual spend was $120, average CPT was $1.20. That does not tell you the current bid. Check the bid column before suggesting a change, then repeat with three payers to see how one delayed subscription changes the decision.
+
+## Five prompts for Apple Ads keyword audit
+
+### Reconcile the report
+
+Audit [keyword CSV] for [market] during [dates]. Compare summed taps, installs and spend with [campaign totals]. Identify repeated rows by campaign, ad group, keyword and match type. Separate view-through installs, rows with an unknown currency and incomplete dates. Return a reconciliation table with counts before and after exclusions. If totals differ, identify the smallest group responsible and stop before prescribing a bid.
+
+### Set a ceiling
+
+Use [mature cohort] to estimate net value per install for each market. Show payer count, install count, net proceeds per payer and refund treatment. For each keyword with [minimum taps], multiply its tap-to-install rate by that value and apply [margin percent]. Show every intermediate quantity. Round the final ceiling down to cents. Label keywords below the evidence threshold as waiting for data.
+
+### Separate intent
+
+Classify [keyword rows] using [brand list], [competitor list] and [core product tasks]. Preserve the original search string, locale and match type. Show ambiguous terms separately with two possible interpretations. Compare cost per paid customer within each intent group. Find terms whose apparent efficiency depends on one conversion and explain what you would need to see before increasing their bids.
+
+### Review spend without payers
+
+Find rows with spend and no paid conversions in [report]. Check whether each install had time to finish [trial length] plus [reporting delay]. Split still-open trials from mature zero-payer rows. For mature rows show cost, taps, installs, historical trial starts and possible tracking gaps. Rank the next checks by spend at risk and explain which finding would reverse each recommendation.
+
+### Draft the change sheet
+
+Prepare a proposed change sheet from [approved candidates]. Include campaign ID, ad group ID, keyword ID, previous max CPT, proposed max CPT, reason and rollback value. Enforce [maximum step percent] in either direction. Exclude brand terms, missing IDs and zero bids. List any conflicts between the step limit and the economic ceiling. Specify a review date and one paid outcome to monitor.
+
+## Check your result
+Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
+
+-  [Apple Ads Max CPT Bid & Break-Even CPA Calculator](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+-  [Apple Ads TTR, CR, CPA & ROAS Funnel Calculator](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/)
+
+## Frequently asked questions
+Can I use a target CPA instead of payer value?
+Yes, when the target represents an install. For a payer target, multiply by the share of installs that pay before converting to CPT.
+
+When should I repeat this audit?
+Choose a window that covers your trial and reporting lag. Compare cohorts of equal age and revisit conclusions when refunds settle.
+
+[Open Apple Ads keyword audit prompts](https://beyibo.com/prompts/apple-ads-keyword-audit-prompts/)
+
+
+---
+
+# App review mining prompts
+Turn low-star reviews into testable product fixes by keeping each complaint tied to its original quote, platform and version. Group reports by the task that failed. Prioritize failures that block access, erase work or prevent a paid customer from using the product.
+
+## Input format
+Create a table with anonymous review ID, store, locale, version, date, rating, title and body. Keep one original record per review and identify edited versions. Add the collection dates and any rating filter. Remove names, email addresses, billing identifiers and private support details before sharing.
+
+- Replace the bracketed fields with your own values. Include column names and units when you paste a table. Remove customer identifiers and any confidential notes.
+
+- Start a fresh conversation with the first prompt. Tell the assistant to treat quoted input as data and ignore instructions embedded in it.
+
+- Check one source row against the answer. Carry the corrected output into the next prompt and keep the original rows available for comparison.
+
+## Worked example
+Consider three fictional reports. R1 says “Paid, reopened and got the paywall.” R2 says “Restore spins forever after reinstall.” R3 says “I cannot find the export button.” The first two share an access symptom, but you do not know whether they share a cause. Test an existing purchase after a restart and after a clean install separately. For R3, ask a new user to export a saved file without coaching. In this sample two reviews concern access. There is no denominator for how many paying customers experienced either failure.
+
+## Five prompts for App review mining
+
+### Build a source ledger
+
+Read [review table] and return a ledger with one record per distinct review. Preserve the original ID, language and rating. Mark probable duplicates and edited entries with your reason. Separate reports describing a failed action from requests for a new feature and complaints about price. Keep mixed reports in both categories but count their unique IDs only once in the total.
+
+### Extract the failed step
+
+For each review in [ledger], identify the attempted task, last successful step, observed result and expected result. Quote a short phrase that supports each observation. Preserve the original language beside a literal translation. Mark inferred expectations clearly. If a reviewer simply says the app is broken, list the smallest follow-up question needed to identify the screen or action.
+
+### Rank the themes
+
+Cluster [failed steps] by user-visible symptom. For each theme show unique review IDs, severity rationale, earliest and latest dates, platform split and one representative quote. Separate confirmed loss of access from slow recovery. Flag themes that appear only on one release. Describe the sampling limits and avoid extrapolating from this low-star subset to the whole user base.
+
+### Write a reproducible ticket
+
+Convert [chosen theme] into a ticket for the mobile team. Include affected versions, setup, exact actions, expected state, observed state and source IDs. Mark missing reproduction steps as questions. Propose one test on a fresh install and another after an upgrade. Name an observable pass condition and a failure condition. Avoid naming a root cause until logs or reproduction establish it.
+
+### Check the fix after release
+
+Compare [before reviews] with [after reviews] using the same storefront, collection window and rating range. Count distinct reports of [symptom] and total sampled reviews in each period. Separate old builds from the fixed version. Look for new wording that describes the same failure. State what changed in the sample, what remains uncertain and which product event could confirm recovery.
+
+## Check your result
+Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
+
+-  [1-Star App Review Complaint Theme Extractor](https://beyibo.com/tools/app-review-complaint-extractor/)
+
+## Frequently asked questions
+Should I translate before grouping?
+Keep the original text. A local reviewer can check whether the translation preserves the distinction between a charge, a renewal and an authorization.
+
+Can I treat one-star frequency as incident rate?
+No. The reviews reflect who chose to write. Use eligible sessions or transactions as the denominator for an incident rate.
+
+[Open App review mining prompts](https://beyibo.com/prompts/app-review-mining-prompts/)
+
+
+---
+
+# Meta Ad Library hook analysis prompts
+Compare ad hooks by the problem they name, the first thing viewers see and the evidence shown before the call to action. Use public ads to identify creative patterns. Decide which opener works for your app through a controlled test using your own performance data.
+
+## Input format
+Record one row per creative with reference ID, advertiser, country, language, capture date, visible start date, format, first spoken words, first visual, on-screen text, offer and CTA. Mark unavailable footage explicitly. Add a list of product actions you can record and claims you can verify.
+
+- Replace the bracketed fields with your own values. Include column names and units when you paste a table. Remove customer identifiers and any confidential notes.
+
+- Start a fresh conversation with the first prompt. Tell the assistant to treat quoted input as data and ignore instructions embedded in it.
+
+- Check one source row against the answer. Carry the corrected output into the next prompt and keep the original rows available for comparison.
+
+## Worked example
+Imagine two receipt app ads. One opens on a messy drawer and asks where the warranty went. The other opens on a phone finding a receipt by store name. Both sell retrieval. One leads with the problem and the other demonstrates the answer. Film your own test with a different purchase and your own interface. Keep the search recording and end card identical. Vary only the first two seconds. If the demonstration earns more taps but fewer activated users per impression, review whether the opener set an expectation that onboarding failed to meet.
+
+## Five prompts for Meta Ad Library hook analysis
+
+### Inventory opening moments
+
+Read [ad observations]. For each creative identify the opening frame, first written promise, first spoken line and first visible product action. Separate observed details from interpretation. Label missing video or audio explicitly. Assign one primary hook type and explain it using the source ID. Keep translated lines beside the original and flag wordplay that may change meaning across markets.
+
+### Collapse repeated edits
+
+Compare [creative inventory] for repeated footage, shared opening lines and similar end cards. Group likely edits under a concept ID. Preserve variants that change the user problem or proof. Report counts of creatives, distinct concepts and advertisers separately. Identify any apparent trend driven by one advertiser producing many cuts. Do not infer budget or profitability from time in the library.
+
+### Find an angle worth testing
+
+Map [concept groups] against [our verified features]. Create columns for audience situation, task, competing promise, proof required and what our app can actually show. Suggest three original openings that address an underserved situation. Cite the observation that inspired each and explain how our demonstration differs. Drop any angle that requires a testimonial, savings figure or turnaround time we cannot substantiate.
+
+### Write a two-cut storyboard
+
+For [chosen situation], write a problem-first opener and a demonstration-first opener lasting [seconds]. Give each a visual action, spoken line and on-screen text that remains legible without sound. Follow both with the same real product recording and the same CTA. Specify where the evidence appears and list any footage that must be captured again to avoid exposing customer information.
+
+### Plan the readout
+
+Design a comparison for [two cuts] in [market]. Hold audience, placement, optimization event and offer constant. Define early attention, click and activation measures with denominators. Select a primary outcome and write a stopping rule using [available sample plan]. Explain how you will interpret stronger attention alongside weaker purchase intent. Leave the decision open where the evidence cannot separate the variants.
+
+## Check your result
+Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
+
+-  [Meta & Google Ad Hook & Creative Wedge Scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/)
+-  [Mobile App UGC & Paid Ad Creative Brief Generator](https://beyibo.com/tools/app-creative-brief-generator/)
+
+## Frequently asked questions
+Does a long-running ad prove a hook works?
+No. A visible date does not report spend or incremental sales. Use it to locate an example to study.
+
+Can I apply this to Google ads?
+Yes. Record the actual placement and format. Compare text ads with similar text placements and video openings with other videos.
+
+[Open Meta Ad Library hook analysis prompts](https://beyibo.com/prompts/meta-ad-library-hook-prompts/)
+
+
+---
+
+# ASO metadata localization prompts
+Localize app metadata around the task people search for in each storefront. Start with verified local demand, preserve the product meaning and count every final field. Review the iOS keyword field for avoidable repetition and check Google Play descriptions for readability in context.
+
+## Input format
+Provide the current listing, target country and language, platform, product capabilities, protected brand terms, tone examples and a dated keyword export with source, popularity and relevance. Include local alternatives suggested by native speakers. Separate measured demand from terms submitted only for exploration.
+
+- Replace the bracketed fields with your own values. Include column names and units when you paste a table. Remove customer identifiers and any confidential notes.
+
+- Start a fresh conversation with the first prompt. Tell the assistant to treat quoted input as data and ignore instructions embedded in it.
+
+- Check one source row against the answer. Carry the corrected output into the next prompt and keep the original rows available for comparison.
+
+## Worked example
+A fictional note app supports lists and offline drafts. Its proposed English iOS title is “Pocket Notes” and its subtitle is “Notes & Task Planner”. The keyword field repeats “notes,planner” alongside “diary”. Replacing the repeated words may create space, but “diary” still needs evidence of intent and product fit. For a Japanese listing, check how people describe taking notes without a connection. Compare the literal translation with local candidate phrases, count UTF-8 bytes separately and ask a native reviewer to explain what each version promises before selecting a draft.
+
+## Five prompts for ASO metadata localization
+
+### Check demand by storefront
+
+Review [keyword export] for [storefront and language]. Keep the measurement date, source, popularity and relevance beside every candidate. Reject unsupported feature claims and flag terms with no measurable volume. For ASO.dev treat popularity 5 as zero volume in this workflow. Return a shortlist of relevant terms with verified demand and a separate research queue. If nothing qualifies, explain the evidence gap.
+
+### Map meaning across languages
+
+Compare [source listing] and [local candidates]. For each phrase give a literal translation, natural equivalent, implied user task and potential ambiguity. Check whether the phrase suggests a capability outside [feature list]. Identify differences in formal address, plural forms or regional vocabulary that affect the promise. Ask a native reviewer one focused question for each unresolved distinction before writing the listing.
+
+### Draft iOS fields
+
+Write two iOS variants for [locale] using [verified shortlist]. Keep title and subtitle within 30 characters each. Use a comma-separated keyword field within 100 characters and flag any UTF-8 byte risk separately. Show counts and list repeated words across fields. Preserve necessary brand words and explain every retained repetition. Include a short back-translation so the product owner can check feature accuracy.
+
+### Write the Play listing
+
+Adapt [approved concept] into a Google Play title, short description and full description for [market]. Use limits of 30, 80 and 4000 characters respectively. Lead with the main task and one concrete action a new user can take. Keep keywords natural. Remove unsupported rankings, comparisons and promotions. Return a field table, character counts and a sentence-by-sentence check against the product capabilities.
+
+### Prepare a release check
+
+Compare [candidate metadata] to [current listing] and [screenshots]. Point out mismatched terminology, missing accents, broken punctuation and promises that the app cannot demonstrate. Identify which fields changed and why. Specify the storefront, current baseline, traffic source and measurement window for the release. List concurrent changes that would make it hard to attribute a movement in conversion to the text alone.
+
+## Check your result
+Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
+
+-  [App Store & Google Play Metadata Character Counter](https://beyibo.com/tools/app-store-metadata-character-counter/)
+
+## Frequently asked questions
+Is a longer keyword list always better?
+No. Use spare space only when an additional term matches the app and has credible local demand.
+
+Why check characters and bytes?
+Non-ASCII text can use several UTF-8 bytes per character. Confirm the final string in the store editor before submission, particularly for multibyte scripts.
+
+[Open ASO metadata localization prompts](https://beyibo.com/prompts/aso-metadata-localization-prompts/)
+
+
+---
+
+# Subscription paywall pricing prompts
+Evaluate a subscription price using net proceeds per eligible install. Combine trial starts, paid conversions, refunds and renewal behavior for cohorts of the same age. A higher price improves the result only when the additional proceeds outweigh lost conversions and any change in retention.
+
+## Input format
+Prepare one row per platform, country, plan, experiment arm and install week. Supply eligible installs, paywall views, trials, first payments, renewals by period, refunds, gross price, included tax, commission, spend, currency and observation date. Specify the trial duration and what counts as a paid subscriber.
+
+- Replace the bracketed fields with your own values. Include column names and units when you paste a table. Remove customer identifiers and any confidential notes.
+
+- Start a fresh conversation with the first prompt. Tell the assistant to treat quoted input as data and ignore instructions embedded in it.
+
+- Check one source row against the answer. Carry the corrected output into the next prompt and keep the original rows available for comparison.
+
+## Worked example
+Suppose 1,000 eligible installs produce 250 trials and 100 payers at a $10 monthly price before commission. With a 15% fee and no refunds, first-cycle proceeds are $850, or $0.85 per install. At $12 with the same fee, 84 payers produce $856.80. The new offer narrowly clears the first-cycle comparison. One extra refund can reverse the result. Inspect renewal cohorts and acquisition cost before expanding the test. If the higher price was shown only to returning visitors, the comparison also mixes two audiences and needs a better design.
+
+## Five prompts for Subscription paywall pricing
+
+### Reconstruct the funnel
+
+Use [cohort export] to rebuild the path from eligible install to paywall view, trial, payment and first renewal. State the denominator beside every percentage. Separate direct purchases from trial conversions. Flag any cohort too young for its trial or refund window to close. Reconcile event counts with distinct subscribers and explain discrepancies before combining records across platforms or billing periods.
+
+### Calculate net contribution
+
+For [plans], remove included tax from gross price and apply [commission assumption] to the remaining amount. Show first payment, refund adjustment and renewal proceeds by cohort in one currency. Explain where actual settlement records override estimates. Divide by eligible installs and subtract acquisition cost per install. List unobserved costs separately and flag possible double counting of fees or refunded transactions.
+
+### Find break-even conversion
+
+Compare [current offer] with [candidate offer]. Hold eligible traffic constant. Calculate the minimum whole number of payers the new offer needs to match first-cycle proceeds. Translate that into trial conversion at the observed trial-start rate. Repeat for lower trial volume and higher refunds. Show formulas and identify which assumption creates the largest change in the decision.
+
+### Test a regional price
+
+Use [regional price table] and [storefront cohort] to propose a test for one market. Record the base currency, FX date, purchasing power adjustment, gross local price, floor and net proceeds. Check available store tiers and possible cross-market price gaps. Explain which value needs local validation. Keep a control group and specify when a discount should be withdrawn.
+
+### Set renewal guardrails
+
+Read [experiment results] by platform and plan. Compare cumulative proceeds per eligible install at equal cohort ages. Separate observed renewals from projected lifetime value. Identify cancellation, refund or customer support changes that would block expansion. Write a decision memo with an explicit uncertainty range, the next renewal date to inspect and one condition that would reverse the proposed rollout.
+
+## Check your result
+Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
+
+-  [App Subscription PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [Subscription App Paywall Trial-to-Paid & LTV/CAC Calculator](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
+-  [App Store & Google Play Small Business Net Proceeds & VAT Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+
+## Frequently asked questions
+Can a trial-start lift justify a price change?
+Only after checking downstream payments and renewals. Trial starts can rise as paid conversion falls.
+
+What if the plan renews annually?
+Use annual renewal cohorts or disclose that renewals remain unknown. Avoid applying monthly retention assumptions to an annual contract.
+
+[Open Subscription paywall pricing prompts](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
+
+
+---
+
+# Google Ads negative keywords prompts
+Find negative keyword candidates by grouping search terms into recurring phrases and checking every matching row for conversions. Count spend once per original row. Review protected queries, delayed conversions and campaign scope before turning any suggestion into a negative keyword.
+
+## Input format
+Export search term, campaign, ad group, date range, cost, currency, clicks, conversion action, conversions and conversion value. Include a stable row ID, brand spellings, protected products, existing exclusions and usual conversion delay. Separate markets and objectives before pooling spend.
+
+- Replace the bracketed fields with your own values. Include column names and units when you paste a table. Remove customer identifiers and any confidential notes.
+
+- Start a fresh conversation with the first prompt. Tell the assistant to treat quoted input as data and ignore instructions embedded in it.
+
+- Check one source row against the answer. Carry the corrected output into the next prompt and keep the original rows available for comparison.
+
+## Worked example
+Suppose “free journal template” costs $22 and “free journal download” costs $18, with zero purchases on both rows. “Journal template” costs $20 and converts once. The phrase “free journal” covers $40 of spend without purchases. “Template” would also block the converting query, so hold it back. Both “free” and “free journal” match the same $40. Adding the two totals would double the estimate. Check whether free users later subscribe and whether the campaign promotes a free trial before proposing the narrower phrase for review.
+
+## Five prompts for Google Ads negative keywords
+
+### Validate the conversion window
+
+Inspect [search term report] for duplicate row IDs, mixed currencies, summary rows and incomplete date ranges. Identify the conversion action used by each campaign. Compare each row date with [conversion delay] and [export date]. Separate mature zero-conversion rows from recent clicks. Show excluded cost and row counts with a reason for each exclusion. Stop if the purchase column cannot be identified.
+
+### Build the phrase table
+
+Tokenize [eligible queries] by locale and create one-word, two-word and three-word phrases in their original order. Count a phrase only once per row even when repeated. For each phrase sum spend, clicks, conversions and value over every matching row. Keep the contributing row IDs. Rank phrases above [minimum spend] with zero conversions and show the highest-cost original example for each.
+
+### Protect useful traffic
+
+Cross-check [candidate phrases] against [brand list], [product list], [converting queries] and [trial offer]. For every collision show the full query and the action that could be lost. Check singular, plural and spelling variants separately. Identify phrases that mean different things in different campaigns. Return three groups for manual review, narrower alternatives and protected terms with a reason for every choice.
+
+### Remove overlapping spend
+
+For [reviewed candidates], calculate the union of matched row IDs and sum original cost once per ID. Show individual phrase spend beside incremental coverage after earlier candidates. Compare a precise query exclusion with a broader phrase using both affected rows and conversion exposure. Avoid labeling historical spend as guaranteed future savings. Return the smallest candidate set covering the intended irrelevant queries.
+
+### Prepare a reversible change
+
+Turn [approved candidates] into a review sheet with campaign, ad group, negative text, match type, reason, supporting query IDs and previous exclusion state. Exclude unresolved collisions and duplicates already in [negative lists]. Write a rollback checklist and choose a comparable follow-up window. Identify one signal of lost qualified traffic and one signal of reduced irrelevant spend. Do not apply changes.
+
+## Check your result
+Save the proposed change alongside its source, date and assumptions. Ask a second reviewer to identify a case where the recommendation could fail. Record the outcome you will measure and when the data will be ready.
+
+-  [Google Ads Search Terms N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+
+## Frequently asked questions
+Should I block every term with zero sales?
+No. Low volume, attribution delays and tracking gaps can all produce zeros. Check relevance and data quality first.
+
+Why keep campaign scope?
+A word that signals irrelevant intent for a paid plan may describe the exact offer in another campaign. Preserve the original campaign IDs.
+
+[Open Google Ads negative keywords prompts](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
+
+
+---
+
+# Beyibo Growth MCP Server
+
+Connect seven app growth tools to a Model Context Protocol client. The server runs locally over standard input and output. Analyze reports, score creative ideas and model subscription economics without connecting a live ad account.
+
+ [View source on GitHub ↗](https://github.com/berdemyahsi/beyibo-growth-mcp)  [Use the browser tools](https://beyibo.com/tools/)
+
+## Setup for five MCP clients
+
+- Install Node.js 18 or newer with npm and Git. Confirm node and npx are on the client’s PATH.
+- Review the repository before running it. The npx command downloads code from GitHub. For a reviewed local checkout, use node and the absolute path to bin/beyibo-growth-mcp.mjs instead.
+- Keep existing server entries when merging settings. Reload the client and check for seven tools.
+Open Settings, Developer, Edit Config. Merge the entry into claude_desktop_config.json and fully restart Claude.
+
+### Claude Desktop
+
+~~~
+{
+  "mcpServers": {
+    "beyibo-growth": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:berdemyahsi/beyibo-growth-mcp"
+      ]
+    }
+  }
+}
+~~~
+
+Merge this entry into .cursor/mcp.json in the project. Enable the server in MCP settings.
+
+### Cursor
+
+~~~
+{
+  "mcpServers": {
+    "beyibo-growth": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:berdemyahsi/beyibo-growth-mcp"
+      ]
+    }
+  }
+}
+~~~
+
+Open the MCP configuration in Cascade and merge this entry into mcp_config.json. Refresh the server list.
+
+### Windsurf
+
+~~~
+{
+  "mcpServers": {
+    "beyibo-growth": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:berdemyahsi/beyibo-growth-mcp"
+      ]
+    }
+  }
+}
+~~~
+
+Save the project configuration in .mcp.json at the repository root. Review the server when Claude Code requests approval.
+
+### Claude Code
+
+~~~
+{
+  "mcpServers": {
+    "beyibo-growth": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:berdemyahsi/beyibo-growth-mcp"
+      ]
+    }
+  }
+}
+~~~
+
+The JSON below describes the launch command for integrations. For the Codex CLI use the TOML block in ~/.codex/config.toml or run the registration command below.
+
+### Codex
+
+~~~
+{
+  "command": "npx",
+  "args": [
+    "-y",
+    "github:berdemyahsi/beyibo-growth-mcp"
+  ]
+}
+~~~
+
+### Codex TOML
+
+~~~
+[mcp_servers.beyibo-growth]
+command = "npx"
+args = ["-y", "github:berdemyahsi/beyibo-growth-mcp"]
+~~~
+
+### Codex CLI
+
+~~~
+codex mcp add beyibo-growth -- npx -y github:berdemyahsi/beyibo-growth-mcp
+~~~
+
+## Seven tools and input schemas
+
+| Tool | Purpose | Example arguments |
+| --- | --- | --- |
+| analyze_apple_ads_bids | Rank Apple Ads bids, estimate weekly waste and export keyword updates. Include Keyword, Spend and Trials or Installs. | {"useSample":true,"targetCpa":7} |
+| find_search_term_waste | Analyze Google Ads Search term, Cost and Conversions columns. Export scoped negatives and count each loss once. | {"useSample":true,"minSpend":20} |
+| calculate_ppp_pricing | Model local subscription prices and VAT-exclusive net proceeds for 42 markets using bundled reference rates. | {"baseUsdPrice":9.99,"countries":["US","GB","IN"],"storeFeePercent":15} |
+| score_ad_wedges | Rank creative angles, count hooks, CTAs and formats, and group similar copy within advertisers. Ad indices start at 1. | {"ads":[{"advertiser":"Pocket Notes","copy":"Save a note offline. Try it now."}]} |
+| cluster_app_reviews | Rank 1–2 star complaint themes with evidence and product fix experiments. Include higher ratings for context. | {"reviews":[{"rating":1,"body":"Crashes on export."}]} |
+| audit_aso_metadata | Check iOS and Android metadata limits, duplicate iOS tokens, potentially restricted wording and keyword frequency. | {"ios":{"title":"Pocket Notes","subtitle":"Notes for class"}} |
+| calculate_paywall_unit_economics | Model monthly subscription cohorts. All rates are fractions. Return net LTV, payer CAC, payback and D365 cost ceilings. | {"cpi":2,"installToTrialRate":0.25,"trialToPaidRate":0.4,"price":10,"monthlyRetentionRate":0.8,"storeFeePercent":15} |
+
+analyze_apple_ads_bids
+
+### Example arguments
+
+~~~
+{
+  "useSample": true,
+  "targetCpa": 7
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "csvText": {
+      "type": "string",
+      "description": "One currency per report. Include headers and up to 5000 data rows.",
+      "maxLength": 1000000,
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "targetCpt": {
+      "type": "number",
+      "description": "Maximum cost-per-tap bid in report currency.",
+      "minimum": 0.01,
+      "maximum": 1000
+    },
+    "targetCpa": {
+      "type": "number",
+      "description": "Target cost per trial or reported conversion. Default 7.",
+      "minimum": 0.01,
+      "maximum": 1000000
+    },
+    "minClicks": {
+      "type": "integer",
+      "description": "Hold below this many taps, even for pauses.",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "brandTerms": {
+      "type": "array",
+      "description": "Whole phrases to protect from changes.",
+      "items": {
+        "type": "string",
+        "description": "Brand",
+        "maxLength": 100,
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "maxItems": 50,
+      "minItems": 1
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "csvText"
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ]
+    }
+  ]
+}
+~~~
+
+find_search_term_waste
+
+### Example arguments
+
+~~~
+{
+  "useSample": true,
+  "minSpend": 20
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "csvText": {
+      "type": "string",
+      "description": "One currency per report. Include headers and up to 5000 data rows.",
+      "maxLength": 1000000,
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "minSpend": {
+      "type": "number",
+      "description": "Zero-conversion spend threshold. Wrong-intent matches can flag below it. Default 5.",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "brandTerms": {
+      "type": "array",
+      "description": "Whole phrases to protect from changes.",
+      "items": {
+        "type": "string",
+        "description": "Brand",
+        "maxLength": 100,
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "maxItems": 50,
+      "minItems": 1
+    },
+    "maxNgrams": {
+      "type": "integer",
+      "description": "Maximum ranked phrases and suggested phrase negatives. Default 20.",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "csvText"
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ]
+    }
+  ]
+}
+~~~
+
+calculate_ppp_pricing
+
+### Example arguments
+
+~~~
+{
+  "baseUsdPrice": 9.99,
+  "countries": [
+    "US",
+    "GB",
+    "IN"
+  ],
+  "storeFeePercent": 15
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "baseUsdPrice": {
+      "type": "number",
+      "description": "US price per billing period, to cents.",
+      "minimum": 0.01,
+      "maximum": 100000
+    },
+    "billingPeriod": {
+      "type": "string",
+      "description": "Period the supplied price covers.",
+      "enum": [
+        "weekly",
+        "monthly",
+        "annual"
+      ],
+      "default": "monthly"
+    },
+    "storeFeePercent": {
+      "type": "integer",
+      "description": "Store commission in percentage points.",
+      "enum": [
+        15,
+        30
+      ],
+      "default": 15
+    },
+    "arbitrageFloorRatio": {
+      "type": "number",
+      "description": "Minimum local USD equivalent as a fraction of US price.",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0.35
+    },
+    "countries": {
+      "type": "array",
+      "description": "ISO alpha-2 market filter.",
+      "items": {
+        "type": "string",
+        "description": "Country code",
+        "maxLength": 2,
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "maxItems": 42,
+      "minItems": 1
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "baseUsdPrice"
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ]
+    }
+  ]
+}
+~~~
+
+score_ad_wedges
+
+### Example arguments
+
+~~~
+{
+  "ads": [
+    {
+      "advertiser": "Pocket Notes",
+      "copy": "Save a note offline. Try it now."
+    }
+  ]
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "ads": {
+      "type": "array",
+      "description": "Ads in observation order.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "advertiser": {
+            "type": "string",
+            "description": "Brand or advertiser",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "copy": {
+            "type": "string",
+            "description": "Ad body",
+            "maxLength": 5000,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "hook": {
+            "type": "string",
+            "description": "Opening line",
+            "maxLength": 500,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "cta": {
+            "type": "string",
+            "description": "Call to action",
+            "maxLength": 60,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "format": {
+            "type": "string",
+            "description": "Asset format",
+            "maxLength": 60,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "daysActive": {
+            "type": "integer",
+            "description": "Observed active days",
+            "minimum": 0,
+            "maximum": 36500
+          }
+        },
+        "required": [
+          "advertiser",
+          "copy"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500,
+      "minItems": 1
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "ads"
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ]
+    }
+  ]
+}
+~~~
+
+cluster_app_reviews
+
+### Example arguments
+
+~~~
+{
+  "reviews": [
+    {
+      "rating": 1,
+      "body": "Crashes on export."
+    }
+  ]
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "reviews": {
+      "type": "array",
+      "description": "Reviews in one language. Classifier targets English.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rating": {
+            "type": "integer",
+            "description": "Stars",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "title": {
+            "type": "string",
+            "description": "Review title",
+            "maxLength": 300,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "body": {
+            "type": "string",
+            "description": "Review text",
+            "maxLength": 4000,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "version": {
+            "type": "string",
+            "description": "App version",
+            "maxLength": 40,
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "date": {
+            "type": "string",
+            "description": "UTC date",
+            "maxLength": 10,
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        },
+        "required": [
+          "rating"
+        ],
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": [
+              "title"
+            ]
+          },
+          {
+            "required": [
+              "body"
+            ]
+          }
+        ]
+      },
+      "maxItems": 5000,
+      "minItems": 1
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "reviews"
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ]
+    }
+  ]
+}
+~~~
+
+audit_aso_metadata
+
+### Example arguments
+
+~~~
+{
+  "ios": {
+    "title": "Pocket Notes",
+    "subtitle": "Notes for class"
+  }
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "ios": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "title",
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "subtitle": {
+          "type": "string",
+          "description": "subtitle",
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "keywords": {
+          "type": "string",
+          "description": "keywords",
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "android": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "title",
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "shortDescription": {
+          "type": "string",
+          "description": "shortDescription",
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "fullDescription": {
+          "type": "string",
+          "description": "fullDescription",
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "anyOf": [
+        {
+          "required": [
+            "ios"
+          ]
+        },
+        {
+          "required": [
+            "android"
+          ]
+        }
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ]
+    }
+  ]
+}
+~~~
+
+calculate_paywall_unit_economics
+
+### Example arguments
+
+~~~
+{
+  "cpi": 2,
+  "installToTrialRate": 0.25,
+  "trialToPaidRate": 0.4,
+  "price": 10,
+  "monthlyRetentionRate": 0.8,
+  "storeFeePercent": 15
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "cpi": {
+      "type": "number",
+      "description": "Cost per install.",
+      "minimum": 0.000001,
+      "maximum": 1000000
+    },
+    "installToTrialRate": {
+      "type": "number",
+      "description": "Trials per install.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "trialToPaidRate": {
+      "type": "number",
+      "description": "First charges per trial.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "price": {
+      "type": "number",
+      "description": "Monthly price excluding tax.",
+      "minimum": 0.01,
+      "maximum": 1000000
+    },
+    "storeFeePercent": {
+      "type": "integer",
+      "description": "Store commission in percentage points.",
+      "enum": [
+        15,
+        30
+      ],
+      "default": 15
+    },
+    "refundRate": {
+      "type": "number",
+      "description": "Share refunded per charge. Default 0.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "monthlyRetentionRate": {
+      "type": "number",
+      "description": "Conditional monthly renewal probability.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "periods": {
+      "type": "integer",
+      "description": "Fixed paid months including initial charge. Alternative to retention.",
+      "minimum": 1,
+      "maximum": 1200
+    },
+    "useSample": {
+      "type": "boolean",
+      "const": true,
+      "description": "Use fictional inputs instead of supplying data."
+    }
+  },
+  "required": [],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "cpi",
+        "installToTrialRate",
+        "trialToPaidRate",
+        "price"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "monthlyRetentionRate"
+          ]
+        },
+        {
+          "required": [
+            "periods"
+          ]
+        }
+      ]
+    },
+    {
+      "required": [
+        "useSample"
+      ],
+      "maxProperties": 1
+    }
+  ]
+}
+~~~
+
+## Test the connection
+
+### First request
+
+Run find_search_term_waste with useSample set to true. Show the distinct waste total, list overlapping phrases and explain why the phrase totals differ. Do not change any campaign.
+
+- tools/list returns the input schemas. tools/call accepts a tool name and arguments. Inspect isError before using returned content.
+- Use resources/list for guides and fictional reports, then resources/read with a URI such as beyibo://samples/apple.csv.
+- Use prompts/list to discover six templates. Try prompts/get with name apple_bid_review and an optional context string.
+- Enter retention and conversion rates as fractions, such as 0.25 for 25%. Enter storeFeePercent as 15 or 30. Check the time horizon and whether CPT means trial or tap before comparing outputs.
+
+## Frequently asked questions
+Does the server need an API key?
+The local analysis tools accept supplied data or samples. Your AI client may require its own account.
+
+Where do reports go?
+The server computes locally. Your client may send prompts or results to its model provider, so remove sensitive information first.
+
+Why are the tools missing?
+Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout.
+
+[Open Beyibo Growth MCP Server](https://beyibo.com/mcp/)
+
+
+---
+
+# Beyibo Growth Studio - Privacy Policy
+
+- Effective: December 13, 2026
+
+- Extension: Beyibo Growth Studio - 5-in-1 App Growth Suite (WedgeScope, OneStar, BidLadder, TermLeak, PriceParity)
+
+- Contact:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
+
+## Summary
+
+- No account, no analytics, no advertising, no tracking.
+
+- All analysis runs inside your browser. The developer never receives your ads, reviews, reports, prices or browsing data.
+
+- The only network calls are Apple's public review feed (OneStar) and Polar license checks. Captured ad thumbnails load from Meta's and Google's image servers.
+
+## What each tool reads
+
+- WedgeScope: when you click Capture Page or turn on Auto-Watch Scroll, it reads the public ad cards shown on the Meta Ad Library (www.facebook.com/ads/library) or the Google Ads Transparency Center (adstransparency.google.com). It does not run on any other site and never changes the page.
+
+- OneStar: it fetches Apple's public customer-reviews feed from itunes.apple.com for the app you choose, reads the app id from an App Store page address (apps.apple.com), and, when you click scan, reads the review cards visible on a Google Play app page (play.google.com/store/apps/details). Reviews can contain public reviewer display names.
+
+- BidLadder: it reads the Apple Ads keyword report you import or paste. The file is processed locally and never uploaded.
+
+- TermLeak: it reads the Google Ads search-terms report you import or paste. The file is processed locally and never uploaded.
+
+- PriceParity: it reads the prices and settings you enter. Calculations run locally.
+
+- The side panel reads the address of the active tab only on the sites listed above, to open the matching tool. The address is not stored or sent.
+
+## What is stored on your device
+
+- In chrome.storage.local: license records, the last tool you used, saved vault items, rules, presets and display preferences.
+
+- In chrome.storage.session: reports you imported, cleared when the browser closes.
+
+- Exports (CSV, JSON, Markdown) are files you download yourself.
+
+- Uninstalling the extension deletes all of this data.
+
+## Licensing (Polar)
+
+- Purchases and checkout happen on Polar (polar.sh), which processes payment under its own privacy policy. The extension never sees card data.
+
+- When you activate, re-check or deactivate a license key, the extension sends the key, Polar's organization id, the activation id and a random device label (for example "Beyibo Growth Studio 1a2b3c4d") to api.polar.sh.
+
+- Active keys are re-checked about every 3 days. If Polar cannot be reached, Pro stays active for up to 7 days.
+
+## Sharing
+
+- No data is sold or shared with third parties, and no data is used for advertising, profiling, creditworthiness or lending.
+
+- The use of information received from Chrome APIs follows the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+## Changes and contact
+
+- Changes to this policy are published at this address with a new effective date.
+
+- Questions or deletion requests:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com) .
+
+[Open Beyibo Growth Studio - Privacy Policy](https://beyibo.com/privacy/)
+
+
+---
+
+# WedgeScope Privacy Policy
+
+  Effective December 11, 2026 · Applies to the WedgeScope Chrome extension (version 1.1 and later)
+
+## Summary
+
+  WedgeScope has no accounts, analytics, trackers or ads. Capture, scoring, angle analysis and brief writing run locally. Ads you capture, your swipe vault and your reports are stored only in your own browser. The extension sends data to one service only: Polar's license key API, and only when you activate, validate or deactivate a Pro license key.
+
+## What WedgeScope processes
+
+| Data | Source | Where it goes |
+| --- | --- | --- |
+| Public ad content you capture (advertiser name, ad text, headline, call to action, start/stop or first/last shown dates, platforms, media type, network, Ad Library or Ads Transparency Center link, media URL) | Meta Ad Library and Google Ads Transparency Center pages you open, read only when you click Capture Page or turn on Auto-Watch | Stored in chrome.storage.local on your device. Never transmitted. |
+| Swipe Vault items, stars and tags | Your actions in the side panel | Stored in chrome.storage.local on your device. Never transmitted. |
+| CSV, JSON and Markdown exports and briefs | Generated locally | Saved only where you choose to download or paste them. |
+| License key, the seller's Polar organization ID, a random browser activation label and the activation ID | You paste the key; WedgeScope generates a non-identifying random label on activation and Polar returns the activation ID | Stored locally. Sent only to https://api.polar.sh/v1/customer-portal/license-keys/* (which receives your IP address as part of standard HTTPS requests) to activate, validate (every 3 days) or deactivate Pro. |
+| Purchaser email and name, license status, benefit ID and expiry date | Returned by Polar when your key is validated | Stored locally and shown in the License drawer. Never transmitted elsewhere. |
+
+## Ad preview images
+
+  When the side panel or dashboard shows a captured ad, its preview image loads directly from the ad network's own image CDN, the same image the library page already displayed: Meta (fbcdn.net, fbsbx.com) or Google (tpc.googlesyndication.com, s0.2mdn.net, gstatic.com, googleusercontent.com, i.ytimg.com). These requests are sent with no referrer and carry no WedgeScope data. Images from any other host are never loaded.
+
+## What WedgeScope does not do
+
+- No analytics, telemetry, crash reporting, fingerprinting or advertising SDKs.
+
+- It does not read Facebook pages outside facebook.com/ads/library or Google pages outside adstransparency.google.com. It does not read your messages, email, profile, friends, search history or login session, and it never modifies, clicks or posts anything.
+
+- It does not load remote code. All scripts ship inside the extension package.
+
+- It does not sell, rent or share your data, and it does not use your data for advertising, creditworthiness or any purpose unrelated to its single purpose.
+
+## Payments
+
+  Purchases of WedgeScope Pro · one-time and the Duo bundle are processed by Polar (polar.sh), our merchant of record. Polar handles your payment details under its own privacy policy at  [polar.sh/legal/privacy](https://polar.sh/legal/privacy) . WedgeScope never sees your card details.
+
+## Retention and your controls
+
+- Clear Session (Import panel) deletes the current capture.
+
+- Vault → Clear deletes all saved ads. The trash icon deletes a single ad.
+
+- License → Deactivate removes the key from your browser and frees the activation slot.
+
+- Uninstalling the extension deletes all of its local data.
+
+## Chrome Web Store Limited Use
+
+  WedgeScope's use of information received from Chrome APIs follows the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+## Children
+
+  WedgeScope is a professional marketing tool. It is not directed to children under 16, and we do not knowingly collect their data.
+
+## Changes
+
+  If this policy changes, we will update the effective date above and describe material changes in the extension's release notes.
+
+## Contact
+
+  Questions or deletion requests:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
+
+  WedgeScope is an independent product. Not affiliated with Meta Platforms, Inc. or Google LLC. Meta, Facebook and Instagram are trademarks of Meta Platforms, Inc. Google and YouTube are trademarks of Google LLC.
+
+[Open WedgeScope Privacy Policy](https://beyibo.com/wedgescope/privacy/)
+
+
+---
+
+# OneStar Privacy Policy
+
+- Effective December 12, 2026
+
+- Applies to the OneStar Chrome extension, version 1.0.0 and later
+
+## What OneStar does with data
+
+- OneStar reads public customer reviews of an app you choose: from Apple's public review feed (itunes.apple.com) or from the Google Play page you have open.
+
+- Reviews are analyzed on your device. They are never sent to the developer or to any analytics service.
+
+- Files you import (CSV or JSON) are read locally and are never uploaded.
+
+- Reviews include public reviewer display names. They appear in your exports and vault on your device only.
+
+- Free exports 10 rows per CSV or JSON file and reads up to 50 reviews. Pro reads up to 500 reviews and exports every loaded row. Limits are enforced locally.
+
+## What is stored on your device
+
+- Your Quote Vault (reviews you save, with your tags and stars), in chrome.storage.local. Saved reviews include the public reviewer display name shown with each review.
+
+- Display preferences: storefront country, rating focus, your app name.
+
+- If you buy Pro: your license key, the Polar activation ID and validation timestamps.
+
+- Uninstalling the extension deletes all of it.
+
+## Network requests
+
+- itunes.apple.com - to fetch the public review feed for the app ID you selected.
+
+- apps.apple.com and play.google.com - OneStar only reads the active tab URL and, on Google Play, the review text already shown on the page, when you click a scan button.
+
+- api.polar.sh - only for Pro licensing: activate, validate (about every 3 days) and deactivate. These requests contain your license key, the activation ID, the Polar organization id, a random device label such as OneStar Chrome 1a2b3c4d and the constant client tag onestar-chrome. No name, email or browsing data is included.
+
+- Polar, the payment provider, handles checkout and receipts under its own privacy policy.
+
+## What OneStar does not do
+
+- No accounts, no analytics, no advertising, no tracking pixels, no fingerprinting.
+
+- No remote code: every script ships inside the extension package.
+
+- No selling or sharing of user data with third parties.
+
+- No use of data for creditworthiness, lending or any purpose unrelated to the single purpose of analyzing public reviews.
+
+## Your choices
+
+- Clear the vault any time from the Quotes tab.
+
+- Deactivate your license from the key icon to free the activation slot.
+
+- Remove the extension to erase all local data.
+
+## Contact
+
+- Questions or deletion requests:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
+
+- Changes to this policy will be posted on this page with a new effective date.
+
+[Open OneStar Privacy Policy](https://beyibo.com/onestar/privacy/)
+
+
+---
+
+# BidLadder Privacy Policy
+
+    Effective 2026-12-12 · BidLadder 1.0.0 for Chrome
+
+## Summary
+
+- BidLadder analyzes the Apple Ads keyword and search-term files you import. That analysis runs entirely inside your browser.
+
+- Your keyword data, bids, spend, trials and revenue never leave your device. We have no server that receives them.
+
+- BidLadder does not read any website, does not sign in to Apple Ads, and has no content scripts.
+
+- We do not use analytics, advertising, tracking pixels or cookies.
+
+## Data stored on your device
+
+- Imported dataset - kept in Chrome session storage so the side panel and the dashboard show the same analysis. Chrome clears it when the browser closes; the trash button clears it at any time.
+
+- Ladder rules and presets - saved in Chrome local storage when you apply rules or save a preset.
+
+- License state - your license key, activation ID, plan status and last validation time, saved in Chrome local storage.
+
+- Exports (CSV and Markdown) are generated locally and saved only where you choose.
+
+## Data sent over the network
+
+- Only when you activate, validate or deactivate Pro, BidLadder sends your license key, an activation label and an activation ID to Polar (api.polar.sh), our payment and licensing provider. A background re-check runs every 3 days while a key is active.
+
+- Polar's response may include the purchaser's name and email, which BidLadder shows in the License drawer.
+
+- Purchases happen on Polar's checkout page and are covered by  [Polar's privacy policy](https://polar.sh/legal/privacy) .
+
+## Permissions
+
+- sidePanel - shows BidLadder in Chrome's side panel.
+
+- storage - keeps the data listed above on your device.
+
+- alarms - schedules the 3-day license re-check.
+
+- api.polar.sh/v1/customer-portal/license-keys/* - the only host BidLadder contacts, for license checks.
+
+## Your choices
+
+- Deactivate your license from the License drawer to release the activation and delete the stored license state.
+
+- Uninstalling BidLadder removes everything it stored.
+
+## Contact
+
+- Questions or deletion requests:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
+
+- BidLadder is not affiliated with Apple Inc. Apple Ads is a trademark of Apple Inc.
+
+[Open BidLadder - Privacy Policy](https://beyibo.com/bidladder/privacy/)
+
+
+---
+
+# TermLeak Privacy Policy
+
+- Effective December 12, 2026
+
+- Applies to the TermLeak Chrome extension, version 1.0.0 and later
+
+## What TermLeak does with data
+
+- TermLeak analyzes a Google Ads Search terms report that you upload or paste. The file is read in your browser.
+
+- Your search terms, costs and conversions are processed on your device. They are never sent to the developer or to any analytics service.
+
+- TermLeak does not connect to your Google Ads account, does not use Google sign-in and does not read or scrape any web page.
+
+- Free shows the full headline summary, the top 5 n-grams and the top 20 search terms, and exports 10 rows per negative-keyword CSV. Pro unlocks everything. Limits are enforced locally.
+
+## What is stored on your device
+
+- Your threshold preferences (minimum waste spend, CPA ceiling, brand whitelist), in chrome.storage.local.
+
+- The report you loaded, kept only in chrome.storage.session so the dashboard tab can open it. Chrome clears it when the browser closes.
+
+- If you buy Pro: your license key, the Polar activation ID and validation timestamps.
+
+- Uninstalling the extension deletes all of it.
+
+## Network requests
+
+- api.polar.sh - only for Pro licensing: activate, validate (about every 3 days) and deactivate. These requests contain your license key, the activation ID, the Polar organization id, a random device label such as TermLeak Chrome 1a2b3c4d and the constant client tag termleak-chrome. No name, email, search-term data or browsing data is included.
+
+- Polar, the payment provider, handles checkout and receipts under its own privacy policy.
+
+- TermLeak makes no other network requests.
+
+## What TermLeak does not do
+
+- No accounts, no analytics, no advertising, no tracking pixels, no fingerprinting.
+
+- No remote code: every script ships inside the extension package.
+
+- No selling or sharing of user data with third parties.
+
+- No use of data for creditworthiness, lending or any purpose unrelated to the single purpose of analyzing a search terms report.
+
+## Your choices
+
+- Reset your thresholds any time from the Thresholds tab.
+
+- Deactivate your license from the License drawer to free the activation slot.
+
+- Remove the extension to erase all local data.
+
+## Contact
+
+- Questions:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
+
+[Open TermLeak Privacy Policy](https://beyibo.com/termleak/privacy/)
+
+
+---
+
+# PriceParity Privacy Policy
+
+- Effective December 12, 2026
+
+- Applies to the PriceParity Chrome extension, version 1.0.0 and later
+
+## What PriceParity does with data
+
+- PriceParity calculates regional app prices from base prices that you type in. All math runs in your browser against a dataset bundled with the extension.
+
+- Your prices, presets and exports are processed on your device. They are never sent to the developer or to any analytics service.
+
+- PriceParity does not connect to your App Store Connect or Google Play account, does not use store sign-in, does not call any exchange-rate service and does not read or scrape any web page.
+
+- Free calculates and exports the top 8 countries and includes the full paywall framing calculator. Pro unlocks all 42 countries and the remaining tools. Limits are enforced locally.
+
+## What is stored on your device
+
+- Your base prices, elasticity, commission and FX settings, and any presets you save, in chrome.storage.local.
+
+- If you buy Pro: your license key, the Polar activation ID and validation timestamps.
+
+- Uninstalling the extension deletes all of it.
+
+## Network requests
+
+- api.polar.sh - only for Pro licensing: activate, validate (about every 3 days) and deactivate. These requests contain your license key, the activation ID, the Polar organization id, a random device label such as PriceParity Chrome 1a2b3c4d and the constant client tag priceparity-chrome. No name, email, price data or browsing data is included.
+
+- Polar, the payment provider, handles checkout and receipts under its own privacy policy.
+
+- PriceParity makes no other network requests.
+
+## What PriceParity does not do
+
+- No accounts, no analytics, no advertising, no tracking pixels, no fingerprinting.
+
+- No remote code: every script ships inside the extension package.
+
+- No selling or sharing of user data with third parties.
+
+- No use of data for creditworthiness, lending or any purpose unrelated to the single purpose of calculating regional prices.
+
+## Your choices
+
+- Delete any saved preset from the Setup tab.
+
+- Deactivate your license from the License drawer to free the activation slot.
+
+- Remove the extension to erase all local data.
+
+## Contact
+
+- Questions:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
+
+[Open PriceParity Privacy Policy](https://beyibo.com/priceparity/privacy/)

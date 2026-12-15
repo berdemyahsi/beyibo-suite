@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyibo Growth MCP Server | Beyibo</title>
+<meta name="description" content="Connect seven local app growth tools to Claude Desktop, Cursor, Windsurf, Claude Code or Codex. Copy client settings, JSON schemas and sample inputs.">
+<link rel="canonical" href="https://beyibo.com/mcp/">
+<link rel="alternate" type="text/markdown" href="/mcp/index.md">
+<meta property="og:title" content="Beyibo Growth MCP Server | Beyibo"><meta property="og:type" content="website">
+<meta property="og:description" content="Connect seven local app growth tools to Claude Desktop, Cursor, Windsurf, Claude Code or Codex. Copy client settings, JSON schemas and sample inputs."><meta property="og:url" content="https://beyibo.com/mcp/">
+<meta property="og:image" content="https://beyibo.com/assets/shot-bidladder.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/studio-icon.png"><link rel="preload" as="font" href="/assets/plus-jakarta.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Beyibo Growth MCP Server","operatingSystem":"Windows, macOS, Linux","applicationCategory":"DeveloperApplication","downloadUrl":"https://github.com/berdemyahsi/beyibo-growth-mcp","url":"https://beyibo.com/mcp/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://beyibo.com/"},{"@type":"ListItem","position":2,"name":"Beyibo Growth MCP Server","item":"https://beyibo.com/mcp/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the server need an API key?","acceptedAnswer":{"@type":"Answer","text":"The local analysis tools accept supplied data or samples. Your AI client may require its own account."}},{"@type":"Question","name":"Where do reports go?","acceptedAnswer":{"@type":"Answer","text":"The server computes locally. Your client may send prompts or results to its model provider, so remove sensitive information first."}},{"@type":"Question","name":"Why are the tools missing?","acceptedAnswer":{"@type":"Answer","text":"Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout."}}]}</script>
+<script type="module" src="/assets/site.js"></script></head>
+<body><header><div class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/tools/" class="">Tools</a><a href="/prompts/" class="">Prompts</a><a href="/mcp/" class="wide">MCP</a><a href="/#pricing" class="">Pricing</a></nav></div></header><main class="wrap ">
+<nav class="crumb"><a href="/" class="">Home</a> / Beyibo Growth MCP Server</nav>
+<h1>Beyibo Growth MCP Server</h1>
+<div class="answer-box">Connect seven app growth tools to a Model Context Protocol client. The server runs locally over standard input and output. Analyze reports, score creative ideas and model subscription economics without connecting a live ad account.</div>
+<div class="actions"><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="primary">View source on GitHub ↗</a><a href="/tools/" class="">Use the browser tools</a></div>
+<section><h2>Setup for five MCP clients</h2><ol><li>Install Node.js 18 or newer with npm and Git. Confirm node and npx are on the client’s PATH.</li><li>Review the repository before running it. The npx command downloads code from GitHub. For a reviewed local checkout, use node and the absolute path to bin/beyibo-growth-mcp.mjs instead.</li><li>Keep existing server entries when merging settings. Reload the client and check for seven tools.</li></ol>
+<div class="instruction">Open Settings, Developer, Edit Config. Merge the entry into claude_desktop_config.json and fully restart Claude.</div><article class="copy"><div class="row"><h3>Claude Desktop</h3><button type="button" data-copy="client-0">Copy</button></div><pre id="client-0">{
+  &quot;mcpServers&quot;: {
+    &quot;beyibo-growth&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
+      ]
+    }
+  }
+}</pre></article><div class="instruction">Merge this entry into .cursor/mcp.json in the project. Enable the server in MCP settings.</div><article class="copy"><div class="row"><h3>Cursor</h3><button type="button" data-copy="client-1">Copy</button></div><pre id="client-1">{
+  &quot;mcpServers&quot;: {
+    &quot;beyibo-growth&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
+      ]
+    }
+  }
+}</pre></article><div class="instruction">Open the MCP configuration in Cascade and merge this entry into mcp_config.json. Refresh the server list.</div><article class="copy"><div class="row"><h3>Windsurf</h3><button type="button" data-copy="client-2">Copy</button></div><pre id="client-2">{
+  &quot;mcpServers&quot;: {
+    &quot;beyibo-growth&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
+      ]
+    }
+  }
+}</pre></article><div class="instruction">Save the project configuration in .mcp.json at the repository root. Review the server when Claude Code requests approval.</div><article class="copy"><div class="row"><h3>Claude Code</h3><button type="button" data-copy="client-3">Copy</button></div><pre id="client-3">{
+  &quot;mcpServers&quot;: {
+    &quot;beyibo-growth&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
+      ]
+    }
+  }
+}</pre></article><div class="instruction">The JSON below describes the launch command for integrations. For the Codex CLI use the TOML block in ~/.codex/config.toml or run the registration command below.</div><article class="copy"><div class="row"><h3>Codex</h3><button type="button" data-copy="client-4">Copy</button></div><pre id="client-4">{
+  &quot;command&quot;: &quot;npx&quot;,
+  &quot;args&quot;: [
+    &quot;-y&quot;,
+    &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
+  ]
+}</pre></article>
+<article class="copy"><div class="row"><h3>Codex TOML</h3><button type="button" data-copy="codex-toml">Copy</button></div><pre id="codex-toml">[mcp_servers.beyibo-growth]
+command = &quot;npx&quot;
+args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre></article>
+<article class="copy"><div class="row"><h3>Codex CLI</h3><button type="button" data-copy="codex-cli">Copy</button></div><pre id="codex-cli">codex mcp add beyibo-growth -- npx -y github:berdemyahsi/beyibo-growth-mcp</pre></article>
+</section><section><h2>Seven tools and input schemas</h2>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Tool</th><th>Purpose</th><th>Example arguments</th></tr></thead><tbody><tr><td>analyze_apple_ads_bids</td><td>Rank Apple Ads bids, estimate weekly waste and export keyword updates. Include Keyword, Spend and Trials or Installs.</td><td>{&quot;useSample&quot;:true,&quot;targetCpa&quot;:7}</td></tr><tr><td>find_search_term_waste</td><td>Analyze Google Ads Search term, Cost and Conversions columns. Export scoped negatives and count each loss once.</td><td>{&quot;useSample&quot;:true,&quot;minSpend&quot;:20}</td></tr><tr><td>calculate_ppp_pricing</td><td>Model local subscription prices and VAT-exclusive net proceeds for 42 markets using bundled reference rates.</td><td>{&quot;baseUsdPrice&quot;:9.99,&quot;countries&quot;:[&quot;US&quot;,&quot;GB&quot;,&quot;IN&quot;],&quot;storeFeePercent&quot;:15}</td></tr><tr><td>score_ad_wedges</td><td>Rank creative angles, count hooks, CTAs and formats, and group similar copy within advertisers. Ad indices start at 1.</td><td>{&quot;ads&quot;:[{&quot;advertiser&quot;:&quot;Pocket Notes&quot;,&quot;copy&quot;:&quot;Save a note offline. Try it now.&quot;}]}</td></tr><tr><td>cluster_app_reviews</td><td>Rank 1–2 star complaint themes with evidence and product fix experiments. Include higher ratings for context.</td><td>{&quot;reviews&quot;:[{&quot;rating&quot;:1,&quot;body&quot;:&quot;Crashes on export.&quot;}]}</td></tr><tr><td>audit_aso_metadata</td><td>Check iOS and Android metadata limits, duplicate iOS tokens, potentially restricted wording and keyword frequency.</td><td>{&quot;ios&quot;:{&quot;title&quot;:&quot;Pocket Notes&quot;,&quot;subtitle&quot;:&quot;Notes for class&quot;}}</td></tr><tr><td>calculate_paywall_unit_economics</td><td>Model monthly subscription cohorts. All rates are fractions. Return net LTV, payer CAC, payback and D365 cost ceilings.</td><td>{&quot;cpi&quot;:2,&quot;installToTrialRate&quot;:0.25,&quot;trialToPaidRate&quot;:0.4,&quot;price&quot;:10,&quot;monthlyRetentionRate&quot;:0.8,&quot;storeFeePercent&quot;:15}</td></tr></tbody></table></div>
+<details><summary>analyze_apple_ads_bids</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-0">Copy</button></div><pre id="args-0">{
+  &quot;useSample&quot;: true,
+  &quot;targetCpa&quot;: 7
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-0">Copy</button></div><pre id="schema-0">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;csvText&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;One currency per report. Include headers and up to 5000 data rows.&quot;,
+      &quot;maxLength&quot;: 1000000,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    },
+    &quot;targetCpt&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Maximum cost-per-tap bid in report currency.&quot;,
+      &quot;minimum&quot;: 0.01,
+      &quot;maximum&quot;: 1000
+    },
+    &quot;targetCpa&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Target cost per trial or reported conversion. Default 7.&quot;,
+      &quot;minimum&quot;: 0.01,
+      &quot;maximum&quot;: 1000000
+    },
+    &quot;minClicks&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;Hold below this many taps, even for pauses.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1000000
+    },
+    &quot;brandTerms&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Whole phrases to protect from changes.&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;string&quot;,
+        &quot;description&quot;: &quot;Brand&quot;,
+        &quot;maxLength&quot;: 100,
+        &quot;minLength&quot;: 1,
+        &quot;pattern&quot;: &quot;\\S&quot;
+      },
+      &quot;maxItems&quot;: 50,
+      &quot;minItems&quot;: 1
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;required&quot;: [
+        &quot;csvText&quot;
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ]
+    }
+  ]
+}</pre></article></details><details><summary>find_search_term_waste</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-1">Copy</button></div><pre id="args-1">{
+  &quot;useSample&quot;: true,
+  &quot;minSpend&quot;: 20
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-1">Copy</button></div><pre id="schema-1">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;csvText&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;One currency per report. Include headers and up to 5000 data rows.&quot;,
+      &quot;maxLength&quot;: 1000000,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    },
+    &quot;minSpend&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Zero-conversion spend threshold. Wrong-intent matches can flag below it. Default 5.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1000000
+    },
+    &quot;brandTerms&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Whole phrases to protect from changes.&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;string&quot;,
+        &quot;description&quot;: &quot;Brand&quot;,
+        &quot;maxLength&quot;: 100,
+        &quot;minLength&quot;: 1,
+        &quot;pattern&quot;: &quot;\\S&quot;
+      },
+      &quot;maxItems&quot;: 50,
+      &quot;minItems&quot;: 1
+    },
+    &quot;maxNgrams&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;Maximum ranked phrases and suggested phrase negatives. Default 20.&quot;,
+      &quot;minimum&quot;: 1,
+      &quot;maximum&quot;: 100
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;required&quot;: [
+        &quot;csvText&quot;
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ]
+    }
+  ]
+}</pre></article></details><details><summary>calculate_ppp_pricing</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-2">Copy</button></div><pre id="args-2">{
+  &quot;baseUsdPrice&quot;: 9.99,
+  &quot;countries&quot;: [
+    &quot;US&quot;,
+    &quot;GB&quot;,
+    &quot;IN&quot;
+  ],
+  &quot;storeFeePercent&quot;: 15
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-2">Copy</button></div><pre id="schema-2">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;baseUsdPrice&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;US price per billing period, to cents.&quot;,
+      &quot;minimum&quot;: 0.01,
+      &quot;maximum&quot;: 100000
+    },
+    &quot;billingPeriod&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Period the supplied price covers.&quot;,
+      &quot;enum&quot;: [
+        &quot;weekly&quot;,
+        &quot;monthly&quot;,
+        &quot;annual&quot;
+      ],
+      &quot;default&quot;: &quot;monthly&quot;
+    },
+    &quot;storeFeePercent&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;Store commission in percentage points.&quot;,
+      &quot;enum&quot;: [
+        15,
+        30
+      ],
+      &quot;default&quot;: 15
+    },
+    &quot;arbitrageFloorRatio&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Minimum local USD equivalent as a fraction of US price.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1,
+      &quot;default&quot;: 0.35
+    },
+    &quot;countries&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;ISO alpha-2 market filter.&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;string&quot;,
+        &quot;description&quot;: &quot;Country code&quot;,
+        &quot;maxLength&quot;: 2,
+        &quot;minLength&quot;: 1,
+        &quot;pattern&quot;: &quot;\\S&quot;
+      },
+      &quot;maxItems&quot;: 42,
+      &quot;minItems&quot;: 1
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;required&quot;: [
+        &quot;baseUsdPrice&quot;
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ]
+    }
+  ]
+}</pre></article></details><details><summary>score_ad_wedges</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-3">Copy</button></div><pre id="args-3">{
+  &quot;ads&quot;: [
+    {
+      &quot;advertiser&quot;: &quot;Pocket Notes&quot;,
+      &quot;copy&quot;: &quot;Save a note offline. Try it now.&quot;
+    }
+  ]
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-3">Copy</button></div><pre id="schema-3">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;ads&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Ads in observation order.&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;object&quot;,
+        &quot;properties&quot;: {
+          &quot;advertiser&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Brand or advertiser&quot;,
+            &quot;maxLength&quot;: 200,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;copy&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Ad body&quot;,
+            &quot;maxLength&quot;: 5000,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;hook&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Opening line&quot;,
+            &quot;maxLength&quot;: 500,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;cta&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Call to action&quot;,
+            &quot;maxLength&quot;: 60,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;format&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Asset format&quot;,
+            &quot;maxLength&quot;: 60,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;daysActive&quot;: {
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;Observed active days&quot;,
+            &quot;minimum&quot;: 0,
+            &quot;maximum&quot;: 36500
+          }
+        },
+        &quot;required&quot;: [
+          &quot;advertiser&quot;,
+          &quot;copy&quot;
+        ],
+        &quot;additionalProperties&quot;: false
+      },
+      &quot;maxItems&quot;: 500,
+      &quot;minItems&quot;: 1
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;required&quot;: [
+        &quot;ads&quot;
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ]
+    }
+  ]
+}</pre></article></details><details><summary>cluster_app_reviews</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-4">Copy</button></div><pre id="args-4">{
+  &quot;reviews&quot;: [
+    {
+      &quot;rating&quot;: 1,
+      &quot;body&quot;: &quot;Crashes on export.&quot;
+    }
+  ]
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-4">Copy</button></div><pre id="schema-4">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;reviews&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Reviews in one language. Classifier targets English.&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;object&quot;,
+        &quot;properties&quot;: {
+          &quot;rating&quot;: {
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;Stars&quot;,
+            &quot;minimum&quot;: 1,
+            &quot;maximum&quot;: 5
+          },
+          &quot;title&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Review title&quot;,
+            &quot;maxLength&quot;: 300,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;body&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Review text&quot;,
+            &quot;maxLength&quot;: 4000,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;version&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;App version&quot;,
+            &quot;maxLength&quot;: 40,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;\\S&quot;
+          },
+          &quot;date&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;UTC date&quot;,
+            &quot;maxLength&quot;: 10,
+            &quot;minLength&quot;: 1,
+            &quot;pattern&quot;: &quot;^\\d{4}-\\d{2}-\\d{2}$&quot;
+          }
+        },
+        &quot;required&quot;: [
+          &quot;rating&quot;
+        ],
+        &quot;additionalProperties&quot;: false,
+        &quot;anyOf&quot;: [
+          {
+            &quot;required&quot;: [
+              &quot;title&quot;
+            ]
+          },
+          {
+            &quot;required&quot;: [
+              &quot;body&quot;
+            ]
+          }
+        ]
+      },
+      &quot;maxItems&quot;: 5000,
+      &quot;minItems&quot;: 1
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;required&quot;: [
+        &quot;reviews&quot;
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ]
+    }
+  ]
+}</pre></article></details><details><summary>audit_aso_metadata</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-5">Copy</button></div><pre id="args-5">{
+  &quot;ios&quot;: {
+    &quot;title&quot;: &quot;Pocket Notes&quot;,
+    &quot;subtitle&quot;: &quot;Notes for class&quot;
+  }
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-5">Copy</button></div><pre id="schema-5">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;ios&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;properties&quot;: {
+        &quot;title&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;description&quot;: &quot;title&quot;,
+          &quot;maxLength&quot;: 20000,
+          &quot;minLength&quot;: 1,
+          &quot;pattern&quot;: &quot;\\S&quot;
+        },
+        &quot;subtitle&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;description&quot;: &quot;subtitle&quot;,
+          &quot;maxLength&quot;: 20000,
+          &quot;minLength&quot;: 1,
+          &quot;pattern&quot;: &quot;\\S&quot;
+        },
+        &quot;keywords&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;description&quot;: &quot;keywords&quot;,
+          &quot;maxLength&quot;: 20000,
+          &quot;minLength&quot;: 1,
+          &quot;pattern&quot;: &quot;\\S&quot;
+        }
+      },
+      &quot;required&quot;: [],
+      &quot;additionalProperties&quot;: false,
+      &quot;minProperties&quot;: 1
+    },
+    &quot;android&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;properties&quot;: {
+        &quot;title&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;description&quot;: &quot;title&quot;,
+          &quot;maxLength&quot;: 20000,
+          &quot;minLength&quot;: 1,
+          &quot;pattern&quot;: &quot;\\S&quot;
+        },
+        &quot;shortDescription&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;description&quot;: &quot;shortDescription&quot;,
+          &quot;maxLength&quot;: 20000,
+          &quot;minLength&quot;: 1,
+          &quot;pattern&quot;: &quot;\\S&quot;
+        },
+        &quot;fullDescription&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;description&quot;: &quot;fullDescription&quot;,
+          &quot;maxLength&quot;: 20000,
+          &quot;minLength&quot;: 1,
+          &quot;pattern&quot;: &quot;\\S&quot;
+        }
+      },
+      &quot;required&quot;: [],
+      &quot;additionalProperties&quot;: false,
+      &quot;minProperties&quot;: 1
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;anyOf&quot;: [
+        {
+          &quot;required&quot;: [
+            &quot;ios&quot;
+          ]
+        },
+        {
+          &quot;required&quot;: [
+            &quot;android&quot;
+          ]
+        }
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ]
+    }
+  ]
+}</pre></article></details><details><summary>calculate_paywall_unit_economics</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-6">Copy</button></div><pre id="args-6">{
+  &quot;cpi&quot;: 2,
+  &quot;installToTrialRate&quot;: 0.25,
+  &quot;trialToPaidRate&quot;: 0.4,
+  &quot;price&quot;: 10,
+  &quot;monthlyRetentionRate&quot;: 0.8,
+  &quot;storeFeePercent&quot;: 15
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-6">Copy</button></div><pre id="schema-6">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;cpi&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Cost per install.&quot;,
+      &quot;minimum&quot;: 0.000001,
+      &quot;maximum&quot;: 1000000
+    },
+    &quot;installToTrialRate&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Trials per install.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1
+    },
+    &quot;trialToPaidRate&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;First charges per trial.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1
+    },
+    &quot;price&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Monthly price excluding tax.&quot;,
+      &quot;minimum&quot;: 0.01,
+      &quot;maximum&quot;: 1000000
+    },
+    &quot;storeFeePercent&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;Store commission in percentage points.&quot;,
+      &quot;enum&quot;: [
+        15,
+        30
+      ],
+      &quot;default&quot;: 15
+    },
+    &quot;refundRate&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Share refunded per charge. Default 0.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1
+    },
+    &quot;monthlyRetentionRate&quot;: {
+      &quot;type&quot;: &quot;number&quot;,
+      &quot;description&quot;: &quot;Conditional monthly renewal probability.&quot;,
+      &quot;minimum&quot;: 0,
+      &quot;maximum&quot;: 1
+    },
+    &quot;periods&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;Fixed paid months including initial charge. Alternative to retention.&quot;,
+      &quot;minimum&quot;: 1,
+      &quot;maximum&quot;: 1200
+    },
+    &quot;useSample&quot;: {
+      &quot;type&quot;: &quot;boolean&quot;,
+      &quot;const&quot;: true,
+      &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    }
+  },
+  &quot;required&quot;: [],
+  &quot;additionalProperties&quot;: false,
+  &quot;oneOf&quot;: [
+    {
+      &quot;required&quot;: [
+        &quot;cpi&quot;,
+        &quot;installToTrialRate&quot;,
+        &quot;trialToPaidRate&quot;,
+        &quot;price&quot;
+      ],
+      &quot;oneOf&quot;: [
+        {
+          &quot;required&quot;: [
+            &quot;monthlyRetentionRate&quot;
+          ]
+        },
+        {
+          &quot;required&quot;: [
+            &quot;periods&quot;
+          ]
+        }
+      ]
+    },
+    {
+      &quot;required&quot;: [
+        &quot;useSample&quot;
+      ],
+      &quot;maxProperties&quot;: 1
+    }
+  ]
+}</pre></article></details></section>
+<section><h2>Test the connection</h2><article class="copy"><div class="row"><h3>First request</h3><button type="button" data-copy="request">Copy</button></div><div id="request">Run find_search_term_waste with useSample set to true. Show the distinct waste total, list overlapping phrases and explain why the phrase totals differ. Do not change any campaign.</div></article>
+<ul><li>tools/list returns the input schemas. tools/call accepts a tool name and arguments. Inspect isError before using returned content.</li><li>Use resources/list for guides and fictional reports, then resources/read with a URI such as beyibo://samples/apple.csv.</li><li>Use prompts/list to discover six templates. Try prompts/get with name apple_bid_review and an optional context string.</li><li>Enter retention and conversion rates as fractions, such as 0.25 for 25%. Enter storeFeePercent as 15 or 30. Check the time horizon and whether CPT means trial or tap before comparing outputs.</li></ul></section><section><h2>Frequently asked questions</h2><details><summary>Does the server need an API key?</summary><div>The local analysis tools accept supplied data or samples. Your AI client may require its own account.</div></details><details><summary>Where do reports go?</summary><div>The server computes locally. Your client may send prompts or results to its model provider, so remove sensitive information first.</div></details><details><summary>Why are the tools missing?</summary><div>Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout.</div></details></section>
+</main><footer class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/mcp/" class="">MCP</a><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="">GitHub</a><a href="/mcp/index.md" class="">Markdown</a><a href="/llms.txt" class="">llms.txt</a><a href="/privacy/" class="">Privacy</a><a href="mailto:berdemyahsi@gmail.com" class="">Support</a></nav></footer></body></html>
