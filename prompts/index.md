@@ -9,7 +9,7 @@ Use six structured prompt playbooks to audit Apple Ads bids, cut Google Ads sear
 
 ## Pair with interactive tools
 
--  [Ten Free Online Mobile Growth Calculators](https://beyibo.com/tools/)
+-  [10 Free Online Mobile Growth Calculators](https://beyibo.com/tools/)
 -  [42-Country App Store & Play PPP Pricing Calculators](https://beyibo.com/pricing/)
 -  [Run all seven engines locally via beyibo-growth-mcp](https://beyibo.com/mcp/)
 

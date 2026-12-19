@@ -51,6 +51,11 @@ const area = (name,s) => field(name,s,'textarea');
 const text = (name,s) => field(name,s,'text');
 const number = x => Math.round((x+Number.EPSILON*Math.abs(x))*100)/100;
 const money = x => x == null ? 'N/A' : '$'+number(x).toFixed(2);
+export const signedMoney = x => {
+  if (x == null || !Number.isFinite(x)) return 'N/A';
+  const mag = number(Math.abs(x));
+  return (x < 0 && mag > 0 ? '-' : '') + '$' + mag.toFixed(2);
+};
 const pct = x => x == null ? 'N/A' : number(x*100)+'%';
 const divide = (a,b) => b ? a/b : null;
 const words = s => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];

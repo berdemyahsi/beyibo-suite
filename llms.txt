@@ -1,6 +1,6 @@
 # Beyibo Growth Studio
 
-> Five Chrome tools, ten free web tools, six prompt playbooks and a local MCP server for mobile app growth.
+> Five Chrome tools, 10 free web tools, 6 prompt playbooks and a local MCP server for mobile app growth.
 
 [Full Markdown collection](https://beyibo.com/llms-full.txt)
 

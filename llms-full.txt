@@ -82,7 +82,7 @@ $69.99 one-time
 ---
 
 # Free Online Growth Tools
-Run ten browser-side mobile growth calculators with zero sign-up or server uploads. Every tool calculates in your tab, exports CSV or Markdown, and pairs with Beyibo Growth Studio in Chrome and beyibo-growth-mcp.
+Run 10 browser-side mobile growth calculators with zero sign-up or server uploads. Every tool calculates in your tab, exports CSV or Markdown, and pairs with Beyibo Growth Studio in Chrome and beyibo-growth-mcp.
  [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
  [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
  [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
@@ -116,7 +116,7 @@ Use six structured prompt playbooks to audit Apple Ads bids, cut Google Ads sear
 
 ## Pair with interactive tools
 
--  [Ten Free Online Mobile Growth Calculators](https://beyibo.com/tools/)
+-  [10 Free Online Mobile Growth Calculators](https://beyibo.com/tools/)
 -  [42-Country App Store & Play PPP Pricing Calculators](https://beyibo.com/pricing/)
 -  [Run all seven engines locally via beyibo-growth-mcp](https://beyibo.com/mcp/)
 

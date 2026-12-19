@@ -1,5 +1,5 @@
 # Free Online Growth Tools
-Run ten browser-side mobile growth calculators with zero sign-up or server uploads. Every tool calculates in your tab, exports CSV or Markdown, and pairs with Beyibo Growth Studio in Chrome and beyibo-growth-mcp.
+Run 10 browser-side mobile growth calculators with zero sign-up or server uploads. Every tool calculates in your tab, exports CSV or Markdown, and pairs with Beyibo Growth Studio in Chrome and beyibo-growth-mcp.
  [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
  [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
  [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
