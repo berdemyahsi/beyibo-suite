@@ -7,6 +7,7 @@
 ## Free Online Growth Tools
  [Search all tools ↗](https://beyibo.com/tools/)
  [Apple Ads Max CPT bid ladder](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+ [Pricing Intro offer break-even](https://beyibo.com/tools/app-store-intro-offer-calculator/)
  [Pricing PPP pricing in 42 countries](https://beyibo.com/tools/app-ppp-pricing-calculator/)
  [Google Ads Negative keyword finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
  [Product Review complaint extractor](https://beyibo.com/tools/app-review-complaint-extractor/)

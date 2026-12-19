@@ -118,6 +118,38 @@ export const calculators={
       return table(['Keyword','Avg CPT','Install CPA','60% cap','Target CPT','Max CPT'],rows,'Break-even CPA per install '+money(cpa)+' · '+money(value)+' per payer. Review zero bids before making changes.');
     }
   },
+  intro:{
+    fields:{
+      fullPrice:field('Full monthly price ($)',9.99),
+      introPrice:field('Intro monthly price ($)',2.99),
+      introMonths:field('Intro duration (months)',3,'number',6,1),
+      basePaid:percent('Baseline install to paid',10),
+      introPaid:percent('Intro install to paid',15),
+      retention:field('Monthly retention (%)',80,'number',99.99),
+      fee
+    },
+    run({fullPrice,introPrice,introMonths,basePaid,introPaid,retention,fee}){
+      if(!(Number.isInteger(introMonths) && introMonths>=1 && introMonths<=6)) fail('Enter a whole number of months from 1 to 6.');
+      const r=retention/100, keep=1-fee/100;
+      let offerMonths=0, renewalMonths=0;
+      for(let m=0;m<12;m++){
+        if(m<introMonths) offerMonths+=r**m;
+        else renewalMonths+=r**m;
+      }
+      const fullPayerNet=fullPrice*keep*(offerMonths+renewalMonths);
+      const introPayerNet=keep*(introPrice*offerMonths+fullPrice*renewalMonths);
+      const baseNet=100*(basePaid/100)*fullPayerNet, introNet=100*(introPaid/100)*introPayerNet;
+      const delta=signedMoney(introNet-baseNet);
+      const breakEvenRate=introPayerNet>0 ? divide(basePaid*fullPayerNet,introPayerNet*100) : null;
+      const breakEven=pct(Number.isFinite(number(breakEvenRate*100)) ? breakEvenRate : null);
+      const breakEvenNet=breakEven==='N/A' ? 'N/A' : money(baseNet);
+      return table(['Scenario','Paid','Payer','Per 100','Delta'],[
+        ['Baseline',pct(basePaid/100),money(fullPayerNet),money(baseNet),'$0.00'],
+        ['Intro (in)',pct(introPaid/100),money(introPayerNet),money(introNet),delta],
+        ['Break-even',breakEven,money(introPayerNet),breakEvenNet,breakEven==='N/A'?'N/A':'$0.00']
+      ],`Break-even: ${breakEven} intro conversion (net delta ${delta} per 100 installs)`);
+    }
+  },
   ppp:{
     fields:{base:field('US price ($)',9.99),weight:percent('PPP adjustment',65),floor:percent('Minimum share of US price',35),fee},
     run({base,weight,floor,fee}){

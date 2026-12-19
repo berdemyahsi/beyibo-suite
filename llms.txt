@@ -1,6 +1,6 @@
 # Beyibo Growth Studio
 
-> Five Chrome tools, 10 free web tools, 6 prompt playbooks and a local MCP server for mobile app growth.
+> Five Chrome tools, 11 free web tools, 6 prompt playbooks and a local MCP server for mobile app growth.
 
 [Full Markdown collection](https://beyibo.com/llms-full.txt)
 
@@ -12,6 +12,7 @@
 
 - [Free Online Growth Tools](https://beyibo.com/tools/) · [Markdown](https://beyibo.com/tools/index.md)
 - [Apple Ads Max CPT Bid & Break-Even CPA Calculator](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/) · [Markdown](https://beyibo.com/tools/apple-ads-cpt-bid-calculator.md)
+- [App Store Intro Offer Break-Even Calculator](https://beyibo.com/tools/app-store-intro-offer-calculator/) · [Markdown](https://beyibo.com/tools/app-store-intro-offer-calculator.md)
 - [Purchasing Power Parity (PPP) App Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/) · [Markdown](https://beyibo.com/tools/app-ppp-pricing-calculator.md)
 - [Free Negative Keyword Tool & Google Ads N-Gram Waste Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/) · [Markdown](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder.md)
 - [1-Star App Review Complaint Theme Extractor](https://beyibo.com/tools/app-review-complaint-extractor/) · [Markdown](https://beyibo.com/tools/app-review-complaint-extractor.md)

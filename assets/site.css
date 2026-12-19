@@ -63,9 +63,9 @@ section>.row:first-child{margin-bottom:26px}
 li{margin-bottom:8px}
 footer.wrap{border-top:1px solid var(--line);margin-top:84px;padding:36px 0 52px}
 .answer-box{border-left:3px solid var(--mint);padding:4px 0 4px 22px;font-size:clamp(1rem,1.5vw,1.15rem);color:#d4dee1;max-width:86ch;margin:24px 0}
-.bench{margin-top:30px;gap:28px;grid-template-columns:minmax(0,4fr) minmax(0,6fr)}
-.bench h2{font-size:24px}
-.fields{margin:22px 0}
+.bench{margin-top:30px;gap:28px;grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:start}
+.bench h2{font-size:24px;margin:0 0 18px}
+.fields{margin:22px 0;align-items:end}
 .full{grid-column:1/-1}
 label{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-size:13px;color:#cad5d9;font-weight:650}
 input,textarea,select,pre{background:#0b1014;color:var(--ink);border-radius:9px;border:1px solid #313f48;font:500 16px/1.5 "Plus Jakarta Sans",sans-serif;padding:11px;width:100%}
@@ -75,13 +75,14 @@ textarea,pre{font:14px/1.6 ui-monospace,monospace;white-space:pre-wrap;overflow-
 output{padding:10px 0}
 #status{color:var(--mint);font-weight:650;margin:18px 0}
 #exports{margin-top:20px;gap:10px}
-.scroll{width:100%;overflow:auto;border:1px solid var(--line);border-radius:13px}
+.scroll{width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:13px}
 .results .scroll{max-height:460px}
 table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
 td,th{padding:13px 16px;vertical-align:top}
-th{background:#1b242b;font-weight:700}
-.results th{position:sticky;top:0;white-space:nowrap;padding:11px 12px}
-.results td{white-space:nowrap;padding:11px 12px}
+th{background:#1b242b;font-weight:700;overflow-wrap:normal;word-break:normal}
+td:first-child{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.results th{position:sticky;top:0;white-space:nowrap;padding:10px 11px}
+.results td{white-space:nowrap;padding:10px 11px}
 td{color:#d5dee3;border-top:1px solid var(--line)}
 tr:nth-child(even){background:#ffffff03}
 .copy{margin:16px 0;color:#dbe4e8}
@@ -120,6 +121,8 @@ details[open] summary{color:var(--mint);margin-bottom:14px}
  [role=tab]{font-size:12px;padding:9px 11px}
  .cta{font-size:13px}
  .fields{grid-template-columns:100%}
+ .results table{font-size:12px}
+ .results th,.results td{padding:8px 6px}
  .crumb{margin:24px 0}
  .copy .row{gap:8px}
  .copy h3{font-size:17px}
