@@ -36,6 +36,10 @@
  [05 Subscription paywall pricing](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
  [06 Google Ads negative keywords](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
 
+## Comparisons & 2027 Pricing Research
+ [All comparisons ↗](https://beyibo.com/alternatives/)
+ [2027 Dataset · CSV 42-Market App Store & Play PPP + VAT Benchmark](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/)  [ASO & Apple Ads AppTweak alternative](https://beyibo.com/alternatives/apptweak/)  [Creative & Market Ops Sensor Tower alternative](https://beyibo.com/alternatives/sensor-tower/)
+
 ## Five tools in one top bar
 
 ### WedgeScope

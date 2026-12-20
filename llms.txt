@@ -79,6 +79,19 @@
 - [Subscription paywall pricing prompts](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/) · [Markdown](https://beyibo.com/prompts/subscription-paywall-pricing-prompts.md)
 - [Google Ads negative keywords prompts](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/) · [Markdown](https://beyibo.com/prompts/google-ads-negative-keyword-prompts.md)
 
+## Alternatives
+
+- [App Growth Tool Alternatives and Comparisons](https://beyibo.com/alternatives/) · [Markdown](https://beyibo.com/alternatives/index.md)
+- [Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/) · [Markdown](https://beyibo.com/alternatives/apptweak.md)
+- [Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/) · [Markdown](https://beyibo.com/alternatives/sensor-tower.md)
+- [Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/) · [Markdown](https://beyibo.com/alternatives/appfollow.md)
+- [Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/) · [Markdown](https://beyibo.com/alternatives/apple-ads-bid-tools.md)
+- [App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/) · [Markdown](https://beyibo.com/alternatives/app-ppp-pricing-tools.md)
+
+## Research
+
+- [2027 App Store and Google Play PPP and VAT Pricing Benchmark (42 Markets)](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/) · [Markdown](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027.md)
+
 ## MCP
 
 - [Beyibo Growth MCP Server](https://beyibo.com/mcp/) · [Markdown](https://beyibo.com/mcp/index.md)

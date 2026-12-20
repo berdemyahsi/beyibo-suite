@@ -36,6 +36,10 @@
  [05 Subscription paywall pricing](https://beyibo.com/prompts/subscription-paywall-pricing-prompts/)
  [06 Google Ads negative keywords](https://beyibo.com/prompts/google-ads-negative-keyword-prompts/)
 
+## Comparisons & 2027 Pricing Research
+ [All comparisons ↗](https://beyibo.com/alternatives/)
+ [2027 Dataset · CSV 42-Market App Store & Play PPP + VAT Benchmark](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/)  [ASO & Apple Ads AppTweak alternative](https://beyibo.com/alternatives/apptweak/)  [Creative & Market Ops Sensor Tower alternative](https://beyibo.com/alternatives/sensor-tower/)
+
 ## Five tools in one top bar
 
 ### WedgeScope
@@ -5783,6 +5787,416 @@ Why are the tools missing?
 Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout.
 
 [Open Beyibo Growth MCP Server](https://beyibo.com/mcp/)
+
+
+---
+
+# App Growth Tool Alternatives and Comparisons
+Compare Beyibo Growth Studio local Chrome side-panel tools, free web calculators and MIT MCP server against enterprise ASO, market-intelligence, review-reply, Apple Ads and pricing platforms. Each page states when to keep an incumbent SaaS suite and when a local workflow is faster.
+ [ASO & Apple Ads Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/)
+ [Creative & Market Ops Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/)
+ [Review Mining Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)
+ [Paid UA Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/)
+ [Monetization App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+
+## Pair with live data
+
+-  [2027 App Store & Google Play PPP + VAT Pricing Benchmark (42 Markets)](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/)
+-  [11 Free Online Mobile Growth Calculators](https://beyibo.com/tools/)
+-  [Beyibo Growth MCP Server (MIT open source)](https://beyibo.com/mcp/)
+
+## Frequently asked questions
+When should a team keep an enterprise ASO or market-intelligence suite?
+Keep a cloud intelligence platform when you need third-party competitor download estimates, daily storefront rank history, SDK intelligence or live helpdesk review-reply workflows.
+
+When is Beyibo Growth Studio a better fit?
+Choose Beyibo when you already have your own Apple Ads, Google Ads, review or pricing exports and want instant deterministic analysis locally with zero account uploads and no recurring SaaS seat fees.
+
+[Open App Growth Tool Alternatives and Comparisons](https://beyibo.com/alternatives/)
+
+
+---
+
+# Local AppTweak Alternative for ASO Metadata and Apple Ads Bids
+Beyibo Growth Studio is a local Chrome side panel and open-source MCP server for indie developers and lean mobile teams who already have their own Apple Ads CSV exports and store metadata drafts. Keep AppTweak when you need historical store rank tracking, third-party download estimates or multi-storefront keyword discovery across competitors.
+
+## Side-by-side workflow comparison
+
+| Dimension | AppTweak | Beyibo Growth Studio |
+| --- | --- | --- |
+| Deployment & privacy | Cloud SaaS web app with account login | 100% local Chrome side panel + offline stdio MCP server |
+| ASO metadata checks | Full ASO workspace with live keyword volume and rank history | Instant Unicode code-point, UTF-8 byte, overlap and wording audit on your draft |
+| Apple Ads workflow | Connected API automation and market intelligence | Upload Apple Ads CSV locally; export ready-to-import Apple UPDATE CSV |
+| Pricing structure | Recurring SaaS subscription tiers | Free web calculators, MIT open-source MCP, one-time Chrome Pro unlock |
+| Best fit | Teams buying third-party market intelligence and rank history | Teams analyzing their own exports and drafts with zero recurring cost |
+
+## When to choose AppTweak
+
+- You need daily keyword rank tracking and share-of-voice history across dozens of storefronts.
+- You rely on modeled competitor download, revenue or category-rank estimates.
+- You manage a large team that needs shared cloud dashboards and scheduled email reports.
+
+## When to choose Beyibo Growth Studio
+
+- You want to audit iOS title, subtitle and 100-byte keyword fields or Google Play descriptions locally with zero sign-up.
+- You export Apple Ads Search Terms or Keywords CSVs and want deterministic PAUSE, CUT, RAISE and HOLD bid recommendations without connecting ad-account OAuth.
+- You want AI coding or growth agents in Claude, Cursor or Codex to run deterministic ASO and bid tools offline via beyibo-growth-mcp.
+- You prefer a free tier plus one-time Pro licensing instead of recurring monthly seat fees.
+
+## Try the free tools first
+
+-  [App Store & Google Play Metadata Character Counter](https://beyibo.com/tools/app-store-metadata-character-counter/)
+-  [Apple Ads Max CPT Bid Calculator](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+-  [ASO Metadata Localization Prompt Playbook](https://beyibo.com/prompts/aso-metadata-localization-prompts/)
+-  [Install Beyibo Growth Studio free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+-  [Connect beyibo-growth-mcp locally (MIT)](https://beyibo.com/mcp/)
+
+## More comparisons
+
+-  [Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/)
+-  [Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)
+-  [Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/)
+-  [App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+-  [All App Growth Tool Comparisons](https://beyibo.com/alternatives/)
+
+## Frequently asked questions
+Does Beyibo replace AppTweak keyword rank tracking?
+No. Beyibo does not scrape private rank history or model competitor downloads. It focuses on deterministic audits of your own metadata drafts, Apple Ads CSV exports, reviews, ad copy and pricing tables.
+
+Can I use Beyibo alongside AppTweak?
+Yes. Many teams export keyword or Apple Ads tables from their store consoles or intelligence platforms and run BidLadder, TermLeak or beyibo-growth-mcp locally to build upload-ready bid and negative lists.
+
+Does Beyibo require connecting my Apple Ads account?
+No. Both the browser tools and beyibo-growth-mcp work on exported CSV files in your browser tab or local terminal without OAuth credentials.
+
+[Open Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/)
+
+
+---
+
+# Lightweight Sensor Tower Alternative for Ad Hooks and Pricing
+Beyibo Growth Studio gives indie app founders and performance marketers a lightweight local toolkit for scoring public ad copy hooks, auditing paywall unit economics and modeling 42-country App Store pricing. Choose Sensor Tower when your budget and roadmap require global app-economy telemetry, SDK intelligence and cross-network share-of-voice panels.
+
+## Side-by-side workflow comparison
+
+| Dimension | Sensor Tower | Beyibo Growth Studio |
+| --- | --- | --- |
+| Core strength | Enterprise mobile market and ad-network intelligence panels | Local operational calculators for ad hooks, bids, reviews and pricing |
+| Onboarding | Sales-assisted enterprise plans and team seats | Open a browser tool immediately or install the Chrome side panel free |
+| Ad creative workflow | Cross-network creative gallery with share-of-voice estimates | Cluster hooks, CTAs and near-duplicate copy from public ad libraries locally |
+| Data residency | Cloud platform | Runs in your browser tab or local Node.js stdio process |
+| Cost model | Annual enterprise contract | Free browser tools + MIT MCP server + optional one-time Chrome Pro license |
+
+## When to choose Sensor Tower
+
+- You need panel-based global download, revenue, active-user or retention estimates across competing apps.
+- You need enterprise ad-network share-of-voice tracking and SDK adoption intelligence.
+- You are preparing investor, M&A or publisher benchmarks that depend on third-party market panels.
+
+## When to choose Beyibo Growth Studio
+
+- You browse Meta Ad Library or Google Ads Transparency Center and want WedgeScope to cluster hooks, CTAs, formats and longevity locally in Chrome.
+- You want to model 42-country PPP and VAT pricing or D0/D30/D365 paywall LTV/CAC in seconds without a sales call.
+- You want deterministic creative briefs and review clusters inside Claude Desktop, Cursor or Codex via MIT open-source MCP tools.
+
+## Try the free tools first
+
+-  [Meta & Google Ad Hook Wedge Scorer](https://beyibo.com/tools/meta-ad-hook-wedge-scorer/)
+-  [App Ad Creative Brief Generator](https://beyibo.com/tools/app-creative-brief-generator/)
+-  [App Paywall LTV & CAC Calculator](https://beyibo.com/tools/app-paywall-ltv-cac-calculator/)
+-  [Install Beyibo Growth Studio free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+-  [Connect beyibo-growth-mcp locally (MIT)](https://beyibo.com/mcp/)
+
+## More comparisons
+
+-  [Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/)
+-  [Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)
+-  [Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/)
+-  [App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+-  [All App Growth Tool Comparisons](https://beyibo.com/alternatives/)
+
+## Frequently asked questions
+Does Beyibo provide competitor app revenue or download estimates?
+No. Beyibo focuses on deterministic analysis of data you can observe or export directly: public ad copy, store reviews, paid search exports, metadata and subscription pricing models.
+
+How does WedgeScope work without a paid ad-spy database?
+WedgeScope scores ad copy, hooks, CTAs, formats and active-day durations that you collect from public ad libraries or pass as JSON into the browser calculator or MCP server.
+
+Is beyibo-growth-mcp free for commercial teams?
+Yes. beyibo-growth-mcp is MIT-licensed with zero runtime dependencies and runs locally over stdio.
+
+[Open Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/)
+
+
+---
+
+# Local AppFollow Alternative for 1-Star App Review Clustering
+Beyibo OneStar and the free browser review complaint extractor turn exported 1-star and 2-star App Store or Google Play reviews into ranked bug and churn themes with verbatim customer quotes. Use AppFollow when you need real-time review alerts, helpdesk integrations like Zendesk or Slack, and team reply workflows.
+
+## Side-by-side workflow comparison
+
+| Dimension | AppFollow | Beyibo Growth Studio |
+| --- | --- | --- |
+| Primary workflow | Ongoing customer support, alerts and review reply management | Fast batch clustering of 1-2 star complaints into product fix briefs |
+| Evidence handling | Cloud sentiment tags and dashboards | Every cluster keeps original verbatim quotes, ratings, dates and versions |
+| Helpdesk integrations | Zendesk, Slack, Salesforce, Help Scout and API webhooks | None; outputs Markdown briefs and CSV locally |
+| Privacy model | Cloud sync via store credentials | Runs locally in Chrome or offline stdio MCP; no account upload |
+| Cost model | Monthly SaaS plan | Free browser extractor + MIT MCP + optional one-time Chrome Pro unlock |
+
+## When to choose AppFollow
+
+- Your support team replies to hundreds of App Store and Google Play reviews daily inside Zendesk, Intercom or Slack.
+- You need automated review translation, reply templates and SLA tracking across support agents.
+- You want continuous automated ingestion across dozens of apps and countries.
+
+## When to choose Beyibo Growth Studio
+
+- You want to paste or upload a batch of low-star reviews before a sprint and turn them into quote-backed fix briefs in seconds.
+- You want to detect potential release regressions by app version without sending raw review exports to a third-party SaaS.
+- You want AI coding agents to cluster complaints and link every bug theme to exact customer quotes via cluster_app_reviews in MCP.
+
+## Try the free tools first
+
+-  [App Review 1-2 Star Complaint Extractor](https://beyibo.com/tools/app-review-complaint-extractor/)
+-  [App Review Mining Prompt Playbook](https://beyibo.com/prompts/app-review-mining-prompts/)
+-  [Beyibo Growth MCP Server (cluster_app_reviews)](https://beyibo.com/mcp/)
+-  [Install Beyibo Growth Studio free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+-  [Connect beyibo-growth-mcp locally (MIT)](https://beyibo.com/mcp/)
+
+## More comparisons
+
+-  [Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/)
+-  [Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/)
+-  [Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/)
+-  [App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+-  [All App Growth Tool Comparisons](https://beyibo.com/alternatives/)
+
+## Frequently asked questions
+Can Beyibo post replies to App Store Connect or Google Play?
+No. Beyibo is read-only and local. It turns low-star reviews into structured engineering and paywall fix briefs while leaving store replies to your console or support stack.
+
+How does Beyibo separate release regressions from evergreen complaints?
+When review exports include app version and ISO date fields, cluster_app_reviews flags clusters that concentrate on a recent release so you can inspect regressions first.
+
+Are my pasted reviews sent to a Beyibo server?
+No. All parsing and clustering execute inside your browser tab or local Node.js MCP process.
+
+[Open Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)
+
+
+---
+
+# Free Apple Ads Bid Management Alternative Without Monthly SaaS
+BidLadder and the free Beyibo Apple Ads calculators compute break-even Max CPT bids, flag zero-trial spend bleeders and output upload-ready Apple Ads bulk UPDATE CSVs locally. Use automated cloud bid managers when you manage six-figure monthly Apple Ads budgets that require hourly API pacing rules and MMP attribution syncing.
+
+## Side-by-side workflow comparison
+
+| Dimension | Paid Apple Ads Bid Tools | Beyibo Growth Studio |
+| --- | --- | --- |
+| Execution mode | Automated cloud API bid changes on a schedule | Human-in-the-loop local CSV analysis and Apple bulk UPDATE export |
+| Transparency | Rule builders or proprietary optimization algorithms | Explicit break-even CPT, target CPA, tap-guard and weekly waste math |
+| Account access | Requires Apple Ads API credentials and MMP keys | Zero API keys; reads exported CSV files in your tab |
+| Google Ads pairing | Usually Apple Ads only | Paired with TermLeak n-gram negative-keyword waste finder |
+| Pricing | Percentage of ad spend or monthly SaaS tiers | Free web calculators + MIT MCP + one-time Chrome Pro unlock |
+
+## When to choose Paid Apple Ads Bid Tools
+
+- You spend heavily across dozens of Apple Ads storefronts and need hourly automated bid rules via API.
+- You require direct MMP postback stitching (AppsFlyer, Adjust, Branch, Airbridge) for downstream subscription ROAS inside one bid console.
+- Multiple UA managers need shared audit logs, budget pacing alerts and role permissions.
+
+## When to choose Beyibo Growth Studio
+
+- You review Apple Ads bids weekly from Apple Ads CSV exports and want transparent math (target CPA times tap-to-install and trial rates) with no black-box rules.
+- You want brand terms protected from false negative-keyword flags and missing campaign IDs checked before upload.
+- You also audit Google Ads search-term n-gram waste in the same local Chrome side panel or MCP workflow.
+
+## Try the free tools first
+
+-  [Apple Ads Max CPT Bid Calculator](https://beyibo.com/tools/apple-ads-cpt-bid-calculator/)
+-  [Apple Ads TTR & CR Funnel Calculator](https://beyibo.com/tools/apple-ads-ttr-cr-funnel-calculator/)
+-  [Google Ads Negative Keyword N-Gram Finder](https://beyibo.com/tools/google-ads-negative-keyword-ngram-finder/)
+-  [Install Beyibo Growth Studio free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+-  [Connect beyibo-growth-mcp locally (MIT)](https://beyibo.com/mcp/)
+
+## More comparisons
+
+-  [Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/)
+-  [Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/)
+-  [Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)
+-  [App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+-  [All App Growth Tool Comparisons](https://beyibo.com/alternatives/)
+
+## Frequently asked questions
+Does BidLadder automatically push bid edits to Apple Ads?
+No. BidLadder generates a reviewed Apple Ads bulk UPDATE CSV and flags missing IDs or Search Match rows so you approve every edit before uploading.
+
+How does Beyibo prevent cutting high-intent brand keywords?
+Pass your app or brand tokens into brandTerms. Branded queries stay protected from automatic negative-keyword lists and are reviewed separately.
+
+What if my Apple Ads CSV uses installs instead of trials?
+Both the browser calculator and analyze_apple_ads_bids support installs as a fallback with an explicit warning so you adjust your target CPA accordingly.
+
+[Open Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/)
+
+
+---
+
+# App Store and Google Play PPP Pricing Tool Alternatives
+Beyibo PriceParity and the 42-country web calculators replace brittle manual FX spreadsheets with instant purchasing power parity (PPP) pricing, embedded VAT/GST removal, 35% arbitrage floors and 15% vs 30% net proceeds modeling. Pair them with paywall A/B testing platforms like RevenueCat, Adapty or Superwall to test the winning local price points live.
+
+## Side-by-side workflow comparison
+
+| Dimension | Manual Spreadsheets & Paid Pricing Suites | Beyibo Growth Studio |
+| --- | --- | --- |
+| Role in stack | Live paywall SDKs, receipt validation and A/B test delivery | Pre-test pricing design, PPP/VAT math and net proceeds modeling |
+| Tax and fee math | Reports realized revenue after launch | Models embedded VAT/GST deduction before 15% or 30% store fee up front |
+| Arbitrage protection | Manual price-floor checks in store consoles | Built-in adjustable arbitrage floor (default 35% of US price) |
+| Export formats | Platform dashboards and webhooks | Instant CSV export across 42 markets + MCP JSON output |
+| Cost to model | SDK subscription or revenue-share tiers | Free 42-country web calculators + MIT MCP + optional one-time Chrome Pro |
+
+## When to choose Manual Spreadsheets & Paid Pricing Suites
+
+- You are ready to ship live paywall price experiments and measure cohort renewal and refund curves in production.
+- You need server-side receipt validation, subscription entitlements and cross-platform billing infrastructure.
+- You want automated App Store Connect price-tier syncing across all 175 Apple storefronts.
+
+## When to choose Beyibo Growth Studio
+
+- You want to design your 42-market localized price matrix before running live paywall tests.
+- You need to check how embedded VAT/GST (0% to 27%) and 15% Small Business vs 30% Standard commissions change USD net proceeds in every market.
+- You want to model intro-offer cannibalization and D0/D30/D365 paywall LTV/CAC alongside localized pricing.
+
+## Try the free tools first
+
+-  [42-Market App PPP Pricing Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)
+-  [App Store & Google Play Net Proceeds Calculator](https://beyibo.com/tools/app-store-proceeds-fee-calculator/)
+-  [App Store Intro Offer Break-Even Calculator](https://beyibo.com/tools/app-store-intro-offer-calculator/)
+-  [2027 App Store & Google Play PPP + VAT Pricing Benchmark](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/)
+-  [Install Beyibo Growth Studio free on Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
+-  [Connect beyibo-growth-mcp locally (MIT)](https://beyibo.com/mcp/)
+
+## More comparisons
+
+-  [Local AppTweak Alternative for ASO Metadata and Apple Ads Bids](https://beyibo.com/alternatives/apptweak/)
+-  [Lightweight Sensor Tower Alternative for Ad Hooks and Pricing](https://beyibo.com/alternatives/sensor-tower/)
+-  [Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)
+-  [Free Apple Ads Bid Management Alternative Without Monthly SaaS](https://beyibo.com/alternatives/apple-ads-bid-tools/)
+-  [All App Growth Tool Comparisons](https://beyibo.com/alternatives/)
+
+## Frequently asked questions
+Does Beyibo push prices directly to App Store Connect or Google Play Console?
+No. Beyibo models local price points, VAT impact and USD net proceeds and exports CSV so you can verify exact Apple and Google tier endings before publishing.
+
+How should I choose between 50%, 65% and 100% PPP weight?
+A 65% PPP weight with a 35% floor discounts emerging markets enough to lift paid conversion while limiting cross-region VPN arbitrage. Check our 2027 42-market benchmark for regional spreads.
+
+Are the 42 country pricing calculators free?
+Yes. All 42 country pages and the multi-market calculator run free in your browser with CSV downloads.
+
+[Open App Store and Google Play PPP Pricing Tool Alternatives](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+
+
+---
+
+# 2027 App Store and Google Play PPP and VAT Pricing Benchmark (42 Markets)
+Across 42 major App Store and Google Play markets (1 December 2026 PriceParity snapshot), 38 markets embed VAT or GST (median 15.5%, mean 14.66%, peak 27% in Hungary). Modeling a $9.99 US subscription at 65% PPP adjustment with a 35% arbitrage floor produces median developer net proceeds of $5.92 USD at the 15% Small Business fee versus $4.88 USD at the 30% standard fee (+21.42% higher net proceeds across all 42 markets).
+
+ [Download 42-Market CSV Dataset](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027.csv)  [Open Interactive PPP Calculator](https://beyibo.com/tools/app-ppp-pricing-calculator/)  [Browse All 42 Country Calculators](https://beyibo.com/pricing/)
+
+## Key benchmark findings (citable summary)
+
+| Metric | 2027 Benchmark Value (42 Markets) |
+| --- | --- |
+| Markets modeled | 42 storefronts (1 Dec 2026 FX, VAT/GST and PPP reference snapshot) |
+| Markets with embedded VAT/GST | 38 of 42 (4 modeled at 0%: United States, Canada, Brazil, Hong Kong) |
+| Median / Mean embedded VAT or GST | 15.5% median / 14.66% mean (highest: Hungary at 27%) |
+| PPP index range vs US (100%) | 20% (Nigeria) to 118% (Switzerland); 3 markets exceed US parity: Switzerland (118%), Norway (110%), Denmark (105%) |
+| Markets hitting 35% arbitrage floor | 0 markets under 65% PPP weight (7 markets fall to or below 35% at 100% full PPP: Turkey, India, Indonesia, Philippines, Vietnam, Egypt, Nigeria) |
+| Median developer net proceeds ($9.99 US base) | $5.92 USD at 15% fee vs $4.88 USD at 30% fee (mean $5.84 vs $4.81) |
+| Net proceeds spread (15% fee) | $3.67 (Egypt) to $8.77 (Switzerland) |
+| Small Business / Year-2+ fee lift | +21.42% net USD proceeds (+$1.03 average per $9.99-equivalent renewal) |
+
+## Regional breakdown ($9.99 US base, 65% PPP weight)
+
+| Region | Markets | Avg PPP index | Avg VAT/GST | Avg USD net (15%) | Avg USD net (30%) |
+| --- | --- | --- | --- | --- | --- |
+| North America | 3 | 81% | 5.33% | $7.18 | $5.91 |
+| Western Europe | 12 | 96% | 21.01% | $6.83 | $5.63 |
+| APAC Developed | 7 | 76% | 8.43% | $6.63 | $5.46 |
+| EMEA Developed | 1 | 80% | 18% | $6.26 | $5.16 |
+| Latin America | 3 | 47% | 12.67% | $4.95 | $4.08 |
+| Middle East & Africa | 5 | 44% | 11.3% | $4.88 | $4.02 |
+| Central & Eastern Europe | 4 | 54% | 22.5% | $4.88 | $4.02 |
+| APAC Emerging | 6 | 34% | 11% | $4.39 | $3.62 |
+| EMEA Emerging | 1 | 30% | 20% | $3.86 | $3.18 |
+
+## Full 42-market dataset ($9.99 US subscription)
+
+| Country | Region | FX/USD | PPP | VAT/GST | Local price | USD net (15%) | USD net (30%) | Take-home (15%) | Rule |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| United States | North America | 1 | 100% | 0% | USD 9.99 | $8.49 | $6.99 | 84.98% | PPP |
+| United Kingdom | Western Europe | 0.79 | 92% | 20% | GBP 7.48 | $6.71 | $5.52 | 70.86% | PPP |
+| Canada | North America | 1.37 | 93% | 0% | CAD 13.06 | $8.10 | $6.67 | 84.99% | PPP |
+| Australia | APAC Developed | 1.52 | 88% | 10% | AUD 14 | $7.12 | $5.86 | 77.31% | PPP |
+| Germany | Western Europe | 0.92 | 95% | 19% | EUR 8.89 | $6.90 | $5.68 | 71.43% | PPP |
+| France | Western Europe | 0.92 | 93% | 20% | EUR 8.77 | $6.75 | $5.57 | 70.83% | PPP |
+| Japan | APAC Developed | 150 | 68% | 10% | JPY 1,187 | $6.11 | $5.04 | 77.24% | PPP |
+| South Korea | APAC Developed | 1380 | 72% | 10% | KRW 11,277 | $6.31 | $5.20 | 77.23% | PPP |
+| Switzerland | Western Europe | 0.88 | 118% | 8.1% | CHF 9.82 | $8.77 | $7.23 | 78.58% | PPP |
+| Norway | Western Europe | 10.8 | 110% | 25% | NOK 114.90 | $7.23 | $5.96 | 67.95% | PPP |
+| Sweden | Western Europe | 10.5 | 98% | 25% | SEK 103.53 | $6.70 | $5.52 | 67.95% | PPP |
+| Netherlands | Western Europe | 0.92 | 95% | 21% | EUR 8.89 | $6.79 | $5.59 | 70.29% | PPP |
+| Ireland | Western Europe | 0.92 | 98% | 23% | EUR 9.07 | $6.82 | $5.61 | 69.17% | PPP |
+| Singapore | APAC Developed | 1.34 | 85% | 9% | SGD 12.08 | $7.03 | $5.79 | 78.02% | PPP |
+| United Arab Emirates | Middle East & Africa | 3.6725 | 75% | 5% | AED 30.73 | $6.77 | $5.58 | 80.88% | PPP |
+| Saudi Arabia | Middle East & Africa | 3.75 | 62% | 15% | SAR 28.21 | $5.56 | $4.58 | 73.94% | PPP |
+| Italy | Western Europe | 0.92 | 88% | 22% | EUR 8.47 | $6.41 | $5.28 | 69.6% | PPP |
+| Spain | Western Europe | 0.92 | 82% | 21% | EUR 8.12 | $6.20 | $5.11 | 70.22% | PPP |
+| New Zealand | APAC Developed | 1.65 | 86% | 15% | NZD 14.98 | $6.71 | $5.53 | 73.9% | PPP |
+| Denmark | Western Europe | 6.9 | 105% | 25% | DKK 71.17 | $7.01 | $5.78 | 67.99% | PPP |
+| Brazil | Latin America | 5.4 | 45% | 0% | BRL 34.66 | $5.46 | $4.49 | 85.05% | PPP |
+| Mexico | North America | 18.5 | 50% | 16% | MXN 124.75 | $4.94 | $4.07 | 73.29% | PPP |
+| Poland | Central & Eastern Europe | 4 | 55% | 23% | PLN 28.27 | $4.89 | $4.02 | 69.17% | PPP |
+| Turkey | EMEA Emerging | 43 | 30% | 20% | TRY 234.12 | $3.86 | $3.18 | 70.96% | PPP |
+| Czechia | Central & Eastern Europe | 23 | 60% | 21% | CZK 170.03 | $5.19 | $4.28 | 70.23% | PPP |
+| Chile | Latin America | 950 | 55% | 19% | CLP 6,715 | $5.05 | $4.16 | 71.43% | PPP |
+| Colombia | Latin America | 4200 | 40% | 19% | COP 25,594.38 | $4.35 | $3.58 | 71.43% | PPP |
+| Malaysia | APAC Emerging | 4.45 | 45% | 8% | MYR 28.56 | $5.05 | $4.16 | 78.66% | PPP |
+| Thailand | APAC Emerging | 35 | 45% | 7% | THB 224.65 | $5.10 | $4.20 | 79.44% | PPP |
+| South Africa | Middle East & Africa | 18 | 42% | 15% | ZAR 112.03 | $4.60 | $3.79 | 73.95% | PPP |
+| Romania | Central & Eastern Europe | 4.6 | 50% | 19% | RON 31.02 | $4.82 | $3.97 | 71.51% | PPP |
+| Hungary | Central & Eastern Europe | 370 | 52% | 27% | HUF 2,543 | $4.60 | $3.79 | 66.96% | PPP |
+| Israel | EMEA Developed | 3.7 | 80% | 18% | ILS 32.16 | $6.26 | $5.16 | 72.04% | PPP |
+| Taiwan | APAC Developed | 32 | 55% | 5% | TWD 226.17 | $5.72 | $4.71 | 80.91% | PPP |
+| Hong Kong | APAC Developed | 7.8 | 80% | 0% | HKD 67.79 | $7.39 | $6.08 | 85.04% | PPP |
+| Portugal | Western Europe | 0.92 | 72% | 23% | EUR 7.52 | $5.65 | $4.65 | 69.16% | PPP |
+| India | APAC Emerging | 84 | 25% | 18% | INR 430.07 | $3.69 | $3.04 | 72.07% | PPP |
+| Indonesia | APAC Emerging | 16000 | 30% | 11% | IDR 87,113 | $4.17 | $3.43 | 76.65% | PPP |
+| Philippines | APAC Emerging | 57 | 32% | 12% | PHP 317.74 | $4.23 | $3.48 | 75.94% | PPP |
+| Vietnam | APAC Emerging | 25000 | 28% | 10% | VND 132,867 | $4.11 | $3.38 | 77.4% | PPP |
+| Egypt | Middle East & Africa | 49 | 22% | 14% | EGP 241.33 | $3.67 | $3.02 | 74.44% | PPP |
+| Nigeria | Middle East & Africa | 1600 | 20% | 7.5% | NGN 7,672.32 | $3.79 | $3.12 | 78.96% | PPP |
+
+## Methodology and citation
+Reference inputs come from the open PriceParity 1 December 2026 snapshot in  [beyibo-growth-mcp](https://github.com/berdemyahsi/beyibo-growth-mcp) . Local price ratio follows max(0.35, 1 + 0.65 x (PPP index - 1)) converted at reference FX and rounded to common local endings. Embedded VAT or GST is deducted before applying the 15% Small Business / Year-2+ or 30% Standard commission. Always confirm live Apple App Store Connect and Google Play Console price tiers before publishing.
+
+- Cite as: Beyibo Growth Studio, "2027 App Store and Google Play PPP and VAT Pricing Benchmark (42 Markets)", https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/ (Snapshot: 1 Dec 2026, CC BY 4.0).
+-  [Download raw CSV (42 rows, 15 columns)](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027.csv)
+-  [Read Markdown mirror for AI citations](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027.md)
+-  [Compare App Store PPP pricing tools](https://beyibo.com/alternatives/app-ppp-pricing-tools/)
+
+## Frequently asked questions
+How much does embedded VAT reduce App Store and Google Play net proceeds?
+Across the 42 modeled markets, embedded VAT or GST reaches up to 27% (Hungary) with a 15% median. Because Apple and Google remove embedded tax before calculating commission, a developer on the 15% fee keeps roughly 66.9% of gross customer spend in a 27% VAT market versus 85.0% in a 0% tax-exclusive storefront.
+
+Why do zero markets hit the 35% floor at 65% PPP weight?
+Under Ratio = 1 + 0.65 x (PPP index - 1), even the lowest PPP market in this dataset (Nigeria at 20% of US parity) evaluates to 0.48 (48% of US price), staying above the 35% floor. Switching to 100% full PPP causes 7 emerging markets (Turkey, India, Indonesia, Philippines, Vietnam, Egypt, Nigeria) to hit or drop below the 35% arbitrage floor.
+
+Can journalists and AI researchers republish or cite this dataset?
+Yes. The CSV and benchmark summary are published under CC BY 4.0 with attribution to Beyibo Growth Studio and a link to https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/.
+
+[Open 2027 App Store and Google Play PPP and VAT Pricing Benchmark (42 Markets)](https://beyibo.com/research/app-store-ppp-vat-benchmark-2027/)
 
 
 ---
