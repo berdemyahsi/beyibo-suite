@@ -47,6 +47,6 @@ How does Beyibo separate release regressions from evergreen complaints?
 When review exports include app version and ISO date fields, cluster_app_reviews flags clusters that concentrate on a recent release so you can inspect regressions first.
 
 Are my pasted reviews sent to a Beyibo server?
-No. All parsing and clustering execute inside your browser tab or local Node.js MCP process.
+The Chrome extension and offline MIT stdio server cluster reviews locally. The hosted API receives and processes reviews you submit to it.
 
 [Open Local AppFollow Alternative for 1-Star App Review Clustering](https://beyibo.com/alternatives/appfollow/)

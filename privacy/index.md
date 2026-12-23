@@ -1,18 +1,18 @@
 # Beyibo Growth Studio - Privacy Policy
 
-- Effective: December 13, 2026
+- Effective: December 22, 2026
 
 - Extension: Beyibo Growth Studio - 5-in-1 App Growth Suite (WedgeScope, OneStar, BidLadder, TermLeak, PriceParity)
 
 - Contact:  [berdemyahsi@gmail.com](mailto:berdemyahsi@gmail.com)
 
-## Summary
+## Chrome extension summary
 
 - No account, no analytics, no advertising, no tracking.
 
-- All analysis runs inside your browser. The developer never receives your ads, reviews, reports, prices or browsing data.
+- The Chrome extension and offline MIT stdio server analyze data locally. Neither sends your ads, reviews, reports, prices or browsing data to Beyibo.
 
-- The only network calls are Apple's public review feed (OneStar) and Polar license checks. Captured ad thumbnails load from Meta's and Google's image servers.
+- The extension’s only network calls are Apple's public review feed (OneStar) and Polar license checks. Captured ad thumbnails load from Meta's and Google's image servers.
 
 ## What each tool reads
 
@@ -51,6 +51,14 @@
 - No data is sold or shared with third parties, and no data is used for advertising, profiling, creditworthiness or lending.
 
 - The use of information received from Chrome APIs follows the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+## Hosted API Data Handling
+
+- Hosted Free processes analysis requests in memory. It logs only daily counters keyed by salted, truncated IP hashes and purges them within 48 hours.
+
+- Hosted Pro stores hashed API keys. It stores results for idempotent retries and purges those results after 35 days.
+
+- Feedback submitted via hosted send_feedback is stored for triage.
 
 ## Changes and contact
 

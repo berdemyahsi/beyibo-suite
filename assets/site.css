@@ -131,3 +131,16 @@ details[open] summary{color:var(--mint);margin-bottom:14px}
 }
 @media(max-width:355px){header .logo img{display:none}[role=tab]{padding-inline:6px}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.mcp h1{letter-spacing:-.02em}
+.mcp h2{letter-spacing:normal;line-height:1.25}
+.mcp nav{font-size:1rem;font-weight:700;gap:12px 24px}
+.mcp nav a{color:var(--ink)}
+.mcp .outline{border:1px solid #51636f;border-radius:10px;padding:7px 13px;font-size:14px;color:var(--ink)}
+.mcp nav a:hover,.mcp .outline:hover{color:var(--mint)}
+.mcp .copy pre{resize:none;white-space:pre;overflow:auto;padding:16px 18px;border:0}
+@media(max-width:740px){.mcp .copy pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px}}
+.mcp #pro .row strong{display:inline-block;padding:5px 12px;border-radius:999px;background:#16302a;border:1px solid #2e6d56;color:var(--mint);font-size:13px}
+.mcp #schemas summary span{display:block;font-weight:500;color:var(--dim)}
+@media(min-width:850px){.mcp #schemas summary code{display:inline-block;width:21rem}}
+@media(min-width:850px){.mcp #schemas summary span{display:inline}}
+.mcp .preview{margin:18px 0;padding:12px 16px;border-left:3px solid var(--mint);background:#152729;color:var(--mint)}

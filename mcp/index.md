@@ -1,73 +1,87 @@
-# Beyibo Growth MCP Server
+# Beyibo Growth MCP for ad bids, app reviews and pricing
 
-Connect seven app growth tools to a Model Context Protocol client. The server runs locally over standard input and output. Analyze reports, score creative ideas and model subscription economics without connecting a live ad account.
+## Option 1 · Hosted Free MCP
 
- [View source on GitHub ↗](https://github.com/berdemyahsi/beyibo-growth-mcp)  [Use the browser tools](https://beyibo.com/tools/)
-
-## Setup for five MCP clients
-
-- Install Node.js 18 or newer with npm and Git. Confirm node and npx are on the client’s PATH.
-- Review the repository before running it. The npx command downloads code from GitHub. For a reviewed local checkout, use node and the absolute path to bin/beyibo-growth-mcp.mjs instead.
-- Keep existing server entries when merging settings. Reload the client and check for seven tools.
-Open Settings, Developer, Edit Config. Merge the entry into claude_desktop_config.json and fully restart Claude.
-
-### Claude Desktop
-
-~~~
-{
-  "mcpServers": {
-    "beyibo-growth": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "github:berdemyahsi/beyibo-growth-mcp"
-      ]
-    }
-  }
-}
-~~~
-
-Merge this entry into .cursor/mcp.json in the project. Enable the server in MCP settings.
-
-### Cursor
-
-~~~
-{
-  "mcpServers": {
-    "beyibo-growth": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "github:berdemyahsi/beyibo-growth-mcp"
-      ]
-    }
-  }
-}
-~~~
-
-Open the MCP configuration in Cascade and merge this entry into mcp_config.json. Refresh the server list.
-
-### Windsurf
-
-~~~
-{
-  "mcpServers": {
-    "beyibo-growth": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "github:berdemyahsi/beyibo-growth-mcp"
-      ]
-    }
-  }
-}
-~~~
-
-Save the project configuration in .mcp.json at the repository root. Review the server when Claude Code requests approval.
+Live · Hosted Free MCP and REST are live at api.beyibo.com. Offline MIT stdio also runs locally.
 
 ### Claude Code
 
 ~~~
+claude mcp add --transport http beyibo-growth https://api.beyibo.com/mcp
+~~~
+
+### Codex
+
+~~~
+codex mcp add beyibo-growth --url https://api.beyibo.com/mcp
+~~~
+
+### Cursor · .cursor/mcp.json
+
+~~~
+{"mcpServers":{"beyibo-growth":{"url":"https://api.beyibo.com/mcp"}}}
+~~~
+
+- Seven analysis tools plus send_feedback.
+- Hosted caps · 500 CSV rows, 200 reviews, 100 ads, 250,000 characters. No API key required for Hosted Free. 20 real calls/IP/day, reset at 00:00 UTC. Unlimited samples with useSample: true.
+
+### REST API
+ [OpenAPI 3.1 ↗](https://beyibo.com/openapi.json)
+
+### POST endpoint
+
+~~~
+https://api.beyibo.com/v1/tools/{tool}
+~~~
+
+### Try a sample request
+
+~~~
+curl -H 'Content-Type: application/json' -d '{"useSample":true}' https://api.beyibo.com/v1/tools/find_search_term_waste
+~~~
+
+## Option 2 · Offline MIT stdio MCP
+ [View source on GitHub ↗](https://github.com/berdemyahsi/beyibo-growth-mcp)
+
+Docker · Build from source and run offline
+
+### Terminal
+
+~~~
+git clone https://github.com/berdemyahsi/beyibo-growth-mcp.git
+cd beyibo-growth-mcp
+docker build -t beyibo-growth-mcp .
+~~~
+
+### Docker · MCP client JSON
+
+~~~
+{
+  "mcpServers": {
+    "beyibo-growth": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "--network",
+        "none",
+        "beyibo-growth-mcp"
+      ]
+    }
+  }
+}
+~~~
+
+Node.js · GitHub setup
+
+- Install Node.js 18 or newer, npm and Git.
+- Review the source before running npx. It downloads the server from GitHub.
+- For offline use, run node with the absolute path to bin/beyibo-growth-mcp.mjs in a local checkout.
+
+### Client JSON
+
+~~~
 {
   "mcpServers": {
     "beyibo-growth": {
@@ -81,9 +95,7 @@ Save the project configuration in .mcp.json at the repository root. Review the s
 }
 ~~~
 
-The JSON below describes the launch command for integrations. For the Codex CLI use the TOML block in ~/.codex/config.toml or run the registration command below.
-
-### Codex
+### Launch command
 
 ~~~
 {
@@ -95,33 +107,41 @@ The JSON below describes the launch command for integrations. For the Codex CLI 
 }
 ~~~
 
-### Codex TOML
+## Hosted Pro API
+
+Waitlist · planned $19/mo · 500 credits/mo
+
+- Run generate_review_teardown for ranked issues and proposed fixes.
+
+- Export the results as a Markdown report.
+
+- API access is separate from Chrome extension purchases.
+
+- At launch, POST your Pro license_key to /v1/auth/exchange to rotate and save your api_key.
+
+- For real data, send Authorization: Bearer <api_key> and a unique Idempotency-Key per request. Reuse it for retries.
+
+### Free sample · no key required
 
 ~~~
-[mcp_servers.beyibo-growth]
-command = "npx"
-args = ["-y", "github:berdemyahsi/beyibo-growth-mcp"]
+curl -H 'Content-Type: application/json' -d '{"useSample":true}' https://api.beyibo.com/v1/tools/generate_review_teardown
 ~~~
 
-### Codex CLI
+ [Join the Pro API waitlist](mailto:hello@beyibo.com?subject=Hosted%20Pro%20API%20waitlist)
 
-~~~
-codex mcp add beyibo-growth -- npx -y github:berdemyahsi/beyibo-growth-mcp
-~~~
+## Hosted API Data Handling
 
-## Seven tools and input schemas
+- Free analysis runs in memory. Daily counters use salted, truncated IP hashes and expire within 48 hours.
 
-| Tool | Purpose | Example arguments |
-| --- | --- | --- |
-| analyze_apple_ads_bids | Rank Apple Ads bids, estimate weekly waste and export keyword updates. Include Keyword, Spend and Trials or Installs. | {"useSample":true,"targetCpa":7} |
-| find_search_term_waste | Analyze Google Ads Search term, Cost and Conversions columns. Export scoped negatives and count each loss once. | {"useSample":true,"minSpend":20} |
-| calculate_ppp_pricing | Model local subscription prices and VAT-exclusive net proceeds for 42 markets using bundled reference rates. | {"baseUsdPrice":9.99,"countries":["US","GB","IN"],"storeFeePercent":15} |
-| score_ad_wedges | Rank creative angles, count hooks, CTAs and formats, and group similar copy within advertisers. Ad indices start at 1. | {"ads":[{"advertiser":"Pocket Notes","copy":"Save a note offline. Try it now."}]} |
-| cluster_app_reviews | Rank 1–2 star complaint themes with evidence and product fix experiments. Include higher ratings for context. | {"reviews":[{"rating":1,"body":"Crashes on export."}]} |
-| audit_aso_metadata | Check iOS and Android metadata limits, duplicate iOS tokens, potentially restricted wording and keyword frequency. | {"ios":{"title":"Pocket Notes","subtitle":"Notes for class"}} |
-| calculate_paywall_unit_economics | Model monthly subscription cohorts. All rates are fractions. Return net LTV, payer CAC, payback and D365 cost ceilings. | {"cpi":2,"installToTrialRate":0.25,"trialToPaidRate":0.4,"price":10,"monthlyRetentionRate":0.8,"storeFeePercent":15} |
+- Pro stores hashed API keys and purges idempotency results after 35 days.
 
-analyze_apple_ads_bids
+- Hosted send_feedback submissions are stored for triage.  [Privacy policy](https://beyibo.com/privacy/)
+
+## Offline tool schemas
+
+- Up to 5,000 CSV rows, 5,000 reviews or 500 ads.
+
+analyze_apple_ads_bids Rank bids and estimate weekly waste.
 
 ### Example arguments
 
@@ -180,6 +200,13 @@ analyze_apple_ads_bids
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -199,7 +226,7 @@ analyze_apple_ads_bids
 }
 ~~~
 
-find_search_term_waste
+find_search_term_waste Find wasted spend and export negatives.
 
 ### Example arguments
 
@@ -252,6 +279,13 @@ find_search_term_waste
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -271,7 +305,7 @@ find_search_term_waste
 }
 ~~~
 
-calculate_ppp_pricing
+calculate_ppp_pricing Model prices and proceeds in 42 markets.
 
 ### Example arguments
 
@@ -342,6 +376,13 @@ calculate_ppp_pricing
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -361,7 +402,7 @@ calculate_ppp_pricing
 }
 ~~~
 
-score_ad_wedges
+score_ad_wedges Compare ad hooks, formats and calls to action.
 
 ### Example arguments
 
@@ -443,6 +484,13 @@ score_ad_wedges
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -462,7 +510,7 @@ score_ad_wedges
 }
 ~~~
 
-cluster_app_reviews
+cluster_app_reviews Group complaints and suggest fixes.
 
 ### Example arguments
 
@@ -548,6 +596,13 @@ cluster_app_reviews
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -567,7 +622,7 @@ cluster_app_reviews
 }
 ~~~
 
-audit_aso_metadata
+audit_aso_metadata Check store metadata and keyword usage.
 
 ### Example arguments
 
@@ -648,6 +703,13 @@ audit_aso_metadata
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -676,7 +738,7 @@ audit_aso_metadata
 }
 ~~~
 
-calculate_paywall_unit_economics
+calculate_paywall_unit_economics Estimate LTV, payback and acquisition costs.
 
 ### Example arguments
 
@@ -752,6 +814,13 @@ calculate_paywall_unit_economics
       "type": "boolean",
       "const": true,
       "description": "Use fictional inputs instead of supplying data."
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
     }
   },
   "required": [],
@@ -787,6 +856,95 @@ calculate_paywall_unit_economics
 }
 ~~~
 
+send_feedback Report a bug or suggest a feature.
+
+### Example arguments
+
+~~~
+{
+  "feedback": "Please document the CSV header format.",
+  "category": "docs"
+}
+~~~
+
+### JSON Schema
+
+~~~
+{
+  "type": "object",
+  "properties": {
+    "feedback": {
+      "type": "string",
+      "description": "What went wrong, what was confusing, what workaround you used, or what capability was missing.",
+      "maxLength": 4000,
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "tool": {
+      "type": "string",
+      "description": "Name of the tool involved, if applicable.",
+      "maxLength": 100,
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "category": {
+      "type": "string",
+      "description": "Kind of issue being reported.",
+      "maxLength": 40,
+      "minLength": 1,
+      "pattern": "\\S",
+      "enum": [
+        "bug",
+        "schema",
+        "missing_capability",
+        "unexpected_output",
+        "docs",
+        "other"
+      ],
+      "default": "other"
+    },
+    "severity": {
+      "type": "string",
+      "description": "Impact on completing the user's task.",
+      "maxLength": 20,
+      "minLength": 1,
+      "pattern": "\\S",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium"
+    },
+    "workaround": {
+      "type": "string",
+      "description": "Workaround you used to recover, if any.",
+      "maxLength": 2000,
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "context": {
+      "type": "string",
+      "description": "Sanitized summary of arguments or output (remove personal data or secrets).",
+      "maxLength": 4000,
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "intent": {
+      "type": "string",
+      "description": "Why you are calling this tool and what user goal you are trying to accomplish.",
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "feedback"
+  ],
+  "additionalProperties": false
+}
+~~~
+
 ## Test the connection
 
 ### First request
@@ -800,10 +958,10 @@ Run find_search_term_waste with useSample set to true. Show the distinct waste t
 
 ## Frequently asked questions
 Does the server need an API key?
-The local analysis tools accept supplied data or samples. Your AI client may require its own account.
+Hosted sample previews and local analysis require no API key. Your AI client may require its own account.
 
 Where do reports go?
-The server computes locally. Your client may send prompts or results to its model provider, so remove sensitive information first.
+Hosted requests go to the Beyibo API. Offline analysis runs locally. Your client may send prompts or results to its model provider, so remove sensitive information first.
 
 Why are the tools missing?
 Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout.

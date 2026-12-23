@@ -1,8 +1,18 @@
 # Beyibo Growth Studio
 
-> Five Chrome tools, 11 free web tools, 6 prompt playbooks and a local MCP server for mobile app growth.
+> Five Chrome tools, 11 free web tools, 6 prompt playbooks and hosted and offline MCP tools for mobile app growth.
 
 [Full Markdown collection](https://beyibo.com/llms-full.txt)
+
+## Agent access
+
+- Live · Hosted Free MCP and REST are live at api.beyibo.com. Offline MIT stdio also runs locally.
+- Hosted Free MCP (Streamable HTTP): https://api.beyibo.com/mcp
+- REST: POST https://api.beyibo.com/v1/tools/{tool} · [OpenAPI 3.1](https://beyibo.com/openapi.json)
+- Hosted caps · 500 CSV rows, 200 reviews, 100 ads, 250,000 characters. No API key required for Hosted Free. 20 real calls/IP/day, reset at 00:00 UTC. Unlimited samples with useSample: true.
+- Free tools: analyze_apple_ads_bids, find_search_term_waste, calculate_ppp_pricing, score_ad_wedges, cluster_app_reviews, audit_aso_metadata, calculate_paywall_unit_economics, send_feedback
+- [Hosted Pro API · Waitlist · planned $19/mo · 500 credits/mo](https://beyibo.com/mcp/#pro): generate_review_teardown (waitlist, hello@beyibo.com)
+- [Offline MIT stdio setup](https://beyibo.com/mcp/#offline)
 
 ## Studio
 
@@ -110,4 +120,4 @@
 - [Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
 - [5-Tool Suite Pro, $69.99 one-time](https://buy.polar.sh/polar_cl_gsHjgaU59zoHCDtw41vg3l51kKOuqTy2IewgC44lTF5)
 - [MCP repository](https://github.com/berdemyahsi/beyibo-growth-mcp)
-- [Support](mailto:berdemyahsi@gmail.com)
+- [Support](mailto:hello@beyibo.com)

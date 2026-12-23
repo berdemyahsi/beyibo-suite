@@ -2,25 +2,55 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Beyibo Growth MCP Server | Beyibo</title>
-<meta name="description" content="Connect seven local app growth tools to Claude Desktop, Cursor, Windsurf, Claude Code or Codex. Copy client settings, JSON schemas and sample inputs.">
+<meta name="description" content="Connect live Hosted Free MCP and REST at api.beyibo.com or run offline MIT stdio locally. Explore seven growth tools, feedback and the Hosted Pro API waitlist.">
 <link rel="canonical" href="https://beyibo.com/mcp/">
 <link rel="alternate" type="text/markdown" href="/mcp/index.md">
 <meta property="og:title" content="Beyibo Growth MCP Server | Beyibo"><meta property="og:type" content="website">
-<meta property="og:description" content="Connect seven local app growth tools to Claude Desktop, Cursor, Windsurf, Claude Code or Codex. Copy client settings, JSON schemas and sample inputs."><meta property="og:url" content="https://beyibo.com/mcp/">
+<meta property="og:description" content="Connect live Hosted Free MCP and REST at api.beyibo.com or run offline MIT stdio locally. Explore seven growth tools, feedback and the Hosted Pro API waitlist."><meta property="og:url" content="https://beyibo.com/mcp/">
 <meta property="og:image" content="https://beyibo.com/assets/shot-bidladder.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/studio-icon.png"><link rel="preload" as="font" href="/assets/plus-jakarta.ttf" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","publisher":{"@type":"Organization","@id":"https://beyibo.com/#organization","name":"Beyibo Growth Studio","url":"https://beyibo.com/"},"@type":"SoftwareApplication","name":"Beyibo Growth MCP Server","operatingSystem":"Windows, macOS, Linux","applicationCategory":"DeveloperApplication","downloadUrl":"https://github.com/berdemyahsi/beyibo-growth-mcp","url":"https://beyibo.com/mcp/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://beyibo.com/"},{"@type":"ListItem","position":2,"name":"Beyibo Growth MCP Server","item":"https://beyibo.com/mcp/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the server need an API key?","acceptedAnswer":{"@type":"Answer","text":"The local analysis tools accept supplied data or samples. Your AI client may require its own account."}},{"@type":"Question","name":"Where do reports go?","acceptedAnswer":{"@type":"Answer","text":"The server computes locally. Your client may send prompts or results to its model provider, so remove sensitive information first."}},{"@type":"Question","name":"Why are the tools missing?","acceptedAnswer":{"@type":"Answer","text":"Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the server need an API key?","acceptedAnswer":{"@type":"Answer","text":"Hosted sample previews and local analysis require no API key. Your AI client may require its own account."}},{"@type":"Question","name":"Where do reports go?","acceptedAnswer":{"@type":"Answer","text":"Hosted requests go to the Beyibo API. Offline analysis runs locally. Your client may send prompts or results to its model provider, so remove sensitive information first."}},{"@type":"Question","name":"Why are the tools missing?","acceptedAnswer":{"@type":"Answer","text":"Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout."}}]}</script>
 <script type="module" src="/assets/site.js"></script></head>
 <body><header><div class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/tools/" class="">Tools</a><a href="/pricing/" class="">Pricing</a><a href="/prompts/" class="">Prompts</a><a href="/mcp/" class="wide">MCP</a></nav></div></header><main class="wrap ">
 <nav class="crumb"><a href="/" class="">Home</a> / Beyibo Growth MCP Server</nav>
-<h1>Beyibo Growth MCP Server</h1>
-<div class="answer-box">Connect seven app growth tools to a Model Context Protocol client. The server runs locally over standard input and output. Analyze reports, score creative ideas and model subscription economics without connecting a live ad account.</div>
-<div class="actions"><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="primary">View source on GitHub ↗</a><a href="/tools/" class="">Use the browser tools</a></div>
-<section><h2>Setup for five MCP clients</h2><ol><li>Install Node.js 18 or newer with npm and Git. Confirm node and npx are on the client’s PATH.</li><li>Review the repository before running it. The npx command downloads code from GitHub. For a reviewed local checkout, use node and the absolute path to bin/beyibo-growth-mcp.mjs instead.</li><li>Keep existing server entries when merging settings. Reload the client and check for seven tools.</li></ol>
-<div class="instruction">Open Settings, Developer, Edit Config. Merge the entry into claude_desktop_config.json and fully restart Claude.</div><article class="copy"><div class="row"><h3>Claude Desktop</h3><button type="button" data-copy="client-0">Copy</button></div><pre id="client-0">{
+<div class="mcp"><h1>Beyibo Growth MCP for ad bids, app reviews and pricing</h1>
+<nav aria-label="MCP sections"><a href="#hosted" class="">Hosted Free</a><a href="#offline" class="">Offline setup</a><a href="#pro" class="">Hosted Pro API</a><a href="#schemas" class="">Tool schemas</a></nav>
+<section id="hosted"><h2>Option 1 · Hosted Free MCP</h2>
+<div class="preview"><strong>Live · Hosted Free MCP and REST are live at api.beyibo.com. Offline MIT stdio also runs locally.</strong></div>
+<article class="copy"><div class="row"><h3>Claude Code</h3><button type="button" data-copy="claude-code">Copy</button></div><pre id="claude-code">claude mcp add --transport http beyibo-growth https://api.beyibo.com/mcp</pre></article>
+<article class="copy"><div class="row"><h3>Codex</h3><button type="button" data-copy="codex">Copy</button></div><pre id="codex">codex mcp add beyibo-growth --url https://api.beyibo.com/mcp</pre></article>
+<article class="copy"><div class="row"><h3>Cursor · .cursor/mcp.json</h3><button type="button" data-copy="hosted-config">Copy</button></div><pre id="hosted-config">{&quot;mcpServers&quot;:{&quot;beyibo-growth&quot;:{&quot;url&quot;:&quot;https://api.beyibo.com/mcp&quot;}}}</pre></article>
+<ul><li>Seven analysis tools plus <code>send_feedback</code>.</li><li>Hosted caps · 500 CSV rows, 200 reviews, 100 ads, 250,000 characters. No API key required for Hosted Free. 20 real calls/IP/day, reset at 00:00 UTC. Unlimited samples with useSample: true.</li></ul>
+<div class="row"><h3>REST API</h3><a href="/openapi.json" class="outline">OpenAPI 3.1 ↗</a></div>
+<article class="copy"><div class="row"><h3>POST endpoint</h3><button type="button" data-copy="rest-endpoint">Copy</button></div><pre id="rest-endpoint">https://api.beyibo.com/v1/tools/{tool}</pre></article>
+<article class="copy"><div class="row"><h3>Try a sample request</h3><button type="button" data-copy="rest-sample">Copy</button></div><pre id="rest-sample">curl -H 'Content-Type: application/json' -d '{&quot;useSample&quot;:true}' https://api.beyibo.com/v1/tools/find_search_term_waste</pre></article>
+</section>
+<section id="offline"><div class="row"><h2>Option 2 · Offline MIT stdio MCP</h2><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="">View source on GitHub ↗</a></div>
+<details open><summary>Docker · Build from source and run offline</summary>
+<article class="copy"><div class="row"><h3>Terminal</h3><button type="button" data-copy="docker">Copy</button></div><pre id="docker">git clone https://github.com/berdemyahsi/beyibo-growth-mcp.git
+cd beyibo-growth-mcp
+docker build -t beyibo-growth-mcp .</pre></article>
+<article class="copy"><div class="row"><h3>Docker · MCP client JSON</h3><button type="button" data-copy="docker-config">Copy</button></div><pre id="docker-config">{
+  &quot;mcpServers&quot;: {
+    &quot;beyibo-growth&quot;: {
+      &quot;command&quot;: &quot;docker&quot;,
+      &quot;args&quot;: [
+        &quot;run&quot;,
+        &quot;--rm&quot;,
+        &quot;-i&quot;,
+        &quot;--network&quot;,
+        &quot;none&quot;,
+        &quot;beyibo-growth-mcp&quot;
+      ]
+    }
+  }
+}</pre></article></details>
+<details><summary>Node.js · GitHub setup</summary>
+<ol><li>Install Node.js 18 or newer, npm and Git.</li><li>Review the source before running npx. It downloads the server from GitHub.</li><li>For offline use, run node with the absolute path to bin/beyibo-growth-mcp.mjs in a local checkout.</li></ol>
+<article class="copy"><div class="row"><h3>Client JSON</h3><button type="button" data-copy="client-0">Copy</button></div><pre id="client-0">{
   &quot;mcpServers&quot;: {
     &quot;beyibo-growth&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
@@ -30,50 +60,30 @@
       ]
     }
   }
-}</pre></article><div class="instruction">Merge this entry into .cursor/mcp.json in the project. Enable the server in MCP settings.</div><article class="copy"><div class="row"><h3>Cursor</h3><button type="button" data-copy="client-1">Copy</button></div><pre id="client-1">{
-  &quot;mcpServers&quot;: {
-    &quot;beyibo-growth&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
-      ]
-    }
-  }
-}</pre></article><div class="instruction">Open the MCP configuration in Cascade and merge this entry into mcp_config.json. Refresh the server list.</div><article class="copy"><div class="row"><h3>Windsurf</h3><button type="button" data-copy="client-2">Copy</button></div><pre id="client-2">{
-  &quot;mcpServers&quot;: {
-    &quot;beyibo-growth&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
-      ]
-    }
-  }
-}</pre></article><div class="instruction">Save the project configuration in .mcp.json at the repository root. Review the server when Claude Code requests approval.</div><article class="copy"><div class="row"><h3>Claude Code</h3><button type="button" data-copy="client-3">Copy</button></div><pre id="client-3">{
-  &quot;mcpServers&quot;: {
-    &quot;beyibo-growth&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
-      ]
-    }
-  }
-}</pre></article><div class="instruction">The JSON below describes the launch command for integrations. For the Codex CLI use the TOML block in ~/.codex/config.toml or run the registration command below.</div><article class="copy"><div class="row"><h3>Codex</h3><button type="button" data-copy="client-4">Copy</button></div><pre id="client-4">{
+}</pre></article>
+<article class="copy"><div class="row"><h3>Launch command</h3><button type="button" data-copy="client-1">Copy</button></div><pre id="client-1">{
   &quot;command&quot;: &quot;npx&quot;,
   &quot;args&quot;: [
     &quot;-y&quot;,
     &quot;github:berdemyahsi/beyibo-growth-mcp&quot;
   ]
-}</pre></article>
-<article class="copy"><div class="row"><h3>Codex TOML</h3><button type="button" data-copy="codex-toml">Copy</button></div><pre id="codex-toml">[mcp_servers.beyibo-growth]
-command = &quot;npx&quot;
-args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre></article>
-<article class="copy"><div class="row"><h3>Codex CLI</h3><button type="button" data-copy="codex-cli">Copy</button></div><pre id="codex-cli">codex mcp add beyibo-growth -- npx -y github:berdemyahsi/beyibo-growth-mcp</pre></article>
-</section><section><h2>Seven tools and input schemas</h2>
-<div class="scroll" tabindex="0"><table><thead><tr><th>Tool</th><th>Purpose</th><th>Example arguments</th></tr></thead><tbody><tr><td>analyze_apple_ads_bids</td><td>Rank Apple Ads bids, estimate weekly waste and export keyword updates. Include Keyword, Spend and Trials or Installs.</td><td>{&quot;useSample&quot;:true,&quot;targetCpa&quot;:7}</td></tr><tr><td>find_search_term_waste</td><td>Analyze Google Ads Search term, Cost and Conversions columns. Export scoped negatives and count each loss once.</td><td>{&quot;useSample&quot;:true,&quot;minSpend&quot;:20}</td></tr><tr><td>calculate_ppp_pricing</td><td>Model local subscription prices and VAT-exclusive net proceeds for 42 markets using bundled reference rates.</td><td>{&quot;baseUsdPrice&quot;:9.99,&quot;countries&quot;:[&quot;US&quot;,&quot;GB&quot;,&quot;IN&quot;],&quot;storeFeePercent&quot;:15}</td></tr><tr><td>score_ad_wedges</td><td>Rank creative angles, count hooks, CTAs and formats, and group similar copy within advertisers. Ad indices start at 1.</td><td>{&quot;ads&quot;:[{&quot;advertiser&quot;:&quot;Pocket Notes&quot;,&quot;copy&quot;:&quot;Save a note offline. Try it now.&quot;}]}</td></tr><tr><td>cluster_app_reviews</td><td>Rank 1–2 star complaint themes with evidence and product fix experiments. Include higher ratings for context.</td><td>{&quot;reviews&quot;:[{&quot;rating&quot;:1,&quot;body&quot;:&quot;Crashes on export.&quot;}]}</td></tr><tr><td>audit_aso_metadata</td><td>Check iOS and Android metadata limits, duplicate iOS tokens, potentially restricted wording and keyword frequency.</td><td>{&quot;ios&quot;:{&quot;title&quot;:&quot;Pocket Notes&quot;,&quot;subtitle&quot;:&quot;Notes for class&quot;}}</td></tr><tr><td>calculate_paywall_unit_economics</td><td>Model monthly subscription cohorts. All rates are fractions. Return net LTV, payer CAC, payback and D365 cost ceilings.</td><td>{&quot;cpi&quot;:2,&quot;installToTrialRate&quot;:0.25,&quot;trialToPaidRate&quot;:0.4,&quot;price&quot;:10,&quot;monthlyRetentionRate&quot;:0.8,&quot;storeFeePercent&quot;:15}</td></tr></tbody></table></div>
-<details><summary>analyze_apple_ads_bids</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-0">Copy</button></div><pre id="args-0">{
+}</pre></article></details>
+</section>
+<section id="pro"><div class="row"><h2>Hosted Pro API</h2>
+<strong>Waitlist · planned $19/mo · 500 credits/mo</strong></div>
+<ul><li>Run <code>generate_review_teardown</code> for ranked issues and proposed fixes.</li>
+<li>Export the results as a Markdown report.</li>
+<li>API access is separate from Chrome extension purchases.</li>
+<li>At launch, POST your Pro <code>license_key</code> to <code>/v1/auth/exchange</code> to rotate and save your <code>api_key</code>.</li>
+<li>For real data, send <code>Authorization: Bearer &lt;api_key&gt;</code> and a unique <code>Idempotency-Key</code> per request. Reuse it for retries.</li></ul>
+<article class="copy"><div class="row"><h3>Free sample · no key required</h3><button type="button" data-copy="pro-sample">Copy</button></div><pre id="pro-sample">curl -H 'Content-Type: application/json' -d '{&quot;useSample&quot;:true}' https://api.beyibo.com/v1/tools/generate_review_teardown</pre></article>
+<a href="mailto:hello@beyibo.com?subject=Hosted%20Pro%20API%20waitlist" class="primary">Join the Pro API waitlist</a>
+</section><section><h2>Hosted API Data Handling</h2><ul>
+<li>Free analysis runs in memory. Daily counters use salted, truncated IP hashes and expire within 48 hours.</li>
+<li>Pro stores hashed API keys and purges idempotency results after 35 days.</li>
+<li>Hosted <code>send_feedback</code> submissions are stored for triage. <a href="/privacy/" class="">Privacy policy</a></li></ul></section>
+<section id="schemas"><h2>Offline tool schemas</h2><ul><li>Up to 5,000 CSV rows, 5,000 reviews or 500 ads.</li></ul>
+<details><summary><code>analyze_apple_ads_bids</code> <span>Rank bids and estimate weekly waste.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-0">Copy</button></div><pre id="args-0">{
   &quot;useSample&quot;: true,
   &quot;targetCpa&quot;: 7
 }</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-0">Copy</button></div><pre id="schema-0">{
@@ -121,6 +131,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -137,7 +154,7 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       ]
     }
   ]
-}</pre></article></details><details><summary>find_search_term_waste</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-1">Copy</button></div><pre id="args-1">{
+}</pre></article></details><details><summary><code>find_search_term_waste</code> <span>Find wasted spend and export negatives.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-1">Copy</button></div><pre id="args-1">{
   &quot;useSample&quot;: true,
   &quot;minSpend&quot;: 20
 }</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-1">Copy</button></div><pre id="schema-1">{
@@ -179,6 +196,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -195,7 +219,7 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       ]
     }
   ]
-}</pre></article></details><details><summary>calculate_ppp_pricing</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-2">Copy</button></div><pre id="args-2">{
+}</pre></article></details><details><summary><code>calculate_ppp_pricing</code> <span>Model prices and proceeds in 42 markets.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-2">Copy</button></div><pre id="args-2">{
   &quot;baseUsdPrice&quot;: 9.99,
   &quot;countries&quot;: [
     &quot;US&quot;,
@@ -255,6 +279,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -271,7 +302,7 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       ]
     }
   ]
-}</pre></article></details><details><summary>score_ad_wedges</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-3">Copy</button></div><pre id="args-3">{
+}</pre></article></details><details><summary><code>score_ad_wedges</code> <span>Compare ad hooks, formats and calls to action.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-3">Copy</button></div><pre id="args-3">{
   &quot;ads&quot;: [
     {
       &quot;advertiser&quot;: &quot;Pocket Notes&quot;,
@@ -342,6 +373,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -358,7 +396,7 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       ]
     }
   ]
-}</pre></article></details><details><summary>cluster_app_reviews</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-4">Copy</button></div><pre id="args-4">{
+}</pre></article></details><details><summary><code>cluster_app_reviews</code> <span>Group complaints and suggest fixes.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-4">Copy</button></div><pre id="args-4">{
   &quot;reviews&quot;: [
     {
       &quot;rating&quot;: 1,
@@ -433,6 +471,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -449,7 +494,7 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       ]
     }
   ]
-}</pre></article></details><details><summary>audit_aso_metadata</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-5">Copy</button></div><pre id="args-5">{
+}</pre></article></details><details><summary><code>audit_aso_metadata</code> <span>Check store metadata and keyword usage.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-5">Copy</button></div><pre id="args-5">{
   &quot;ios&quot;: {
     &quot;title&quot;: &quot;Pocket Notes&quot;,
     &quot;subtitle&quot;: &quot;Notes for class&quot;
@@ -519,6 +564,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -544,7 +596,7 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       ]
     }
   ]
-}</pre></article></details><details><summary>calculate_paywall_unit_economics</summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-6">Copy</button></div><pre id="args-6">{
+}</pre></article></details><details><summary><code>calculate_paywall_unit_economics</code> <span>Estimate LTV, payback and acquisition costs.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-6">Copy</button></div><pre id="args-6">{
   &quot;cpi&quot;: 2,
   &quot;installToTrialRate&quot;: 0.25,
   &quot;trialToPaidRate&quot;: 0.4,
@@ -609,6 +661,13 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;type&quot;: &quot;boolean&quot;,
       &quot;const&quot;: true,
       &quot;description&quot;: &quot;Use fictional inputs instead of supplying data.&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
     }
   },
   &quot;required&quot;: [],
@@ -641,7 +700,82 @@ args = [&quot;-y&quot;, &quot;github:berdemyahsi/beyibo-growth-mcp&quot;]</pre><
       &quot;maxProperties&quot;: 1
     }
   ]
+}</pre></article></details><details><summary><code>send_feedback</code> <span>Report a bug or suggest a feature.</span></summary><article class="copy"><div class="row"><h3>Example arguments</h3><button type="button" data-copy="args-7">Copy</button></div><pre id="args-7">{
+  &quot;feedback&quot;: &quot;Please document the CSV header format.&quot;,
+  &quot;category&quot;: &quot;docs&quot;
+}</pre></article><article class="copy"><div class="row"><h3>JSON Schema</h3><button type="button" data-copy="schema-7">Copy</button></div><pre id="schema-7">{
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;properties&quot;: {
+    &quot;feedback&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What went wrong, what was confusing, what workaround you used, or what capability was missing.&quot;,
+      &quot;maxLength&quot;: 4000,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    },
+    &quot;tool&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Name of the tool involved, if applicable.&quot;,
+      &quot;maxLength&quot;: 100,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    },
+    &quot;category&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Kind of issue being reported.&quot;,
+      &quot;maxLength&quot;: 40,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;,
+      &quot;enum&quot;: [
+        &quot;bug&quot;,
+        &quot;schema&quot;,
+        &quot;missing_capability&quot;,
+        &quot;unexpected_output&quot;,
+        &quot;docs&quot;,
+        &quot;other&quot;
+      ],
+      &quot;default&quot;: &quot;other&quot;
+    },
+    &quot;severity&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Impact on completing the user's task.&quot;,
+      &quot;maxLength&quot;: 20,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;,
+      &quot;enum&quot;: [
+        &quot;low&quot;,
+        &quot;medium&quot;,
+        &quot;high&quot;
+      ],
+      &quot;default&quot;: &quot;medium&quot;
+    },
+    &quot;workaround&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Workaround you used to recover, if any.&quot;,
+      &quot;maxLength&quot;: 2000,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    },
+    &quot;context&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Sanitized summary of arguments or output (remove personal data or secrets).&quot;,
+      &quot;maxLength&quot;: 4000,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    },
+    &quot;intent&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why you are calling this tool and what user goal you are trying to accomplish.&quot;,
+      &quot;maxLength&quot;: 500,
+      &quot;minLength&quot;: 1,
+      &quot;pattern&quot;: &quot;\\S&quot;
+    }
+  },
+  &quot;required&quot;: [
+    &quot;feedback&quot;
+  ],
+  &quot;additionalProperties&quot;: false
 }</pre></article></details></section>
 <section><h2>Test the connection</h2><article class="copy"><div class="row"><h3>First request</h3><button type="button" data-copy="request">Copy</button></div><div id="request">Run find_search_term_waste with useSample set to true. Show the distinct waste total, list overlapping phrases and explain why the phrase totals differ. Do not change any campaign.</div></article>
-<ul><li>tools/list returns the input schemas. tools/call accepts a tool name and arguments. Inspect isError before using returned content.</li><li>Use resources/list for guides and fictional reports, then resources/read with a URI such as beyibo://samples/apple.csv.</li><li>Use prompts/list to discover six templates. Try prompts/get with name apple_bid_review and an optional context string.</li><li>Enter retention and conversion rates as fractions, such as 0.25 for 25%. Enter storeFeePercent as 15 or 30. Check the time horizon and whether CPT means trial or tap before comparing outputs.</li></ul></section><section><h2>Frequently asked questions</h2><details><summary>Does the server need an API key?</summary><div>The local analysis tools accept supplied data or samples. Your AI client may require its own account.</div></details><details><summary>Where do reports go?</summary><div>The server computes locally. Your client may send prompts or results to its model provider, so remove sensitive information first.</div></details><details><summary>Why are the tools missing?</summary><div>Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout.</div></details></section>
-</main><footer class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/mcp/" class="">MCP</a><a href="/alternatives/" class="">Alternatives</a><a href="/research/app-store-ppp-vat-benchmark-2027/" class="">2027 Benchmark</a><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="">GitHub</a><a href="/mcp/index.md" class="">Markdown</a><a href="/llms.txt" class="">llms.txt</a><a href="/privacy/" class="">Privacy</a><a href="mailto:berdemyahsi@gmail.com" class="">Support</a></nav></footer></body></html>
+<ul><li>tools/list returns the input schemas. tools/call accepts a tool name and arguments. Inspect isError before using returned content.</li><li>Use resources/list for guides and fictional reports, then resources/read with a URI such as beyibo://samples/apple.csv.</li><li>Use prompts/list to discover six templates. Try prompts/get with name apple_bid_review and an optional context string.</li><li>Enter retention and conversion rates as fractions, such as 0.25 for 25%. Enter storeFeePercent as 15 or 30. Check the time horizon and whether CPT means trial or tap before comparing outputs.</li></ul></section></div><section><h2>Frequently asked questions</h2><details><summary>Does the server need an API key?</summary><div>Hosted sample previews and local analysis require no API key. Your AI client may require its own account.</div></details><details><summary>Where do reports go?</summary><div>Hosted requests go to the Beyibo API. Offline analysis runs locally. Your client may send prompts or results to its model provider, so remove sensitive information first.</div></details><details><summary>Why are the tools missing?</summary><div>Check that the client can find Node and Git, verify the repository is reachable and inspect the MCP logs. For an offline setup, point directly at a local checkout.</div></details></section>
+</main><footer class="wrap row"><a class="logo" href="/"><img src="/assets/studio-icon.png" width="32" height="32" alt="">Beyibo Growth Studio</a><nav><a href="/mcp/" class="">MCP</a><a href="/alternatives/" class="">Alternatives</a><a href="/research/app-store-ppp-vat-benchmark-2027/" class="">2027 Benchmark</a><a href="https://github.com/berdemyahsi/beyibo-growth-mcp" class="">GitHub</a><a href="/mcp/index.md" class="">Markdown</a><a href="/llms.txt" class="">llms.txt</a><a href="/privacy/" class="">Privacy</a><a href="mailto:hello@beyibo.com" class="">Support</a></nav></footer></body></html>
